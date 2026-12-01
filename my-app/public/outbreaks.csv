@@ -1,352 +1,574 @@
 Active,Causative Agent - 1,Causative Agent - 2,Causative Agent-1,Causative Agent-2,Date Declared Over,Date Outbreak Began,Institution Address,Institution Name,Outbreak Setting,Type of Outbreak,_id
-Y,,,Parainfluenza,,,2026-06-10,205 Cummer Ave,Cummer Lodge - 1st Fl - SCU,LTCH,Respiratory,1
-Y,,,COVID-19,,,2026-06-10,1860 Lawrence Ave E,The Wexford - 5th Fl,Retirement Home,Respiratory,2
-Y,,,Pending,,,2026-06-09,5 Resurrection Rd,Labdara Lithuanian Nursing Home - 2nd Fl,LTCH,Respiratory,3
-Y,,,Pending,,,2026-06-09,795 Eglinton Ave E,Suomi-Koti Toronto Nursing Home - 7th Fl,LTCH,Respiratory,4
-Y,,,Rhinovirus,,,2026-06-08,82 Buttonwood Ave,UHN - Reactivation Care Centre - Trillium Health Partners - 3E Pods A & B,Hospital-Chronic Care,Respiratory,5
-Y,,,COVID-19,,,2026-06-06,80 Workman Way,Centre for Addiction and Mental Health - Queen Site - GAU B,Hospital-Chronic Care,Respiratory,6
-Y,,,Metapneumovirus,,,2026-06-05,340 McCowan Rd,AgeCare Trilogy - 3rd Fl,LTCH,Respiratory,7
-Y,,,Metapneumovirus,,,2026-06-05,2245 Lawrence Ave W,The Village of Humber Heights - 2nd Fl Egerton,Retirement Home,Respiratory,8
-Y,,,Enterovirus/ Rhinovirus,,,2026-06-04,1400 Kennedy Rd,Kennedy Lodge - 3N,LTCH,Respiratory,9
-Y,,,Metapneumovirus,,,2026-06-04,40 Playfair Ave,Villa Colombo Homes for the Aged - 4 Fusco West,LTCH,Respiratory,10
-Y,,,Pending,,,2026-06-03,15 Barberry Pl,Amica Bayview Village,Retirement Home,Respiratory,11
-Y,,,Rhinovirus,,,2026-06-02,25 Centennial Park Rd,Centennial Park Place,Retirement Home,Respiratory,12
-N,,,Rhinovirus,,2026-06-09,2026-06-01,1400 Kennedy Rd,Kennedy Lodge - 1st Fl MS,LTCH,Respiratory,13
-N,,,Unable to identify,,2026-06-09,2026-05-31,1 Overland Dr,Better Living at Thompson House - 3rd Fl,LTCH,Respiratory,14
-N,,,Metapneumovirus,,2026-06-04,2026-05-26,60 Guildwood Pky,Extendicare Guildwood - West Wing Spur 3,LTCH,Respiratory,15
-Y,,,Parainfluenza,,,2026-05-26,221 Milner Ave,Sts. Peter and Paul Residence - 3rd Fl,Retirement Home,Respiratory,16
-N,,,Parainfluenza,,2026-06-02,2026-05-22,200 Elizabeth St,UHN - Toronto General Hospital - 6ES,Hospital-Acute Care,Respiratory,17
-N,,,Unable to identify,,2026-06-03,2026-05-20,9 Neilson Rd,Seven Oaks - 1st Fl,LTCH,Respiratory,18
-N,,,Unable to identify,,2026-05-30,2026-05-19,40 Bell Estate Rd,Ina Grafton Gage Home - 3rd Fl,LTCH,Respiratory,19
-N,,,Rhinovirus,,2026-06-03,2026-05-19,1020 McNicoll Ave,Tendercare Living Centre,LTCH,Respiratory,20
-N,,,Enterovirus/ Rhinovirus,,2026-05-26,2026-05-19,140 Sherway Dr,Trillium Health Partners Centre for Continuing Care - 4th Fl,Hospital-Chronic Care,Respiratory,21
-N,,,COVID-19,,2026-06-01,2026-05-19,2311 McNicoll Ave,Yee Hong Centre - 5th Fl,LTCH,Respiratory,22
-N,,,COVID-19,,2026-05-28,2026-05-14,15 Barberry Pl,Amica Bayview Village,Retirement Home,Respiratory,23
-N,,,Respiratory syncytial virus,,2026-05-25,2026-05-14,3015 Lawrence Ave E,Rockcliffe Care Community - 2nd Fl,LTCH,Respiratory,24
-N,,,COVID-19,,2026-05-17,2026-05-11,305 Balliol St,Claremont Retirement Home - 5th Fl,Retirement Home,Respiratory,25
-N,,,Enterovirus/ Rhinovirus,,2026-05-20,2026-05-11,9 Neilson Rd,Seven Oaks - 4th Fl,LTCH,Respiratory,26
-N,,,Parainfluenza,,2026-05-20,2026-05-11,140 Sherway Dr,Trillium Health Partners - McCall Centre for Continuing Care - 2nd Fl,Hospital-Chronic Care,Respiratory,27
-N,,,Enterovirus/ Rhinovirus,,2026-05-27,2026-05-09,351 Christie St,Castleview Wychwood Towers - 3rd Fl Seaside,LTCH,Respiratory,28
-N,,,Coronavirus*,,2026-05-20,2026-05-09,740 Pape Ave,Nisbet Lodge - 4th Fl,LTCH,Respiratory,29
-N,,,Parainfluenza,,2026-05-21,2026-05-09,225 St. George St,St. George Care Community - 1st Fl,LTCH,Respiratory,30
-N,,,Metapneumovirus,,2026-05-26,2026-05-08,1860 Lawrence Ave E,The Wexford - 6th Fl,Retirement Home,Respiratory,31
-N,,,COVID-19,,2026-05-21,2026-05-08,3276 St. Clair Ave E,Unity Health Toronto - Houses of Providence - 3E Cedar & Aspen,LTCH,Respiratory,32
-N,,,Respiratory syncytial virus,,2026-05-26,2026-05-07,1000 Ellesmere Rd,Fieldstone Commons Care Community - 2A,LTCH,Respiratory,33
-N,,,Rhinovirus,,2026-05-18,2026-05-06,1955 Steeles Ave E,"Chartwell Gibson Retirement Home - 2nd, 4th & 5th Fl",Retirement Home,Respiratory,34
-N,,,COVID-19,,2026-05-24,2026-05-05,187 Wynford Dr,"Delmanor Wynford - 2nd, 3rd & 5th Fl",Retirement Home,Respiratory,35
-N,,,Unable to identify,,2026-05-21,2026-05-04,306 Finch Ave E,Carefree Lodge - 2 West,LTCH,Respiratory,36
-N,,,Enterovirus/ Rhinovirus,,2026-05-19,2026-05-04,14 Cross St,Fairview Nursing Home - 2nd Fl,LTCH,Respiratory,37
-N,,,Unable to identify,,2026-05-12,2026-05-04,1020 McNicoll Ave,McNicoll Manor - Moll Berczy Haus - 4th Fl,LTCH,Enteric,38
-N,,,Rhinovirus,,2026-05-21,2026-05-04,200 Dawes Rd,True Davidson Acres - 3rd Fl,LTCH,Respiratory,39
-N,,,COVID-19,,2026-05-16,2026-05-03,991 Millwood Rd,The Millwood Retirement Residence,Retirement Home,Respiratory,40
-N,,,Metapneumovirus,,2026-05-19,2026-05-02,9 Neilson Rd,Seven Oaks - 2nd Fl,LTCH,Respiratory,41
-N,,,Parainfluenza,,2026-05-19,2026-05-02,225 St. George St,St. George Care Community - 5th Fl,LTCH,Respiratory,42
-N,,,Norovirus,,2026-05-14,2026-05-01,148 Markham Rd,Scarborough Retirement Residence,Retirement Home,Enteric,43
-N,,,Rhinovirus,,2026-05-13,2026-05-01,225 St. George St,St. George Care Community - 3rd Fl,LTCH,Respiratory,44
-N,,,Unable to identify,,2026-05-10,2026-05-01,3276 St. Clair Ave E,Unity Health Toronto - Houses of Providence - 1E Birch & Redwood,LTCH,Respiratory,45
-N,,,Norovirus,,2026-05-19,2026-04-30,1020 McNicoll Ave,Toronto Grace Health Care - Specialized Care Unit,LTCH,Enteric,46
-N,,,Enterovirus/ Rhinovirus,,2026-05-13,2026-04-29,3760 Sheppard Ave E,Shepherd Lodge - 6th Fl North Side,LTCH,Respiratory,47
-N,,,Respiratory syncytial virus,,2026-05-06,2026-04-29,1 Bridgepoint Dr,Sinai Health System - Hennick Bridgepoint Hospital - HBH 3N,Hospital-Chronic Care,Respiratory,48
-N,,,Unable to identify,,2026-05-21,2026-04-29,3276 St. Clair Ave E,Unity Health - Houses of Providence - 3E Cedar & Aspen,Hospital-Chronic Care,Respiratory,49
-N,,,COVID-19,,2026-05-20,2026-04-27,1 Northwestern Ave,Harold and Grace Baker - C Wing,LTCH,Respiratory,50
-N,,,COVID-19,,2026-05-04,2026-04-27,500 Kingston Rd,TEHN - Atrium at Kew Beach - 2nd Fl,Hospital-Chronic Care,Respiratory,51
-N,,,Rhinovirus,,2026-05-07,2026-04-27,200 Dawes Rd,True Davidson Acres - 2E 2nd Fl,LTCH,Respiratory,52
-N,,,COVID-19,,2026-05-04,2026-04-24,70 Humberline Dr,Deerwood Creek Community - Unit 3B - Ivywoods,LTCH,Respiratory,53
-N,,,Rhinovirus,,2026-05-03,2026-04-24,439 Sherbourne St,Fudger House - 1 East,LTCH,Respiratory,54
-N,,,Respiratory syncytial virus,,2026-05-03,2026-04-24,1 Kenton Dr,One Kenton Place - 3rd Fl,Retirement Home,Respiratory,55
-N,,,Metapneumovirus,,2026-05-26,2026-04-23,130 Midland Ave,Midland Gardens - 6th Fl,LTCH,Respiratory,56
-N,,,Metapneumovirus,,2026-05-08,2026-04-23,9 Neilson Rd,Seven Oaks - 5th Fl,LTCH,Respiratory,57
-N,,,COVID-19,,2026-05-04,2026-04-22,551 Conlins Rd,Extendicare Rouge Valley - 3rd Fl Morrish,LTCH,Respiratory,58
-N,,,Enterovirus,Rhinovirus,2026-05-02,2026-04-21,205 Cummer Ave,Cummer Lodge - 3 North,LTCH,Respiratory,59
-N,,,COVID-19,,2026-05-04,2026-04-21,5351 Yonge St,"Delmanor Northtown - 2nd, 3rd, 4th & 5th Fl",Retirement Home,Respiratory,60
-N,,,Parainfluenza,,2026-05-20,2026-04-21,2233 Kipling Ave,Kipling Acres - 2nd Fl,LTCH,Respiratory,61
-N,,,Unable to identify,,2026-05-01,2026-04-20,3830 Lawrence Ave E,Extendicare Scarborough - 2nd Fl,LTCH,Respiratory,62
-N,,,Parainfluenza,,2026-04-30,2026-04-20,1000 Ellesmere Rd,Fieldstone Commons Care Community - 2B,LTCH,Respiratory,63
-N,,,Unable to identify,,2026-05-10,2026-04-20,45 Brunswick Ave,The Kensington Gardens (North Building) - 3 West,LTCH,Respiratory,64
-N,,,Metapneumovirus,,2026-05-08,2026-04-20,59 Lawson Rd,Tony Stacey Centre for Veterans' Care,LTCH,Respiratory,65
-N,,,Respiratory syncytial virus,,2026-05-16,2026-04-20,82 Buttonwood Ave,UHN - RCC - Trillium Health Partners - 3E Pod A & C,Hospital-Chronic Care,Respiratory,66
-N,,,Rhinovirus,,2026-05-01,2026-04-18,45 Brunswick Ave,The Kensington Gardens (North Building) - 1st Fl East,LTCH,Respiratory,67
-N,,,Enterovirus/ Rhinovirus,,2026-05-06,2026-04-17,3830 Lawrence Ave E,Extendicare Scarborough - 2nd Fl,LTCH,Respiratory,68
-N,,,Coronavirus*,,2026-05-12,2026-04-17,36 D'Arcy St,Mon Sheong Home for the Aged - 3rd Fl,LTCH,Respiratory,69
-N,,,Metapneumovirus,,2026-04-26,2026-04-17,60 Richview Rd,Ukrainian Canadian Care Centre - 3rd Fl,LTCH,Respiratory,70
-N,,,COVID-19,,2026-04-27,2026-04-16,3560 Bathurst St,Baycrest Hospital - 7E,Hospital-Chronic Care,Respiratory,71
-N,,,Respiratory syncytial virus,,2026-05-05,2026-04-16,1860 Lawrence Ave E,The Wexford - 7th Fl,LTCH,Respiratory,72
-N,,,Metapneumovirus,,2026-04-24,2026-04-16,3276 St. Clair Ave E,Unity Health Toronto - Houses of Providence - 4E Sumac & Juniper,LTCH,Respiratory,73
-N,,,COVID-19,,2026-04-26,2026-04-15,55 Belmont St,Belmont House - 4 Walker Wing (4WW),LTCH,Respiratory,74
-N,,,Parainfluenza,,2026-04-20,2026-04-15,520 Markham Rd,Cedarbrook Transitional Care Unit - 5th Fl,Retirement Home,Respiratory,75
-N,,,Enterovirus/ Rhinovirus,,2026-04-22,2026-04-15,140 Sherway Dr,McCall Centre for Continuing Care - 3rd Fl,Hospital-Chronic Care,Respiratory,76
-N,,,Unable to identify,,2026-04-28,2026-04-14,187 Wynford Dr,Delmanor Wynford,Retirement Home,Respiratory,77
-N,,,Rhinovirus,,2026-04-26,2026-04-13,3276 St. Clair Ave E,Unity Health - Houses of Providence - 3W Walnut & Popular,LTCH,Respiratory,78
-N,,,Rhinovirus,,2026-04-23,2026-04-13,150 Emmett Ave,West Park Long Term Care Centre - Weston & Mulholland,LTCH,Respiratory,79
-N,,,COVID-19,,2026-05-04,2026-04-12,880 Lawrence Ave E,Greenview Lodge - 3rd Fl,Retirement Home,Respiratory,80
-N,,,Unable to identify,,2026-04-18,2026-04-12,45 Brunswick Ave,The Kensington Gardens (North Building) - North 1 West,LTCH,Enteric,81
-N,,,Unable to identify,,2026-04-22,2026-04-11,2701 St. Clair Ave E,St. Clair O'Connor Community Nursing Home,LTCH,Respiratory,82
-N,,,Metapneumovirus,,2026-04-21,2026-04-09,2030 McNicoll Ave,Mon Sheong Scarborough - 2N,LTCH,Respiratory,83
-N,,,Respiratory syncytial virus,,2026-05-01,2026-04-08,285 Cummer Ave,Sunnybrook Health Sciences Centre - St. John's Rehab - A2,Hospital-Chronic Care,Respiratory,84
-N,,,Norovirus,,2026-04-13,2026-04-08,555 University Ave,The Hospital for Sick Children - 6A,Hospital-Acute Care,Enteric,85
-N,,,Respiratory syncytial virus,,2026-04-15,2026-04-07,1400 Kennedy Rd,Kennedy Lodge - 2N,LTCH,Respiratory,86
-N,,,Unable to identify,,2026-04-16,2026-04-07,2881 Eglinton Ave E,McCowan Retirement Residence,Retirement Home,Respiratory,87
-N,,,Metapneumovirus,,2026-04-16,2026-04-07,2881 Eglinton Ave E,McCowan Retirement Residence - 2nd & 4th Fl,Retirement Home,Respiratory,88
-N,,,Metapneumovirus,,2026-04-24,2026-04-07,2867 Ellesmere Rd,Scarborough Health Network - Centenary Hospital - 5E,Hospital-Acute Care,Respiratory,89
-N,,,Metapneumovirus,,2026-04-24,2026-04-07,2070 Bayview Ave,Sunnybrook Health Sciences Centre - C4,Hospital-Acute Care,Respiratory,90
-N,,,Coronavirus*,,2026-04-22,2026-04-06,40 Bell Estate Rd,Ina Grafton Gage Home - Unit 3 East,LTCH,Respiratory,91
-N,,,Respiratory syncytial virus,,2026-04-15,2026-04-06,22 Norfinch Dr,Norfinch Care Community - Unit 2A,LTCH,Respiratory,92
-N,,,Norovirus,,2026-04-18,2026-04-06,345 Sherbourne St,The Rekai Centre at Sherbourne Place - 3rd Fl,LTCH,Enteric,93
-N,,,Respiratory syncytial virus,,2026-04-25,2026-04-05,285 Cummer Ave,Sunnybrook Health Sciences Centre - St. John's Rehab - A1,Hospital-Chronic Care,Respiratory,94
-N,,,Coronavirus*,,2026-05-02,2026-04-05,40 Playfair Ave,Villa Colombo Homes for the Aged - 4th Fl Fidani,LTCH,Respiratory,95
-N,,,Coronavirus*,,2026-04-08,2026-04-02,495 The West Mall,AgeCare Westbury Long Term Care Residence - 3rd Fl,LTCH,Respiratory,96
-N,,,Unable to identify,,2026-04-14,2026-04-02,4005 Eglinton Ave W,Chartwell Scarlett Heights - 2nd Fl,Retirement Home,Respiratory,97
-N,,,COVID-19,,2026-04-19,2026-04-02,2245 Lawrence Ave W,The Village of Humber Heights - 1st Fl East,LTCH,Respiratory,98
-N,,,Respiratory syncytial virus,,2026-04-10,2026-04-02,2245 Lawrence Ave W,The Village of Humber Heights - 2nd Fl East (Emma),Retirement Home,Respiratory,99
-N,,,Metapneumovirus,,2026-04-16,2026-04-01,55 Belmont St,Belmont House - 2 Walker Wing (2WW),LTCH,Respiratory,100
-N,,,COVID-19,,2026-04-10,2026-04-01,140 Sherway Dr,McCall Centre for Continuing Care - 4th Fl,Hospital-Chronic Care,Respiratory,101
-N,,,Enterovirus/ Rhinovirus,,2026-04-16,2026-03-31,1340 York Mills Rd,Rayoak Place - 1st Fl,Retirement Home,Respiratory,102
-N,,,Respiratory syncytial virus,,2026-04-08,2026-03-30,495 The West Mall,AgeCare Westbury Long Term Care Residence - 8th Fl,LTCH,Respiratory,103
-N,,,Unable to identify,,2026-04-10,2026-03-30,866 Sheppard Ave W,Aspira Kensington Place Retirement Living - 6th Fl,Retirement Home,Respiratory,104
-N,,,Respiratory syncytial virus,,2026-04-15,2026-03-30,1 Overland Dr,Better Living at Thompson House - 3rd & 4th Fl,LTCH,Respiratory,105
-N,,,Rhinovirus,,2026-04-08,2026-03-30,1800 O'Connor Dr,Harmony Hills Care Community - 3B,LTCH,Respiratory,106
-N,,,Parainfluenza,,2026-04-20,2026-03-30,28 Halton St,Maynard Nursing Home,LTCH,Respiratory,107
-N,,,COVID-19,,2026-04-11,2026-03-29,4005 Eglinton Ave W,Chartwell Scarlett Heights - 7th Fl,Retirement Home,Respiratory,108
-N,,,Norovirus,,2026-04-07,2026-03-29,65 Livingston Rd,Venvi Guildwood Retirement Residence,Retirement Home,Enteric,109
-N,,,COVID-19,,2026-04-10,2026-03-28,77 Main St,Main Street Terrace - 2nd Fl,LTCH,Respiratory,110
-N,,,COVID-19,,2026-04-05,2026-03-27,82 Buttonwood Ave,UHN - RCC - Trillium Health Partners - 3E Pod B,Hospital-Chronic Care,Respiratory,111
-N,,,COVID-19,,2026-04-10,2026-03-26,2233 Kipling Ave,Kipling Acres - 1st Fl Beaumont Unit,LTCH,Respiratory,112
-N,,,Respiratory syncytial virus,,2026-03-29,2026-03-25,650 Church St,The Salvation Army - Toronto Grace Health Centre - CCC 5,Hospital-Chronic Care,Respiratory,113
-N,,,Coronavirus*,,2026-04-19,2026-03-25,400 The West Mall,Wesburn Manor - 3 South,LTCH,Respiratory,114
-N,,,Respiratory syncytial virus,,2026-04-01,2026-03-23,1000 Ellesmere Rd,Fieldstone Commons Care Community - 3A,LTCH,Respiratory,115
-N,,,Parainfluenza,,2026-04-08,2026-03-23,2233 Kipling Ave,Kipling Acres - 3rd Fl South,LTCH,Respiratory,116
-N,,,Coronavirus*,,2026-04-03,2026-03-23,3197 Lakeshore Blvd W,Lakeshore Lodge - 4th Fl,LTCH,Respiratory,117
-N,,,Metapneumovirus,,2026-04-08,2026-03-22,55 Belmont St,Belmont House - 5 Walker Wing (5WW),LTCH,Respiratory,118
-N,,,Unable to identify,,2026-04-05,2026-03-20,1000 Ellesmere Rd,Fieldstone Commons Care Community - 1A,LTCH,Respiratory,119
-N,,,Coronavirus*,,2026-03-23,2026-03-20,1000 Ellesmere Rd,Fieldstone Commons Care Community - 3A,LTCH,Respiratory,120
-N,,,Respiratory syncytial virus,,2026-03-26,2026-03-20,148 Markham Rd,Scarborough Retirement Residence - 7th Fl,Retirement Home,Respiratory,121
-N,,,COVID-19,,2026-04-07,2026-03-19,3760 Sheppard Ave E,Shepherd Lodge - 5N,LTCH,Respiratory,122
-N,,,COVID-19,,2026-04-10,2026-03-19,3276 St. Clair Ave E,Unity Health Toronto - Providence Healthcare - A4,Hospital-Chronic Care,Respiratory,123
-N,,,COVID-19,,2026-03-29,2026-03-17,2245 Lawrence Ave W,Village of Humber Heights - 1st Fl,LTCH,Respiratory,124
-N,,,COVID-19,,2026-03-23,2026-03-16,3197 Lakeshore Blvd W,Lakeshore Lodge - 2S,LTCH,Respiratory,125
-N,,,COVID-19,,2026-03-26,2026-03-16,3050 Lawrence Ave E,Scarborough Health Network - General Hospital - T7,Hospital-Acute Care,Respiratory,126
-N,,,Norovirus,,2026-03-29,2026-03-15,1800 O'Connor Dr,Harmony Hills Care Community - 1A & 3A,LTCH,Enteric,127
-N,,,Coronavirus*,,2026-03-26,2026-03-14,1800 O'Connor Dr,Harmony Hills Care Community - 2A,LTCH,Respiratory,128
-N,,,Enterovirus/ Rhinovirus,,2026-03-31,2026-03-13,1925 Steeles Ave E,Gibson Long Term Care Residence - 1st Fl,LTCH,Respiratory,129
-N,,,Metapneumovirus,,2026-04-02,2026-03-13,36 D'Arcy St,Mon Sheong Home for the Aged - 4th & 5th Fl,LTCH,Respiratory,130
-N,,,Unable to identify,,2026-03-24,2026-03-13,122 Tyndall Ave,Norwood Nursing Home - 2nd Fl,LTCH,Respiratory,131
-N,,,Respiratory syncytial virus,,2026-03-22,2026-03-12,767 Royal York Rd,Ivan Franko Home - 3rd Fl East & South,LTCH,Respiratory,132
-N,,,Respiratory syncytial virus,,2026-03-20,2026-03-11,5935 Bathurst St,Cheltenham Care Community - 2nd Fl South,LTCH,Respiratory,133
-N,,,Parainfluenza,,2026-03-25,2026-03-11,102 Craiglee Dr,Craiglee Nursing Home - 2E,LTCH,Respiratory,134
-N,,,Unable to identify,,2026-03-22,2026-03-11,767 Royal York Rd,Ivan Franko Home - 1st Fl,LTCH,Respiratory,135
-N,,,Respiratory syncytial virus,,2026-03-21,2026-03-10,1 Northwestern Ave,Harold and Grace Baker Centre - Wing A,LTCH,Respiratory,136
-N,,,Respiratory syncytial virus,,2026-03-16,2026-03-09,2920 Lawrence Ave E,Bendale Acres - CSU,LTCH,Respiratory,137
-N,,,Coronavirus*,,2026-03-30,2026-03-09,70 Humberline Dr,Deerwood Creek Community - 3rd Fl - 3A (Westney Heights),LTCH,Respiratory,138
-N,,,Respiratory syncytial virus,,2026-03-18,2026-03-09,1000 Ellesmere Rd,Fieldstone Commons Care Community - 3A,LTCH,Respiratory,139
-N,,,Parainfluenza,,2026-03-16,2026-03-08,3560 Bathurst St,Baycrest Apotex Centre - Jewish Home for the Aged - 6GS,LTCH,Respiratory,140
-N,,,Respiratory syncytial virus,,2026-04-07,2026-03-07,22 Norfinch Dr,Norfinch Care Community - Units 1A & 3A,LTCH,Respiratory,141
-N,,,COVID-19,,2026-03-20,2026-03-06,520 Markham Rd,Cedarbrook Transitional Care Unit,Retirement Home,Respiratory,142
-N,,,Norovirus,,2026-03-19,2026-03-06,621 Runnymede Rd,Runnymede Long Term Care - 2E & 2W,LTCH,Enteric,143
-N,,,COVID-19,,2026-03-16,2026-03-06,262 St. Clair Ave W,Russell Hill Retirement Residence - 4th Fl,Retirement Home,Respiratory,144
-N,,,COVID-19,,2026-03-27,2026-03-05,1066 Avenue Rd,Amica on the Avenue,Retirement Home,Respiratory,145
-N,,,COVID-19,,2026-03-16,2026-03-05,55 Belmont St,Belmont House - 2WW,LTCH,Respiratory,146
-N,,,Norovirus,,2026-03-21,2026-03-04,45 Foxbar Ave,Bradgate Arms,Retirement Home,Enteric,147
-N,,,Metapneumovirus,,2026-04-07,2026-03-04,36 D'Arcy St,Mon Sheong Home for the Aged - 2nd Fl,LTCH,Respiratory,148
-N,,,Metapneumovirus,,2026-03-17,2026-03-02,215 Tyrrel Ave,Hellenic Care for Seniors - 1st Fl,LTCH,Respiratory,149
-N,,,COVID-19,,2026-03-27,2026-03-02,720 Mt Pleasant Rd,"The Briton House - North Tower - 5th, 7th & 9th Fl",Retirement Home,Respiratory,150
-N,,,Respiratory syncytial virus,,2026-03-22,2026-03-02,303 Queens Dr,Weston Gardens Transitional Care Unit - 2nd Fl,Retirement Home,Respiratory,151
-N,,,Coronavirus*,,2026-03-09,2026-03-02,2311 McNicoll Ave,Yee Hong Centre Scarborough McNicoll - 1st Fl,LTCH,Respiratory,152
-N,,,Coronavirus*,,2026-03-09,2026-03-01,2075 Bayview Ave,Sunnybrook Health Sciences Centre - GG,Hospital-Acute Care,Respiratory,153
-N,,,COVID-19,,2026-03-18,2026-02-28,9 Neilson Rd,Seven Oaks - 2nd Fl,LTCH,Respiratory,154
-N,,,Norovirus,,2026-03-10,2026-02-28,60 Richview Rd,Ukrainian Canadian Care Centre,LTCH,Enteric,155
-N,,,Coronavirus*,,2026-03-17,2026-02-27,55 Lawson Rd,Tony Stacey Centre for Veterans' Care,LTCH,Respiratory,156
-N,,,Unable to identify,,2026-03-09,2026-02-26,5 Resurrection Pl,Labdara Lithuanian Nursing Home - 3rd Fl,LTCH,Respiratory,157
-N,,,Respiratory syncytial virus,,2026-03-16,2026-02-25,1 Overland Dr,Better Living at Thompson House - 2nd Fl,LTCH,Respiratory,158
-N,,,Respiratory syncytial virus,,2026-03-20,2026-02-25,2075 Bayview Ave,Sunnybrook Health Sciences Centre - Veterans Centre - LGSE,LTCH,Respiratory,159
-N,,,Influenza A (H3),,2026-03-05,2026-02-25,200 Dawes Rd,True Davidson Acres - 4th Fl,LTCH,Respiratory,160
-N,,,Metapneumovirus,,2026-03-04,2026-02-24,3830 Lawrence Ave E,Extendicare Scarborough - 1st Fl,LTCH,Respiratory,161
-N,,,Influenza A (H1),,2026-03-06,2026-02-24,2109 Finch Ave W,Humber Meadows - 5th Fl Douglas North,LTCH,Respiratory,162
-N,,,Coronavirus*,,2026-03-08,2026-02-24,22 Norfinch Dr,Norfinch Care Community - Unit 3B,LTCH,Respiratory,163
-N,,,Norovirus,,2026-03-02,2026-02-24,50 Playfair Ave,Villa Colombo Homes for the Aged - 5th Fl,LTCH,Enteric,164
-N,,,Respiratory syncytial virus,,2026-03-16,2026-02-23,340 McCowan Rd,AgeCare Trilogy - 6th Fl,LTCH,Respiratory,165
-N,,,Respiratory syncytial virus,,2026-03-05,2026-02-23,1001 Queen St W,"Centre for Addiction and Mental Health - Units 3, 4 & 5",Hospital-Psychiatric,Respiratory,166
-N,,,Respiratory syncytial virus,,2026-03-10,2026-02-23,645 Castlefield Ave,Forest Hill Place,Retirement Home,Respiratory,167
-N,,,COVID-19,,2026-03-09,2026-02-23,200 Church St,Humber River Hospital - RCC Church Site - A2N,Hospital-Chronic Care,Respiratory,168
-N,,,Respiratory syncytial virus,,2026-03-12,2026-02-23,4 Teddington Park Ave,The Teddington,Retirement Home,Respiratory,169
-N,,,COVID-19,,2026-03-07,2026-02-23,59 Lawson Rd,Tony Stacey Centre for Veterans' Care - 1st Fl,LTCH,Respiratory,170
-N,,,Metapneumovirus,,2026-03-11,2026-02-23,40 Playfair Ave,Villa Colombo Homes for the Aged - 3 Fidani,LTCH,Respiratory,171
-N,,,COVID-19,,2026-03-07,2026-02-21,1 Northwestern Ave,Harold and Grace Baker Centre - 1st Fl - A Wing,LTCH,Respiratory,172
-N,,,COVID-19,,2026-03-09,2026-02-21,740 Pape Ave,Nisbet Lodge - 9th & 11th Fl,LTCH,Respiratory,173
-N,,,Coronavirus*,,2026-02-24,2026-02-20,19 Rean Dr,Amica Bayview Gardens - 2nd & 10th Fl,Retirement Home,Respiratory,174
-N,,,Coronavirus*,,2026-03-17,2026-02-20,1925 Steeles Ave E,Gibson Long Term Care - 4th Fl,LTCH,Respiratory,175
-N,,,Respiratory syncytial virus,,2026-03-10,2026-02-20,1 Kenton Dr,One Kenton Place - 2nd Fl,Retirement Home,Respiratory,176
-N,,,COVID-19,,2026-03-05,2026-02-20,77 Dunfield Ave,The Dunfield Retirement Residence - 4th Fl,Retirement Home,Respiratory,177
-N,,,Rhinovirus,,2026-03-11,2026-02-20,303 Queens Dr,"Weston Gardens Retirement Residence - 3rd, 4th & 5th Fl",Retirement Home,Respiratory,178
-N,,,Respiratory syncytial virus,,2026-03-05,2026-02-20,2311 McNicoll Ave,Yee Hong Centre - Scarborough McNicoll - 1st Fl,LTCH,Respiratory,179
-N,,,Respiratory syncytial virus,,2026-03-02,2026-02-19,22 Norfinch Dr,Norfinch Care Community - Unit 2B & 3B,LTCH,Respiratory,180
-N,,,Respiratory syncytial virus,,2026-02-26,2026-02-19,3276 St. Clair Ave E,Unity Health Toronto - Providence Healthcare - B4,Hospital-Chronic Care,Respiratory,181
-N,,,COVID-19,,2026-02-27,2026-02-18,1 Overland Dr,Better Living at Thompson House - 3W,LTCH,Respiratory,182
-N,,,Coronavirus*,,2026-02-27,2026-02-18,551 Conlins Rd,Extendicare Rouge Valley - 1st Fl - Behavioural Support Unit,LTCH,Respiratory,183
-N,,,Metapneumovirus,,2026-03-06,2026-02-18,25 Brunswick Ave,Kensington Gardens - South Building - 1 South East,LTCH,Respiratory,184
-N,,,Coronavirus*,,2026-03-02,2026-02-17,3555 Danforth Ave,Chester Village - 2E & 2W,LTCH,Respiratory,185
-N,,,COVID-19,,2026-02-25,2026-02-16,205 Cummer Ave,Cummer Lodge - 3S,LTCH,Respiratory,186
-N,,,COVID-19,,2026-03-03,2026-02-16,541 Finch Ave W,Valleyview Residence - 4 West,LTCH,Respiratory,187
-N,,,Metapneumovirus,,2026-02-27,2026-02-16,160 Wellesley St E,Wellesley Central Place - 4 East,LTCH,Respiratory,188
-N,,,Coronavirus*,,2026-02-28,2026-02-14,1020 McNicoll Ave,The Salvation Army Toronto Grace Health Centre - Specialized Care Centre - Harbour Lights Unit,Hospital-Chronic Care,Respiratory,189
-N,,,Unable to identify,,2026-02-19,2026-02-13,66 Roncesvalles Ave,Copernicus Lodge - 6 South,LTCH,Enteric,190
-N,,,Norovirus,,2026-03-05,2026-02-13,25 Brunswick Ave,Kensington Gardens - South Building - 4 West,LTCH,Enteric,191
-N,,,Respiratory syncytial virus,,2026-03-01,2026-02-13,2111 Finch Ave W,Southlake Regional Health Centre - RCC Finch Site - 5 East,Hospital-Chronic Care,Respiratory,192
-N,,,Unable to identify,,2026-02-21,2026-02-12,55 Belmont St,Belmont House - 3W,LTCH,Enteric,193
-N,,,Rhinovirus,,2026-03-02,2026-02-12,40 Bell Estate Rd,Ina Grafton Gage Home - 3rd Fl,LTCH,Respiratory,194
-N,,,COVID-19,,2026-02-22,2026-02-12,150 Dunn Ave,Lakeside - 2nd Fl,LTCH,Respiratory,195
-N,,,Rhinovirus,,2026-02-21,2026-02-12,541 Finch Ave W,Valleyview Residence - 2W,LTCH,Respiratory,196
-N,,,Streptococcus pyogenes,,2026-03-27,2026-02-12,123 Spadina Rd,Venvi - The Annex Retirement Residence,Retirement Home,Other,197
-N,,,COVID-19,,2026-03-21,2026-02-11,550 Cummer Ave,"Extendicare Bayview - East, West & South Unit",LTCH,Respiratory,198
-N,,,Coronavirus*,,2026-02-27,2026-02-11,14 Cross St,Fairview Nursing Home - 2nd & 3rd Fl,LTCH,Respiratory,199
-N,,,Coronavirus*,,2026-02-21,2026-02-11,537 Finch Ave W,Forestview Retirement Residence,LTCH,Respiratory,200
-N,,,COVID-19,,2026-02-20,2026-02-11,2111 Finch Ave W,Markham Stouffville Hospital - RCC Finch Site - 6E,Hospital-Chronic Care,Respiratory,201
-N,,,COVID-19,,2026-02-23,2026-02-11,2311 McNicoll Ave,Yee Hong Centre for Geriatric Care Scarborough McNicoll - 3rd Fl,LTCH,Respiratory,202
-N,,,Coronavirus*,,2026-02-22,2026-02-10,340 McCowan Rd,AgeCare Trilogy - 4th Fl,LTCH,Respiratory,203
-N,,,Norovirus,,2026-02-19,2026-02-09,495 The West Mall,AgeCare Westbury Long Term Care Residence - 7th Fl,LTCH,Enteric,204
-N,,,COVID-19,,2026-02-17,2026-02-09,55 Belmont St,Belmont House Long Term Care - 2E & 5W,LTCH,Respiratory,205
-N,,,Influenza A (H1N1),,2026-02-24,2026-02-09,351 Christie St,Castleview Wychwood Towers - 3rd & 7th Fl,LTCH,Respiratory,206
-N,,,COVID-19,,2026-02-26,2026-02-09,520 Markham Rd,Cedarbrook Transitional Care Unit - 5th Fl,LTCH,Respiratory,207
-N,,,COVID-19,,2026-02-17,2026-02-09,11 Avenue Rd,Hazelton Place Retirement Residence - 2nd Fl,Retirement Home,Respiratory,208
-N,,,Metapneumovirus,,2026-03-03,2026-02-09,2109 Finch Ave W,Humber Meadows - 3rd Fl - Birch North,LTCH,Respiratory,209
-N,,,Norovirus,,2026-02-17,2026-02-09,2111 Finch Ave W,Mackenzie Health - RCC Finch Site - 4E,Hospital-Chronic Care,Enteric,210
-N,,,Respiratory syncytial virus,,2026-02-20,2026-02-09,3760 Sheppard Ave E,Shepherd Lodge - 3N,LTCH,Respiratory,211
-N,,,Respiratory syncytial virus,,2026-02-17,2026-02-09,2245 Lawrence Ave W,The Village of Humber Heights Retirement Residence - Willamsburg West,Retirement Home,Respiratory,212
-N,,,COVID-19,,2026-02-17,2026-02-09,3276 St. Clair Ave E,Unity Health Toronto - Houses of Providence - 2W Elm & Pine,LTCH,Respiratory,213
-N,,,Influenza A (Not subtyped),,2026-02-19,2026-02-09,3276 St. Clair Ave E,Unity Health Toronto - Houses of Providence - 4W,LTCH,Respiratory,214
-N,,,Respiratory syncytial virus,,2026-02-24,2026-02-08,15 Barberry Pl,"Amica Bayview Village - 2nd, 4th & 7th Fl",LTCH,Respiratory,215
-N,,,Respiratory syncytial virus,,2026-03-03,2026-02-08,40 Playfair Ave,Villa Colombo Homes for the Aged - 4 South & 5 South (Fusco Building),LTCH,Respiratory,216
-N,,,Respiratory syncytial virus,,2026-02-15,2026-02-06,1001 Queen St W,Centre for Addiction and Mental Health - 3-2 FSUA,Hospital-Psychiatric,Respiratory,217
-N,,,Influenza A (Not subtyped),,2026-02-19,2026-02-06,650 Church St,The Salvation Army - Toronto Grace Health Centre - 4th Fl,Hospital-Chronic Care,Respiratory,218
-N,,,Enterovirus/ Rhinovirus,,2026-02-19,2026-02-05,495 The West Mall,AgeCare Westbury - 6th Fl,LTCH,Respiratory,219
-N,,,Respiratory syncytial virus,,2026-02-19,2026-02-05,30 The Queensway,Unity Health Toronto - St. Joseph's Health Centre - 4M,Hospital-Acute Care,Respiratory,220
-N,,,COVID-19,,2026-02-17,2026-02-05,30 The Queensway,Unity Health Toronto - St. Joseph's Health Centre - 6M,Hospital-Acute Care,Respiratory,221
-N,,,Influenza A (Not subtyped),,2026-02-13,2026-02-04,2233 Kipling Ave,Kipling Acres - 3 North,LTCH,Respiratory,222
-N,,,Respiratory syncytial virus,,2026-02-13,2026-02-04,2867 Ellesmere Rd,Scarborough Health Network - Centenary Hospital - 3E,Hospital-Acute Care,Respiratory,223
-N,,,COVID-19,,2026-02-22,2026-02-04,9 Neilson Rd,"Seven Oaks - 1st, 4th & 5th Fl",LTCH,Respiratory,224
-N,,,Respiratory syncytial virus,,2026-02-12,2026-02-04,3760 Sheppard Ave E,Shepherd Lodge - 5S,LTCH,Respiratory,225
-N,,,COVID-19,,2026-02-26,2026-02-04,30 The Queensway,Unity Health Toronto - St. Joseph's Health Centre - 6G,Hospital-Acute Care,Respiratory,226
-N,,,Influenza A (Not subtyped),,2026-02-15,2026-02-03,19 Rean Dr,Amica Bayview Gardens - 5th Fl,Retirement Home,Respiratory,227
-N,,,COVID-19,,2026-02-12,2026-02-03,122 Tyndall Ave,Norwood Nursing Home - 2nd Fl,LTCH,Respiratory,228
-N,,,Unable to identify,,2026-02-08,2026-02-03,140 Sherway Dr,Trillium Health Partners - McCall Centre for Continuing Care - 3rd Fl,Hospital-Chronic Care,Enteric,229
-N,,,Respiratory syncytial virus,,2026-03-05,2026-02-03,2005 Lawrence Ave W,Weston Terrace Care Community - 2A & 2B,LTCH,Respiratory,230
-N,,,Coronavirus*,,2026-02-15,2026-02-02,2109 Finch Ave W,Humber Meadows Long Term Care Home - 6 South,LTCH,Respiratory,231
-N,,,Unable to identify,,2026-02-25,2026-02-01,60 Scottfield Dr,Yee Hong Centre Scarborough Finch - 5th Fl,LTCH,Respiratory,232
-N,,,Norovirus,,2026-02-11,2026-01-31,265 Queens Dr,UHN - Transitional Care Program - Queens Estate - 6th Fl,Retirement Home,Enteric,233
-N,,,COVID-19,,2026-02-06,2026-01-30,1001 Queen St W,Centre for Addiction and Mental Health - PRT 8,Hospital-Psychiatric,Respiratory,234
-N,,,Respiratory syncytial virus,,2026-02-21,2026-01-30,4251 Dundas St W,Kingsway Residence,Retirement Home,Respiratory,235
-N,,,COVID-19,,2026-02-13,2026-01-30,500 Kingston Rd,TEHN - Atrium at Kew Beach - 2nd & 3rd Fl,Hospital-Chronic Care,Respiratory,236
-N,,,COVID-19,,2026-02-11,2026-01-30,60 Scottfield Dr,Yee Hong Centre Scarborough Finch - 2nd Fl,LTCH,Respiratory,237
-N,,,Unable to identify,,2026-02-07,2026-01-29,1400 Kennedy Rd,Kennedy Lodge - Ground Fl,LTCH,Respiratory,238
-N,,,COVID-19,,2026-02-14,2026-01-29,130 Midland Ave,Midland Gardens - 3rd Fl (North & South),LTCH,Respiratory,239
-N,,,Respiratory syncytial virus,,2026-02-07,2026-01-29,3760 Sheppard Ave E,Shepherd Lodge - 6N,LTCH,Respiratory,240
-N,,,Respiratory syncytial virus,,2026-02-12,2026-01-29,2245 Lawrence Ave W,The Village of Humber Heights - Islington & Brule,LTCH,Respiratory,241
-N,,,Norovirus,,2026-02-05,2026-01-29,140 Sherway Dr,Trillium Health Partners - McCall Centre for Continuing Care - 4th Fl,Hospital-Chronic Care,Enteric,242
-N,,,COVID-19,,2026-02-19,2026-01-29,30 The Queensway,Unity Health Toronto - St. Joseph's Health Centre - 4M,Hospital-Acute Care,Respiratory,243
-N,,,Respiratory syncytial virus,,2026-02-09,2026-01-28,40 Bell Estate Rd,Ina Grafton Gage Home - 2nd Fl,LTCH,Respiratory,244
-N,,,Respiratory syncytial virus,,2026-02-09,2026-01-28,740 Pape Ave,Nisbet Lodge - 6th & 10th Fl,LTCH,Respiratory,245
-N,,,Respiratory syncytial virus,,2026-02-19,2026-01-27,3830 Lawrence Ave E,Extendicare Scarborough - 1st & 2nd Fl,LTCH,Respiratory,246
-N,,,Unable to identify,,2026-02-20,2026-01-27,65 Queens Dr,"Queens Estate Retirement Residence - 2nd, 3rd, 4th & 5th Fl",Retirement Home,Enteric,247
-N,,,Norovirus,,2026-02-02,2026-01-26,495 The West Mall,AgeCare Westbury Long Term Care Residence - 9th Fl,LTCH,Enteric,248
-N,,,Respiratory syncytial virus,,2026-02-02,2026-01-26,1 Kenton Dr,One Kenton Place - Main Fl,Retirement Home,Respiratory,249
-N,,,Influenza A (H1),,2026-02-06,2026-01-26,2075 Bayview Ave,Sunnybrook Health Sciences Centre - Sunnybrook Veterans Centre - LSSW,LTCH,Respiratory,250
-N,,,Influenza A (H1),,2026-02-09,2026-01-26,2075 Bayview Ave,Sunnybrook Health Sciences Centre - Sunnybrook Veterans Centre - LTSE,LTCH,Respiratory,251
-N,,,Unable to identify,,2026-02-02,2026-01-26,40 Playfair Ave,Villa Colombo Homes for the Aged - 3 Fusco,LTCH,Respiratory,252
-N,,,COVID-19,,2026-02-03,2026-01-25,170 Emmett Ave,UHN - West Park Healthcare Centre - 2D Pod 1,Hospital-Chronic Care,Respiratory,253
-N,,,Respiratory syncytial virus,,2026-02-09,2026-01-23,866 Sheppard Ave W,Aspira Kensington Place Retirement Living,Retirement Home,Respiratory,254
-N,,,Unable to identify,,2026-01-29,2026-01-23,25 Brunswick Ave,Kensington Gardens South - 1E,LTCH,Enteric,255
-N,,,Respiratory syncytial virus,,2026-02-24,2026-01-23,140 Sherway Dr,Trillium Health Partners - McCall Centre for Continuing Care - 3rd Fl,Hospital-Chronic Care,Respiratory,256
-N,,,Respiratory syncytial virus,,2026-01-27,2026-01-22,1 Northwestern Ave,Harold & Grace Baker Centre - C Wing,LTCH,Respiratory,257
-N,,,Respiratory syncytial virus,,2026-02-15,2026-01-22,2075 Bayview Ave,Sunnybrook Health Sciences Centre - Sunnybrook Veterans Centre - LTSW,LTCH,Respiratory,258
-N,,,Coronavirus*,,2026-02-03,2026-01-21,2 Buchan Crt,North York General Hospital - Seniors' Health Centre - 1st Fl,LTCH,Respiratory,259
-N,,,Respiratory syncytial virus,,2026-02-14,2026-01-20,70 Humberline Dr,Deerwood Creek Community - 1A,LTCH,Respiratory,260
-N,,,COVID-19,,2026-02-02,2026-01-20,2030 McNicoll Ave,Mon Sheong Scarborough - Ground Fl South Wing,LTCH,Respiratory,261
-N,,,Influenza A (H3),,2026-01-27,2026-01-20,4001 Leslie St,North York General Hospital - 6W,Hospital-Acute Care,Respiratory,262
-N,,,Enterovirus/ Rhinovirus,,2026-02-09,2026-01-20,2245 Lawrence Ave W,The Village of Humber Heights - Islington & Wadsworth,LTCH,Respiratory,263
-N,,,Norovirus,,2026-01-26,2026-01-20,150 Emmett Ave,UHN - West Park Long Term Care Centre  - Humber & York,LTCH,Enteric,264
-N,,,COVID-19,,2026-01-27,2026-01-20,101 Humber College Blvd,William Osler Health System - 8W,Hospital-Acute Care,Respiratory,265
-N,,,Unable to identify,,2026-02-15,2026-01-19,55 Belmont St,Belmont House Retirement,Retirement Home,Enteric,266
-N,,,COVID-19,,2026-01-25,2026-01-19,147 Elder St,Sage Care Retirement Home,Retirement Home,Respiratory,267
-N,,,Coronavirus*,,2026-01-29,2026-01-19,345 Sherbourne St,Sherbourne Place - 4th Fl,LTCH,Respiratory,268
-N,,,Unable to identify,,2026-01-22,2026-01-18,25 Brunswick Ave,Kensington Garden South - 3E,LTCH,Enteric,269
-N,,,Unable to identify,,2026-01-30,2026-01-18,1340 York Mills Rd,Rayoak Place - 1st Fl,Retirement Home,Respiratory,270
-N,,,COVID-19,,2026-01-27,2026-01-18,399 Bathurst St,UHN - Toronto Western Hospital - 8A,Hospital-Acute Care,Respiratory,271
-N,,,Norovirus,,2026-02-10,2026-01-17,55 Belmont St,"Belmont House - 2E, 4WW & 5WW",LTCH,Enteric,272
-N,,,COVID-19,,2026-02-19,2026-01-17,40 Playfair Ave,"Villa Colombo Homes for the Aged - 2nd Fl, 3rd Fl, 4 North, 5 North & 5 South (Fusco Building)",LTCH,Respiratory,273
-N,,,Unable to identify,,2026-01-24,2026-01-16,52 Neilson Dr,Dom Lipa Retirement Residence,Retirement Home,Respiratory,274
-N,,,Coronavirus*,,2026-01-28,2026-01-16,92 Island Rd,Glen Rouge Community - 1st Fl Wing 1,LTCH,Respiratory,275
-N,,,Respiratory syncytial virus,,2026-01-30,2026-01-16,1020 McNicoll Ave,Tendercare Living Centre - 3 West,LTCH,Respiratory,276
-N,,,Unable to identify,,2026-02-02,2026-01-15,25 Brunswick Ave,The Kensington Gardens - South - 1 East,LTCH,Respiratory,277
-N,,,Unable to identify,,2026-01-26,2026-01-14,1 Overland Dr,Better Living at Thompson House - 4N,LTCH,Respiratory,278
-N,,,Unable to identify,,2026-01-23,2026-01-14,351 Christie St,Castleview Wychwood Towers - 4th Fl,LTCH,Enteric,279
-N,,,Unable to identify,,2026-01-22,2026-01-14,520 Markham Rd,Cedarbrook Transitional Care Unit - 5th Fl,Retirement Home,Enteric,280
-N,,,Unable to identify,,2026-01-22,2026-01-14,187 Wynford Dr,Delmanor Wynford Retirement Residence - 5th & 6th Fl,Retirement Home,Respiratory,281
-N,,,Unable to identify,,2026-02-04,2026-01-14,1925 Steeles Ave E,Gibson Long Term Care Residence - 3rd Fl,LTCH,Respiratory,282
-N,,,CPE Colonization Klebsiella pneumoniae (NDM),"CPE Infection Klebsiella pneumoniae (NDM), CPE Colonization E.coli (NDM)",2026-02-02,2026-01-14,825 Coxwell Ave,TEHN - Michael Garron Hospital - H6,Hospital-Acute Care,Other,283
-N,,,COVID-19,,2026-01-26,2026-01-14,399 Bathurst St,UHN - Toronto Western Hospital - 4B,Hospital-Acute Care,Respiratory,284
-N,,,COVID-19,,2026-01-23,2026-01-13,866 Sheppard Ave W,Aspira Kensington Place Retirement Living,Retirement Home,Respiratory,285
-N,,,COVID-19,,2026-01-25,2026-01-13,2881 Eglinton Ave E,McCowan Retirement Residence,Retirement Home,Respiratory,286
-N,,,Rhinovirus,,2026-02-02,2026-01-13,36 D'Arcy St,Mon Sheong Home for the Aged - 5th Fl,LTCH,Respiratory,287
-N,,,Influenza A (H3),,2026-01-22,2026-01-13,1860 Lawrence Ave E,The Wexford - 6th Fl,LTCH,Respiratory,288
-N,,,Influenza A (Not subtyped),,2026-01-21,2026-01-13,200 Church St,Trillium Health Partners - RCC Church Site - 6B,Hospital-Chronic Care,Respiratory,289
-N,,,Respiratory syncytial virus,,2026-01-20,2026-01-12,200 Church St,Humber River Hospital - RCC Church Site - A2N,Hospital-Chronic Care,Respiratory,290
-N,,,Respiratory syncytial virus,,2026-01-19,2026-01-12,2233 Kipling Ave,Kipling Acres - 2 North - Clairville Unit,LTCH,Respiratory,291
-N,,,Respiratory syncytial virus,,2026-01-19,2026-01-12,5 Resurrection Rd,Labdara Lithuanian Nursing Home - 1st Fl,LTCH,Respiratory,292
-N,,,Respiratory syncytial virus,,2026-02-13,2026-01-12,500 Kingston Rd,TEHN - Atrium at Kew Beach - 3rd Fl East Side,Hospital-Chronic Care,Respiratory,293
-N,,,Respiratory syncytial virus,,2026-01-19,2026-01-12,33 Christie St,The O'Neil Centre - 4th Fl,LTCH,Respiratory,294
-N,,,COVID-19,,2026-01-27,2026-01-12,1860 Lawrence Ave E,The Wexford - 2nd Fl,LTCH,Respiratory,295
-N,,,COVID-19,,2026-02-02,2026-01-12,140 Sherway Dr,Trillium Health Partners - McCall Centre for Continuing Care - 4th Fl,Hospital-Chronic Care,Respiratory,296
-N,,,COVID-19,,2026-01-25,2026-01-11,60 Scottfield Dr,Yee Hong Centre - Scarborough Finch - 6th Fl,LTCH,Respiratory,297
-N,,,COVID-19,,2026-01-19,2026-01-10,2030 McNicoll Ave,Mon Sheong Scarborough - 2S,LTCH,Respiratory,298
-N,,,Influenza A (H3),,2026-01-22,2026-01-10,3760 Sheppard Ave E,Shepherd Lodge - 7 South,LTCH,Respiratory,299
-N,,,Influenza A (H3),,2026-01-18,2026-01-10,2075 Bayview Ave,Sunnybrook Health Sciences Centre - Sunnybrook Veterans Centre - LTSW,LTCH,Respiratory,300
-N,,,COVID-19,,2026-01-17,2026-01-10,3276 St. Clair Ave E,Unity Health Toronto - Houses of Providence - 3E,LTCH,Respiratory,301
-N,,,Influenza A (Not subtyped),,2026-01-19,2026-01-09,3555 Danforth Ave,Chester Village - 2W,LTCH,Respiratory,302
-N,,,Metapneumovirus,,2026-01-25,2026-01-09,52 Neilson Drive,Dom Lipa Long-Term Care - 1 West Unit,LTCH,Respiratory,303
-N,,,Respiratory syncytial virus,,2026-01-14,2026-01-09,3015 Lawrence Ave E,Rockcliffe Care Community - Ground Fl,LTCH,Respiratory,304
-N,,,COVID-19,,2026-01-17,2026-01-09,3276 St. Clair Ave E,Unity Health Toronto - Houses of Providence - 2E,LTCH,Respiratory,305
-N,,,Influenza A (Not subtyped),,2026-01-13,2026-01-08,28 Halton St,Maynard Nursing Home - 1st Fl,LTCH,Respiratory,306
-N,,,Respiratory syncytial virus,,2026-01-12,2026-01-08,33 Christie St,The O'Neil Centre - 2nd Fl,LTCH,Respiratory,307
-N,,,COVID-19,,2026-01-22,2026-01-08,400 The West Mall,Wesburn Manor - 3 North,LTCH,Respiratory,308
-N,,,COVID-19,,2026-01-16,2026-01-07,1800 O'Connor Drive,Fountain View Care Community - Terrace 1A,LTCH,Respiratory,309
-N,,,Enterovirus/ Rhinovirus,,2026-01-09,2026-01-07,795 Eglinton Ave E,Suomi Koti Nursing Home - 7th Fl,LTCH,Respiratory,310
-N,,,Norovirus,,2026-01-16,2026-01-07,555 University Ave,The Hospital for Sick Children - 4D,Hospital-Acute Care,Enteric,311
-N,,,Respiratory syncytial virus,,2026-01-16,2026-01-07,130 Dunn Ave,Toronto Rehabilitation Institute - Bickle Centre - South 5,Hospital-Chronic Care,Respiratory,312
-N,,,Respiratory syncytial virus,,2026-01-29,2026-01-06,306 Finch Ave E,"Carefree Lodge - 2 West, 2 North & 2 East",LTCH,Respiratory,313
-N,,,COVID-19,,2026-01-14,2026-01-06,66 Roncesvalles Ave,Copernicus Lodge - 4th Fl South,LTCH,Respiratory,314
-N,,,Parainfluenza,,2026-01-20,2026-01-06,2 Green Belt Dr,Don Mills Retirement Residence - 4th Fl,Retirement Home,Respiratory,315
-N,,,Influenza A (H3),,2026-01-19,2026-01-06,1000 Ellesmere Rd,Fieldstone Commons - 4A,LTCH,Respiratory,316
-N,,,COVID-19,,2026-01-25,2026-01-06,3015 Lawrence Ave E,Rockcliffe Care Community - 3rd Fl,LTCH,Respiratory,317
-N,,,Influenza A (Not subtyped),,2026-01-08,2026-01-06,25 Brunswick Ave,The Kensington Gardens - South Building - 2 East,LTCH,Respiratory,318
-N,,,Coronavirus*,,2026-01-19,2026-01-06,59 Lawson Rd,Tony Stacey Centre for Veterans' Care - 2nd Fl,LTCH,Respiratory,319
-N,,,COVID-19,,2026-01-18,2026-01-06,541 Finch Ave W,Valleyview Residence - 3E,LTCH,Respiratory,320
-N,,,COVID-19,,2026-01-13,2026-01-05,1001 Queen St W,Centre for Addiction & Mental Health - WGFU & PRT 3,Hospital-Psychiatric,Respiratory,321
-N,,,Parainfluenza,,2026-01-14,2026-01-05,2411 Lawrence Ave E,Hellenic Home - Scarborough - 3B,LTCH,Respiratory,322
-N,,,COVID-19,,2026-01-17,2026-01-05,767 Royal York Rd,Ivan Franko Home - 1W,LTCH,Respiratory,323
-N,,,Parainfluenza,,2026-01-16,2026-01-05,45 Brunswick Ave,The Kensington Gardens - North Building - 2 West,LTCH,Respiratory,324
-N,,,COVID-19,,2026-01-15,2026-01-05,160 Wellesley St E,The Rekai Centre at Wellesley Central Place - 2 East,LTCH,Respiratory,325
-N,,,Respiratory syncytial virus,,2026-02-07,2026-01-05,140 Sherway Dr,Trillium Health Partners - McCall Centre for Continuing Care - 2nd Fl,Hospital-Chronic Care,Respiratory,326
-N,,,COVID-19,,2026-01-14,2026-01-05,130 Dunn Ave,UHN - Toronto Rehabilitation Institute - Bickle Centre - South  4,Hospital-Chronic Care,Respiratory,327
-N,,,Influenza A (H3),,2026-01-14,2026-01-04,351 Christie St,Castleview Wychwood Towers - 6th Fl,LTCH,Respiratory,328
-N,,,Norovirus,,2026-01-19,2026-01-04,520 Markham Rd,"Cedarbrook Lodge Retirement Residence - 2nd, 3rd, 4th & 5th Fl",Retirement Home,Enteric,329
-N,,,COVID-19,,2026-01-17,2026-01-04,2233 Kipling Ave,Kipling Acres - Smithfield Unit,LTCH,Respiratory,330
-N,,,Influenza A (H3),,2026-01-11,2026-01-04,2075 Bayview Ave,Sunnybrook Health Sciences Centre - C6,Hospital-Acute Care,Respiratory,331
-N,,,Influenza A (H3),,2026-01-12,2026-01-03,340 McCowan Rd,Age Care Trilogy - 3rd Fl Mapleview,LTCH,Respiratory,332
-N,,,COVID-19,,2026-01-21,2026-01-03,1000 Ellesmere Rd,Fieldstone Commons Care Community - 3A & 3B,LTCH,Respiratory,333
-N,,,Influenza A (Not subtyped),,2026-01-18,2026-01-03,2045 Finch Ave W,Hawthorne Place Care Centre - 1st & 2nd Fl,LTCH,Respiratory,334
-N,,,COVID-19,,2026-01-14,2026-01-03,28 Halton St,Maynard Nursing Home,LTCH,Respiratory,335
-N,,,Influenza A (Not subtyped),,2026-01-12,2026-01-03,101 Humber College Blvd,William Osler Health System - Etobicoke General Hospital - 6 West,Hospital-Acute Care,Respiratory,336
-N,,,Influenza A (H1N1),,2026-01-19,2026-01-02,1955 Steeles Ave E,Chartwell Gibson Retirement Residences,Retirement Home,Respiratory,337
-N,,,Influenza A (Not subtyped),,2026-01-13,2026-01-02,66 Roncesvalles Ave,Copernicus Lodge - 4th Fl South,LTCH,Respiratory,338
-N,,,Influenza A (Not subtyped),,2026-01-18,2026-01-02,102 Craiglee Dr,Craiglee Nursing Home - 2E,LTCH,Respiratory,339
-N,,,COVID-19,,2026-01-17,2026-01-02,205 Cummer Ave,Cummer Lodge - 3 South,LTCH,Respiratory,340
-N,,,Influenza A (Not subtyped),,2026-01-15,2026-01-02,70 Humberline Dr,Deerwood Creek Community - 2A,LTCH,Respiratory,341
-N,,,Respiratory syncytial virus,,2026-01-12,2026-01-02,111 Avenue Rd,Hazelton Place Retirement Residence,Retirement Home,Respiratory,342
-N,,,Influenza A (H3),,2026-01-17,2026-01-02,3197 Lakeshore Blvd W,Lakeshore Lodge,LTCH,Respiratory,343
-N,,,Influenza A (Not subtyped),,2026-01-10,2026-01-02,1 Kenton Dr,One Kenton Place - 2nd & 4th Fl,Retirement Home,Respiratory,344
-N,,,Respiratory syncytial virus,,2026-01-09,2026-01-02,625 Runnymede Rd,Runnymede Healthcare Centre - 3 West,Hospital-Chronic Care,Respiratory,345
-N,,,Influenza A (H3),,2026-01-15,2026-01-02,60 Scottfield Dr,Yee Hong Centre - Scarborough Finch - 2nd Fl,LTCH,Respiratory,346
-N,,,Influenza A (Not subtyped),,2026-01-15,2026-01-01,70 Humberline Dr,Deerwood Creek Community - 2B & 3B,LTCH,Respiratory,347
-N,,,Influenza A (H3),,2026-01-08,2026-01-01,555 Finch Ave W,North York General Hospital - RCC Branson Finch Site - 2nd Fl,Hospital-Chronic Care,Respiratory,348
+Y,,,Influenza A (Not subtyped),,,2026-11-25,3555 Danforth Ave,Shepherd Lodge - 5 North,LTCH,Respiratory,1
+Y,,,Influenza A (Not subtyped),,,2026-11-24,340 McCowan Rd,Age Care Trilogy - 2nd Fl Pineview,LTCH,Respiratory,2
+Y,,,Influenza A (Not subtyped),,,2026-11-24,399 Bathurst St,UHN - Toronto Western Hospital,Hospital-Acute Care,Respiratory,3
+Y,,,Influenza A (Not subtyped),,,2026-11-24,101 Humber College Blvd,William Osler Health System - 8 East,Hospital-Acute Care,Respiratory,4
+Y,,,Pending,,,2026-11-23,2030 McNicoll Ave,Mon Sheong Scarborough - 3 North,LTCH,Respiratory,5
+Y,,,COVID-19,,,2026-11-23,621 Runnymede Rd,Runnymede Long Term Care - 4E,LTCH,Respiratory,6
+Y,,,COVID-19,,,2026-11-23,3030 Brichmount Rd,SHN - Birchmount Hospital - 4A,Hospital-Acute Care,Respiratory,7
+Y,,,COVID-19,,,2026-11-23,2867 Ellesmere Rd,SHN - Centenary Hospital - 8 East,Hospital-Acute Care,Respiratory,8
+Y,,,COVID-19,,,2026-11-21,3650 Bathurst St,Baycrest Hospital - 7 West,Hospital-Chronic Care,Respiratory,9
+Y,,,Influenza A (Not subtyped),,,2026-11-20,3560 Bathurst St,Baycrest Apotex - Unit 3GS,LTCH,Respiratory,10
+Y,,,Influenza A (Not subtyped),,,2026-11-20,825 Coxwell Ave,Michael Garron Hospital - HD Unit,Hospital-Acute Care,Respiratory,11
+Y,,,COVID-19,,,2026-11-20,1145 Albion Rd,Westside - 2nd Fl,LTCH,Respiratory,12
+Y,,,Coronavirus*,,,2026-11-19,3560 Bathurst Street,Baycrest Hospital - H3 West,Hospital-Chronic Care,Respiratory,13
+Y,,,Influenza A (Not subtyped),,,2026-11-19,1 Canterbury Pl,"Canterbury Place Retirement Residence - 8th, 11th & 16th Fl",Retirement Home,Respiratory,14
+Y,,,Influenza A (Not subtyped),,,2026-11-19,3050 Lawrence Ave E,Scarborough Health Network - General Hospital - CP3,Hospital-Chronic Care,Respiratory,15
+N,,,COVID-19,,2026-11-25,2026-11-18,65 Livingston Rd,Amica Guildwood Retirement Residence - 4th Fl,Retirement Home,Respiratory,16
+Y,,,Influenza A (Not subtyped),,,2026-11-18,3560 Bathurst St,Baycrest Hospital - H3 West,Hospital-Chronic Care,Respiratory,17
+Y,,,Pending,,,2026-11-18,1 Canterbury Pl,Canterbury Place Retirement Residence - 16th Fl,Retirement Home,Respiratory,18
+Y,,,Pending,,,2026-11-18,537 Finch Ave W,Forestview Retirement Residence - 2nd Fl,Retirement Home,Enteric,19
+Y,,,Influenza A (Not subtyped),,,2026-11-18,740 Pape Ave,"Nisbet Lodge - 4th, 6th & 8th Fl",LTCH,Respiratory,20
+Y,,,COVID-19,,,2026-11-18,2245 Lawrence Ave W,The Village of Humber Heights - 1st Fl Williamsburg,Retirement Home,Respiratory,21
+Y,,,Metapneumovirus,,,2026-11-18,541 Finch Ave W,Valleyview Residence - 4 West,LTCH,Respiratory,22
+Y,,,COVID-19,,,2026-11-17,439 Sherbourne St,Fudger House - 2 East,LTCH,Respiratory,23
+Y,,,COVID-19,,,2026-11-17,22 Norfinch Dr,Norfinch Care Community - Unit 3B,LTCH,Respiratory,24
+Y,,,Pending,,,2026-11-16,2030 McNicoll Ave,Mon Sheong Scarborough - Ground Fl,LTCH,Respiratory,25
+N,,,COVID-19,,2026-11-24,2026-11-16,2867 Ellesmere Rd,Scarborough Health Network - Centenary Hospital - 8SW,Hospital-Acute Care,Respiratory,26
+Y,,,Influenza A (Not subtyped),,,2026-11-16,3050 Lawrence Ave E,Scarborough Health Network - General Hospital - 4C,Hospital-Acute Care,Respiratory,27
+Y,,,Influenza A (Not subtyped),,,2026-11-16,3050 Lawrence Ave E,Scarborough Health Network - General Hospital - CP4,Hospital-Acute Care,Respiratory,28
+N,,,Rhinovirus,,2026-11-16,2026-11-16,795 Eglinton Ave E,Suomi-Koti Toronto Nursing Home - 7th Fl,LTCH,Respiratory,29
+Y,,,COVID-19,,,2026-11-16,160 Wellesley St E,Wellesley Central Place - 3 West,LTCH,Respiratory,30
+N,,,Influenza A (H1),,2026-11-25,2026-11-15,40 Playfair Ave,Villa Colombo Homes for the Aged - 4 Fidani,LTCH,Respiratory,31
+Y,,,Influenza A (Not subtyped),,,2026-11-13,56 D'Arcy St,Mon Sheong Home for the Aged - 2nd Fl,LTCH,Respiratory,32
+N,,,Enterovirus/ Rhinovirus,,2026-11-20,2026-11-12,625 Runnymede Rd,Runnymede Healthcare Centre - 3E,Hospital-Chronic Care,Respiratory,33
+N,,,Influenza A (Not subtyped),,2026-11-24,2026-11-12,3760 Sheppard Ave E,Shepherd Lodge - 2 North,LTCH,Respiratory,34
+N,,,Unable to identify,,2026-11-18,2026-11-12,400 The West Mall,Wesburn Manor - 2 South,LTCH,Respiratory,35
+Y,,,Influenza A (Not subtyped),,,2026-11-11,420 The East Mall,Eatonville Care Centre - 2nd Fl,LTCH,Respiratory,36
+Y,,,COVID-19,,,2026-11-11,1800 O'Connor Dr,Fountain View Care Community - 1st Fl,LTCH,Respiratory,37
+N,,,Influenza A (Not subtyped),,2026-11-18,2026-11-10,1001 Queen St W,Centre for Addiction and Mental Health - GAU A,Hospital-Psychiatric,Respiratory,38
+N,,,Parainfluenza,,2026-11-18,2026-11-09,3560 Bathurst St,Baycrest Apotex - 2RF,LTCH,Respiratory,39
+N,,,Influenza A (Not subtyped),,2026-11-16,2026-11-09,101 Humber College Blvd,William Osler Health System - Etobicoke General Hospital - 10E,Hospital-Acute Care,Respiratory,40
+N,,,Rhinovirus,,2026-11-11,2026-11-09,2311 McNicoll Ave,Yee Hong Centre Scarborough McNicoll - 1st Fl,LTCH,Respiratory,41
+N,,,Coronavirus*,,2026-11-19,2026-11-08,767 Royal York Rd,Ivan Franko Home - 2W & 2S,LTCH,Respiratory,42
+N,,,Influenza A (Not subtyped),,2026-11-13,2026-11-06,600 University Ave Ave,Mount Sinai Hospital - 12S,Hospital-Acute Care,Respiratory,43
+N,,,Influenza A (Not subtyped),,2026-11-15,2026-11-05,1001 Queen St W,Centre for Addiction and Mental Health - Unit 1-2,Hospital-Psychiatric,Respiratory,44
+N,,,Rhinovirus,,2026-11-18,2026-11-05,2075 Bayview Ave,Sunnybrook Health Sciences Centre - Sunnybrook Veterans Centre - LTSW,LTCH,Respiratory,45
+N,,,COVID-19,,2026-11-20,2026-11-04,54 Foxbar Rd,Bradgate Arms,Retirement Home,Respiratory,46
+N,,,COVID-19,,2026-11-13,2026-11-04,30 The Queensway,Unity Health Toronto - St Joseph's Health Centre - 6M,Hospital-Acute Care,Respiratory,47
+N,,,Influenza A (Not subtyped),,2026-11-12,2026-11-03,1235 Wilson Ave,Hennick Humber Hospital - 5 West,Hospital-Acute Care,Respiratory,48
+N,,,Influenza A (Not subtyped),,2026-11-12,2026-11-03,221 Milner Ave,Sts. Peter & Paul Residence - 3rd Fl,Retirement Home,Respiratory,49
+N,,,COVID-19,,2026-11-09,2026-11-02,5 Ressurection Rd,Labdara Lithuanian Nursing Home - 2nd Fl,LTCH,Respiratory,50
+N,,,Influenza A (Not subtyped),,2026-11-13,2026-11-02,3276 St Clair Ave E,Unity Health - Houses of Providence - 2W,LTCH,Respiratory,51
+N,,,COVID-19,,2026-11-19,2026-11-02,30 The Queensway,Unity Health Toronto - St. Joseph's Health Centre - 6G,Hospital-Acute Care,Respiratory,52
+N,,,Influenza A (Not subtyped),,2026-11-20,2026-11-02,541 Finch Ave W,Valleyview Residence,LTCH,Respiratory,53
+N,,,Unable to identify,,2026-11-10,2026-11-02,2005 Lawrence Ave E,Weston Terrace Care Community - 3A,LTCH,Respiratory,54
+N,,,COVID-19,,2026-11-12,2026-11-01,205 Cummer Ave,Cummer Lodge - 4S,LTCH,Respiratory,55
+N,,,Influenza A (Not subtyped),,2026-11-10,2026-11-01,2311 McNicoll Ave,Yee Hong Centre Scarborough McNicoll - 1st Fl,LTCH,Respiratory,56
+N,,,Influenza A (Not subtyped),,2026-11-11,2026-10-31,395 The West Mall,Agecare Westbury - 4th Fl,LTCH,Respiratory,57
+N,,,Metapneumovirus,,2026-11-25,2026-10-30,1925 Steeles Ave E,Gibson Long Term Care - 2nd & 3rd Fl,LTCH,Respiratory,58
+N,,,COVID-19,,2026-11-18,2026-10-29,1955 Steeles Ave E,Gibson Retirement Residence,Retirement Home,Respiratory,59
+N,,,Influenza A (H1N1),,2026-11-21,2026-10-29,82 Buttonwood Ave,UHN - RCC - Trillium Health Partners - 2W IP Pod D & E,Hospital-Chronic Care,Respiratory,60
+N,,,Influenza A (Not subtyped),,2026-11-07,2026-10-28,155 Millwood Rd,Isabel and Arthur Meighan - 3rd Fl (Lawrence & Fisher Unit) & 4th Fl (Moore Unit),LTCH,Respiratory,61
+N,,,Influenza A (Not subtyped),,2026-11-05,2026-10-28,4001 Leslie St,North York General Hospital - 8W,Hospital-Acute Care,Respiratory,62
+N,,,Parainfluenza,,2026-11-05,2026-10-28,4001 Leslie St,North York General Hospital - 8W,Hospital-Acute Care,Respiratory,63
+N,,,Influenza A (Not subtyped),,2026-11-02,2026-10-27,1925 Steeles Ave E,Gibson Long Term Care - 4th Fl,LTCH,Respiratory,64
+N,,,Influenza A (Not subtyped),,2026-11-06,2026-10-27,345 Sherbourne St,Sherbourne Place - 4th Fl,LTCH,Respiratory,65
+N,,,Enterovirus/ Rhinovirus,,2026-11-09,2026-10-26,5 Resurrection Rd,Labdara Lithuanian Nursing Home - 2nd Fl,LTCH,Respiratory,66
+N,,,Enterovirus/ Rhinovirus,,2026-11-09,2026-10-26,9 Neilson Rd,Seven Oaks - 5th Fl,LTCH,Respiratory,67
+N,,,Influenza A (Not subtyped),,2026-11-08,2026-10-26,610 University Ave,UHN - Princess Margaret Hospital - 15 A & B,Hospital-Chronic Care,Respiratory,68
+N,,,Parainfluenza,,2026-11-09,2026-10-25,1 Northwestern Ave,Harold & Grace Baker Centre - C Wing,LTCH,Respiratory,69
+N,,,Parainfluenza,,2026-11-08,2026-10-25,2030 McNicoll Ave,Mon Sheong Scarborough Long Term Care - South Penthouse,LTCH,Respiratory,70
+N,,,COVID-19,,2026-11-01,2026-10-24,30 The Queensway,Unity Health -  St. Joseph's Health Centre - 2E,Hospital-Acute Care,Respiratory,71
+N,,,Unable to identify,,2026-11-02,2026-10-23,495 The West Mall,Agecare Westbury - 5th Fl,LTCH,Respiratory,72
+N,,,Influenza A (Not subtyped),,2026-11-02,2026-10-23,47 Austin Terr,Hillcrest Reactivation Centre - 4th Fl,Hospital-Chronic Care,Respiratory,73
+N,,,CPE,,2026-11-18,2026-10-23,101 Humber College Blvd,William Osler Health System - Etobicoke General Hospital - 7E,Hospital-Acute Care,Other,74
+N,,,COVID-19,,2026-10-28,2026-10-22,439 Sherbourne St,Fudger House - 3E,LTCH,Respiratory,75
+N,,,Influenza A (Not subtyped),,2026-10-30,2026-10-22,200 Church St,Reactivation Care Centre - William Osler Health Centre - Church Site - 5th Fl,Hospital-Chronic Care,Respiratory,76
+N,,,Influenza A (Not subtyped),,2026-11-03,2026-10-20,541 Finch Ave W,Valleyview Residence - 3 East,LTCH,Respiratory,77
+N,,,Unable to identify,,2026-10-26,2026-10-18,40 Playfair Ave,Villa Colombo Homes for the Aged - 2 Fusco South,LTCH,Respiratory,78
+N,,,COVID-19,,2026-11-05,2026-10-17,66 Roncesvalles Ave,Copernicus Lodge - 3 South,LTCH,Respiratory,79
+N,,,Enterovirus/ Rhinovirus,,2026-10-25,2026-10-16,2030 McNicoll Ave,Mon Sheong Scarborough - 3 South,LTCH,Respiratory,80
+N,,,Influenza A (Not subtyped),,2026-10-23,2026-10-15,3560 Bathurst St,Baycrest Hospital - H5W,Hospital-Chronic Care,Respiratory,81
+N,,,COVID-19,,2026-11-06,2026-10-15,1 Kenton Dr,One Kenton Place - 2nd & 3rd Fl,Retirement Home,Respiratory,82
+N,,,Rhinovirus,,2026-10-25,2026-10-15,621 Runnymede Rd,Runnymede Long Term Care - 4W,LTCH,Respiratory,83
+N,,,Enterovirus/ Rhinovirus,,2026-10-21,2026-10-13,130 Midland Ave,Midland Gardens Care Community - 2nd Fl,LTCH,Respiratory,84
+N,,,COVID-19,,2026-10-19,2026-10-13,200 Church St,Reactivation Care Centre - Church Site - Trillium Health Partners - Unit 1C,Hospital-Acute Care,Respiratory,85
+N,,,COVID-19,,2026-10-22,2026-10-13,621 Runnymede Rd,Runnymede Long Term Care - 2E,LTCH,Respiratory,86
+N,,,Rotavirus,,2026-10-19,2026-10-13,621 Runnymede Rd,Runnymede Long Term Care - 5 East,LTCH,Enteric,87
+N,,,Influenza A (Not subtyped),,2026-11-01,2026-10-10,439 Sherbourne St,Fudger House - 1 West & 2 East,LTCH,Respiratory,88
+N,,,Rhinovirus,,2026-10-27,2026-10-10,2075 Bayview Ave,Sunnybrook Veterans Centre - LFSE,LTCH,Respiratory,89
+N,,,COVID-19,,2026-10-22,2026-10-09,399 Bathurst St,Toronto Western Hospital - 5B,Hospital-Acute Care,Respiratory,90
+N,,,Parainfluenza,,2026-10-17,2026-10-08,1800 O'Connor Dr,Harmony Hills Care Community - 1A,LTCH,Respiratory,91
+N,,,Enterovirus/ Rhinovirus,,2026-10-25,2026-10-08,9 Neilson Rd,Seven Oaks - 1st Fl,LTCH,Respiratory,92
+N,,,Influenza A (H1N1),,2026-10-20,2026-10-07,2233 Kipling Ave,Kipling Acres - Humber - 1st Fl,LTCH,Respiratory,93
+N,,,COVID-19,,2026-10-24,2026-10-06,225 St. George St,St. George Care Community - 2nd Fl,LTCH,Respiratory,94
+N,,,Rhinovirus,,2026-10-14,2026-10-05,439 Sherbourne St,Fugder House Ltch - 3 E,LTCH,Respiratory,95
+N,,,COVID-19,,2026-10-21,2026-10-04,520 Markham Rd,Cedarbrook Transitional Care Unit - 6th Fl,Retirement Home,Respiratory,96
+N,,,Enterovirus/ Rhinovirus,,2026-10-17,2026-10-04,9 Neilson Rd,Seven Oaks - 3rd Fl,LTCH,Respiratory,97
+N,,,Rhinovirus,,2026-10-16,2026-10-04,40 Playfair Ave,Villa Colombo Homes For The Aged - 5 Fusco North & South,LTCH,Respiratory,98
+N,,,Rhinovirus,,2026-10-15,2026-10-03,1800 O'Connor Dr,Harmony Hills Care Community - 3B,LTCH,Respiratory,99
+N,,,Enterovirus/ Rhinovirus,,2026-10-19,2026-10-03,148 Markham Rd,Scarborough Retirement Residence,Retirement Home,Respiratory,100
+N,,,Rhinovirus,,2026-10-15,2026-10-02,1925 Steeles Ave E,Gibson Long Term Care - 4th Fl,LTCH,Respiratory,101
+N,,,Influenza A (Not subtyped),,2026-10-12,2026-10-01,550 Cummer Ave,Extenicare Bayview - 1st Fl West Unit,LTCH,Respiratory,102
+N,,,Enterovirus/ Rhinovirus,,2026-10-15,2026-10-01,40 Bell Estate Rd,Ina Grafton Gage Home - 4th Fl,LTCH,Respiratory,103
+N,,,COVID-19,,2026-10-21,2026-10-01,225 St. George St,St. George Care Community - 4th Fl,LTCH,Respiratory,104
+N,,,COVID-19,,2026-10-11,2026-09-30,54 Foxbar Rd,Bradgate Arms - 6th Fl,Retirement Home,Respiratory,105
+N,,,Unable to identify,,2026-10-09,2026-09-29,1925 Steeles Ave E,Chartwell Gibson Long Term Care - 1st Fl,LTCH,Respiratory,106
+N,,,COVID-19,,2026-10-12,2026-09-29,200 Church St,RCC - Sunnybrook Hospital - Church Site - A3S,Hospital-Acute Care,Respiratory,107
+N,,,Rhinovirus,,2026-10-09,2026-09-28,1 Northwestern Ave,Harold and Grace Baker Centre - 5th Fl,Retirement Home,Respiratory,108
+N,,,Metapneumovirus,,2026-10-08,2026-09-28,767 Royal York Rd,Ivan Franko Home - 3 West,LTCH,Respiratory,109
+N,,,Parainfluenza,,2026-10-08,2026-09-28,60 Richview Rd,Ukrainian Canadian Care Centre - 3rd Fl,LTCH,Respiratory,110
+N,,,COVID-19,,2026-10-08,2026-09-26,17 Maplewood Ave,Arirang Korean Long Term Care - 4th Fl,LTCH,Respiratory,111
+N,,,Influenza A (Not subtyped),,2026-10-02,2026-09-26,1 Bridgepoint Dr,Hennick Bridgepoint Hospital - 8S,Hospital-Chronic Care,Respiratory,112
+N,,,Rhinovirus,,2026-10-05,2026-09-25,3015 Lawrence Ave E,Rockcliffe Care Community - 3rd Fl,LTCH,Respiratory,113
+N,,,Unable to identify,,2026-10-07,2026-09-25,2245 Lawrence Ave W,The Village of Humber Heights - 1st Fl Lambton,LTCH,Respiratory,114
+N,,,COVID-19,,2026-10-04,2026-09-24,351 Christie St,Castleview Wychwood Towers - 2C,LTCH,Respiratory,115
+N,,,COVID-19,,2026-10-12,2026-09-24,60 Richview Rd,Ukrainian Canadian Care Centre,LTCH,Respiratory,116
+N,,,COVID-19,,2026-10-01,2026-09-23,1001 Queen St W,Centre for Addiction and Mental Health - PRT 7,Hospital-Psychiatric,Respiratory,117
+N,,,COVID-19,,2026-10-01,2026-09-23,205 Cummer Ave,Cummer Lodge - 3N,LTCH,Respiratory,118
+N,,,COVID-19,,2026-11-01,2026-09-23,420 The East Mall,Eatonville Care Centre,LTCH,Respiratory,119
+N,,,Rhinovirus,,2026-10-09,2026-09-23,22 Norfinch Dr,Norfinch Care Community - Unit 1A & 2A,LTCH,Respiratory,120
+N,,,Enterovirus/ Rhinovirus,,2026-10-03,2026-09-23,4 Teddington Park Ave,The Teddington Retirement Residence - 4th Fl,Retirement Home,Respiratory,121
+N,,,COVID-19,,2026-10-16,2026-09-22,2109 Finch Ave W,Humber Meadows Long Term Care,LTCH,Respiratory,122
+N,,,Enterovirus/ Rhinovirus,,2026-09-29,2026-09-22,2 Buchan Crt,NYGH - Seniors' Health Centre - 1st Fl,LTCH,Respiratory,123
+N,,,Rhinovirus,,2026-10-01,2026-09-22,9 Neilson Rd,Seven Oaks - 4th Fl,LTCH,Respiratory,124
+N,,,Influenza A (Not subtyped),,2026-10-05,2026-09-21,102 Craiglee Dr,Craiglee Nursing Home - 2 East,LTCH,Respiratory,125
+N,,,Unable to identify,,2026-09-25,2026-09-17,340 McCowan Rd,AgeCare Trilogy - 5th Fl,LTCH,Respiratory,126
+N,,,Unable to identify,,2026-10-02,2026-09-17,3015 Lawrence Ave E,Rockcliffe Care Community - 2nd Fl Primrose & Poinsettia,LTCH,Respiratory,127
+N,,,Unable to identify,,2026-09-30,2026-09-16,25 Brunswick Ave,The Kensington Gardens - South - 1E,LTCH,Respiratory,128
+N,,,Rhinovirus,,2026-09-30,2026-09-15,28 Halton St,Maynard Nursing Home,LTCH,Respiratory,129
+N,,,COVID-19,,2026-10-02,2026-09-15,3015 Lawrence Ave E,"Rockcliffe Care Community - Ground, 1st & 3rd Fl",LTCH,Respiratory,130
+N,,,COVID-19,,2026-09-24,2026-09-14,537 Finch Ave W,Forestview Retirement Residence - 2nd Fl,Retirement Home,Respiratory,131
+N,,,Rhinovirus,,2026-09-26,2026-09-14,262 St. Clair Ave W,The Russell Hill Retirement Residence - 4th Fl,Retirement Home,Respiratory,132
+N,,,Enterovirus/ Rhinovirus,,2026-09-23,2026-09-14,2245 Lawrence Ave W,The Village of Humber Heights Retirement Home - 4th Fl,Retirement Home,Respiratory,133
+N,,,COVID-19,,2026-09-23,2026-09-14,40 Playfair Ave,Villa Colombo Home for the Aged - 4th Fl Fidani,LTCH,Respiratory,134
+N,,,Unable to identify,,2026-09-16,2026-09-13,1001 Queen St W,Centre for Addiction and Mental Health - MWS 4th Fl,Hospital-Psychiatric,Enteric,135
+N,,,Rhinovirus,,2026-10-01,2026-09-13,1925 Steeles Ave E,Chartwell Gibson Long Term Care Residence - 3rd Fl,LTCH,Respiratory,136
+N,,,Unable to identify,,2026-09-25,2026-09-13,40 Playfair Ave,Villa Colombo Homes for the Aged - 2nd Fidani,LTCH,Respiratory,137
+N,,,Rhinovirus,,2026-10-05,2026-09-12,102 Craiglee Dr,Craiglee Nursing Home - 1 West & 2 East,LTCH,Respiratory,138
+N,,,COVID-19,,2026-09-15,2026-09-09,17 Maplewood Ave,Arirang Korean Long Term Care - 4th Fl,LTCH,Respiratory,139
+N,,,Unable to identify,,2026-09-18,2026-09-09,40 Bell Estate Rd,Ina Grafton Gage Home - 3rd Fl East & West,LTCH,Respiratory,140
+N,,,Metapneumovirus,,2026-09-19,2026-09-09,1400 Kennedy Rd,Kennedy Lodge - Main Fl North,LTCH,Respiratory,141
+N,,,Influenza A ((H1N1)pdm09),,2026-09-19,2026-09-09,3760 Sheppard Ave E,Shepherd Lodge - 3 South,LTCH,Respiratory,142
+N,,,COVID-19,,2026-09-17,2026-09-09,3276 St. Clair Ave E,Unity Health Providence Health Centre - Unit D2,Hospital-Chronic Care,Respiratory,143
+N,,,Enterovirus/ Rhinovirus,,2026-09-19,2026-09-08,2 Buchan Crt,NYGH - Seniors' Health Centre - 1st Fl,Hospital-Chronic Care,Respiratory,144
+N,,,Enterovirus/ Rhinovirus,,2026-09-17,2026-09-08,150 Emmett Ave,UHN - West Park Long Term Care Centre - Weston & Mulholland,LTCH,Respiratory,145
+N,,,Rhinovirus,,2026-09-19,2026-09-08,303 Queens Dr,Weston Gardens Retirement Residence - 4th & 5th Fl,Retirement Home,Respiratory,146
+N,,,Rhinovirus,,2026-09-27,2026-09-07,25 Brunswick Ave,The Kensington Gardens - South - 3E,LTCH,Respiratory,147
+N,,,Unable to identify,,2026-09-20,2026-09-07,2311 McNicoll Ave,Yee Hong Centre Scarborough McNicoll - Ground Fl,LTCH,Respiratory,148
+N,,,Unable to identify,,2026-09-21,2026-09-06,40 Playfair Ave,Villa Colombo Homes for the Aged - 3rd Fl - Fusco South,LTCH,Respiratory,149
+N,,,Unable to identify,,2026-09-14,2026-09-03,92 Island Rd,Glen Rouge Community - 1st Fl Unit A - Wings 1 & 2,LTCH,Respiratory,150
+N,,,COVID-19,,2026-09-10,2026-09-02,3560 Bathurst St,Baycrest Apotex Centre - Jewish Home for the Aged - 4GS,LTCH,Respiratory,151
+N,,,Parainfluenza type 3,,2026-09-14,2026-08-31,3560 Bathurst St,Baycrest Apotex Centre - Jewish Home for the Aged - 2EI,LTCH,Respiratory,152
+N,,,Influenza A (Not subtyped),,2026-09-09,2026-08-31,2 Buchan Crt,NYGH - Seniors' Health Centre - 1st Fl,LTCH,Respiratory,153
+N,,,Unable to identify,,2026-09-16,2026-08-30,439 Sherbourne St,Fudger House - 3 West,LTCH,Respiratory,154
+N,,,Rhinovirus,,2026-09-08,2026-08-30,1860 Lawrence Ave E,The Wexford - 3rd Fl,LTCH,Respiratory,155
+N,,,COVID-19,,2026-09-03,2026-08-27,1400 Kennedy Rd,Kennedy Lodge - 2S,LTCH,Respiratory,156
+N,,,Influenza A (H1N1),,2026-09-12,2026-08-27,77 Main St,Main Street Terrace,LTCH,Respiratory,157
+N,,,Unable to identify,,2026-09-06,2026-08-27,621 Runnymede Rd,Runnymede Long Term Care - 2 West,LTCH,Respiratory,158
+N,,,Rhinovirus,,2026-09-04,2026-08-27,160 Wellesley St E,Wellesley Central Place - 2 West,LTCH,Respiratory,159
+N,,,Metapneumovirus,,2026-09-08,2026-08-25,1400 Kennedy Rd,Kennedy Lodge - 2N,LTCH,Respiratory,160
+N,,,Coronavirus*,,2026-08-28,2026-08-24,740 Pape Ave,Nisbet Lodge - 7th Fl,LTCH,Respiratory,161
+N,,,COVID-19,,2026-09-02,2026-08-22,61 Fairfax Cres,Presentation Manor - 4th Fl,Retirement Home,Respiratory,162
+N,,,Rhinovirus,,2026-09-04,2026-08-21,2233 Kipling Ave,Kipling Acres - Highfield North,LTCH,Respiratory,163
+N,,,Respiratory syncytial virus,,2026-08-29,2026-08-19,5 Resurrection Rd,Labdara Lithuanian Nursing Home - 2nd Fl - Unit 2,LTCH,Respiratory,164
+N,,,COVID-19,,2026-08-28,2026-08-19,285 Cummer Ave,SHSC - St. John's Rehabilitation Hospital - A3,Hospital-Chronic Care,Respiratory,165
+N,,,Rhinovirus,,2026-09-01,2026-08-18,40 Bell Estate Rd,Ina Grafton Gage Home - 2nd Fl,LTCH,Respiratory,166
+N,,,COVID-19,,2026-08-25,2026-08-17,60 Richview Rd,Ukrainian Canadian Care Centre  - 2nd Fl,LTCH,Respiratory,167
+N,,,Rhinovirus,,2026-08-24,2026-08-13,25 Centennial Park Rd,Centennial Park Place,Retirement Home,Respiratory,168
+N,,,Enterovirus/ Rhinovirus,,2026-08-26,2026-08-13,3830 Lawrence Ave E,Extendicare Scarborough,LTCH,Respiratory,169
+N,,,Parainfluenza,,2026-08-26,2026-08-12,14 Cross St,Fairview Nursing Home - 2nd Fl,LTCH,Respiratory,170
+N,,,Enterovirus/ Rhinovirus,,2026-08-28,2026-08-12,1860 Lawrence Ave E,The Wexford - 2nd & 6th Fl,LTCH,Respiratory,171
+N,,,Rhinovirus,,2026-08-28,2026-08-10,621 Runnymede Rd,Runnymede Long Term Care - 3 West & 3 East,LTCH,Respiratory,172
+N,,,Rhinovirus,,2026-08-17,2026-08-06,340 McCowan Rd,Age Care Trilogy - 6th Fl,LTCH,Respiratory,173
+N,,,Rhinovirus,,2026-08-12,2026-08-06,3560 Bathurst St,Baycrest Hospital - H4 West,Hospital-Chronic Care,Respiratory,174
+N,,,Parainfluenza,,2026-08-15,2026-08-04,70 Humberline Dr,Deerwood Creek Community - 1st & 3rd Fl,LTCH,Respiratory,175
+N,,,Rhinovirus,,2026-08-20,2026-08-04,60 Guildwood Pky,"Extendicare Guildwood - Spur 1 West, Spur 2 West & Spur 3 East",LTCH,Respiratory,176
+N,,,Coronavirus*,,2026-08-13,2026-08-04,740 Pape Ave,Nisbet Lodge - 6th Fl,LTCH,Respiratory,177
+N,,,COVID-19,,2026-08-17,2026-08-03,303 Queens Dr,Weston Gardens TCU - 2nd Fl,Retirement Home,Respiratory,178
+N,,,Parainfluenza,,2026-08-13,2026-08-01,36 D'Arcy St,Mon Sheong Home for the Aged- 2F,LTCH,Respiratory,179
+N,,,Unable to identify,,2026-08-08,2026-07-31,66 Roncesvalles Ave,Copernicus Lodge - 3N,LTCH,Respiratory,180
+N,,,Parainfluenza type 4,,2026-08-12,2026-07-30,2560 Bathurst St,Baycrest Apotex Nursing Home - H3 West,Hospital-Chronic Care,Respiratory,181
+N,,,Rhinovirus,,2026-08-13,2026-07-30,1800 O'Connor Dr,Harmony Hills Care Community - 2B,LTCH,Respiratory,182
+N,,,Unable to identify,,2026-08-12,2026-07-28,4 Teddington Park Ave,The Teddington Retirement Residence - 4th Fl,Retirement Home,Respiratory,183
+N,,,Unable to identify,,2026-08-07,2026-07-27,306 Finch Ave,Carefree Lodge - 1st Fl,LTCH,Respiratory,184
+N,,,Rhinovirus,,2026-08-07,2026-07-27,420 The East Mall,Eatonville Care Centre - 5th Fl,LTCH,Respiratory,185
+N,,,Rhinovirus,,2026-08-05,2026-07-27,439 Sherbourne St,Fudger House - 2W,LTCH,Respiratory,186
+N,,,Enterovirus/ Rhinovirus,,2026-08-14,2026-07-27,4001 Leslie St,North York General Hospital - 7N,Hospital-Acute Care,Respiratory,187
+N,,,Unable to identify,,2026-08-07,2026-07-27,2245 Lawrence Ave W,The Village of Humber Heights - 2nd Fl East,LTCH,Respiratory,188
+N,,,Parainfluenza,,2026-08-11,2026-07-24,9 Neilson Rd,Seven Oaks - 2nd Fl,LTCH,Respiratory,189
+N,,,Rhinovirus,,2026-08-04,2026-07-24,9 Neilson Rd,Seven Oaks - 4th Fl,LTCH,Respiratory,190
+N,,,Unable to identify,,2026-07-28,2026-07-22,40 Old Kingston Rd,Ehatare Nursing Home - 4th Fl,LTCH,Respiratory,191
+N,,,Rhinovirus,,2026-08-01,2026-07-21,514 Finch Ave W,Valleyview Residence - 2W & 4W,LTCH,Respiratory,192
+N,,,Rhinovirus,,2026-07-30,2026-07-21,40 Playfair Ave,Villa Colombo Homes for the Aged - 4 Fusco West,LTCH,Respiratory,193
+N,,,Rhinovirus,,2026-08-10,2026-07-19,2109 Finch Ave W,Humber Meadows - 6 South,LTCH,Respiratory,194
+N,,,Rhinovirus,,2026-07-25,2026-07-16,3560 Bathurst St,Baycrest Apotex - 4RF,LTCH,Respiratory,195
+N,,,Legionella pneumophila,,2026-09-04,2026-07-16,351 Christie St,Castleview Wychwood Towers,LTCH,Respiratory,196
+N,,,COVID-19,,2026-07-22,2026-07-15,1 Bridgepoint Dr,Hennick Bridgepoint Hospital - 6 South,Hospital-Chronic Care,Respiratory,197
+N,,,Rhinovirus,,2026-07-24,2026-07-13,3560 Bathurst St,Baycrest Apotex - 7RF,LTCH,Respiratory,198
+N,,,COVID-19,,2026-08-04,2026-07-13,1925 Steeles Ave,"Gibson Long Term Care Residence - 2nd, 3rd & 4th Fl",LTCH,Respiratory,199
+N,,,COVID-19,,2026-07-21,2026-07-11,40 Old Kingston Rd,Ehatare Nursing Home - 4th Fl,LTCH,Respiratory,200
+N,,,Rhinovirus,,2026-07-22,2026-07-11,25 Brunswick Ave,Kensington Gardens - 1W,LTCH,Respiratory,201
+N,,,Parainfluenza,,2026-07-17,2026-07-10,130 Dunn Ave,UHN - TRI - Bickle Centre - South 4,Hospital-Chronic Care,Respiratory,202
+N,,,Unable to identify,,2026-07-23,2026-07-08,200 Dawes Rd,True Davidson Acres - 4E & W,LTCH,Respiratory,203
+N,,,Rhinovirus,,2026-07-20,2026-07-06,2100 Bloor St W,Chartwell Grenadier Retirement Residence - 4th Fl,Retirement Home,Respiratory,204
+N,,,Enterovirus/ Rhinovirus,,2026-07-21,2026-07-06,3555 Danforth Ave,Chester Village - 2nd Fl,LTCH,Respiratory,205
+N,,,Metapneumovirus,,2026-07-13,2026-07-06,3276 St Clair Ave E,Unity Health Toronto - Houses of Providence - 1W Maple,Hospital-Chronic Care,Respiratory,206
+N,,,Metapneumovirus,,2026-07-21,2026-07-05,2233 Kipling Ave,Kipling Acres - 3rd Fl North,LTCH,Respiratory,207
+N,,,Enterovirus/ Rhinovirus,,2026-07-28,2026-07-02,40 Playfair Ave,Villa Colombo Homes for the Aged - 4 Fusco North,LTCH,Respiratory,208
+N,,,Rhinovirus,,2026-07-10,2026-06-29,225 St. George St,St. George Care Community - 1st Fl,LTCH,Respiratory,209
+N,,,Parainfluenza,,2026-07-03,2026-06-29,1860 Lawrence Ave E,The Wexford - 5th Fl,LTCH,Respiratory,210
+N,,,Unable to identify,,2026-07-07,2026-06-29,60 Richview Rd,Ukrainian Canadian Care Centre - 3rd Fl,LTCH,Respiratory,211
+N,,,Enterovirus/ Rhinovirus,,2026-07-15,2026-06-28,160 Wellesley St E,Wellesley Central Place - 4W,LTCH,Respiratory,212
+N,,,Enterovirus/ Rhinovirus,,2026-07-06,2026-06-26,2075 Bayview Ave,Sunnybrook Health Sciences Centre - GPICU,Hospital-Acute Care,Respiratory,213
+N,,,COVID-19,,2026-07-02,2026-06-25,550 University Ave,Toronto Rehabilitation Institute - University Centre - 11 South,Hospital-Chronic Care,Respiratory,214
+N,,,Parainfluenza,,2026-07-03,2026-06-24,40 Playfair Ave,Villa Colombo Homes for the Aged - 2 Fidani,LTCH,Respiratory,215
+N,,,Rhinovirus,,2026-07-03,2026-06-22,550 Cummer Ave,Extendicare Bayview - West & South,LTCH,Respiratory,216
+N,,,Rhinovirus,,2026-07-03,2026-06-22,2411 Lawrence Ave E,Hellenic Home for the Aged - Ground Fl Unit,LTCH,Respiratory,217
+N,,,CPE Colonization CPE Other (KPC),,2026-07-17,2026-06-19,2867 Ellesmere Rd,Scarborough Health Network - Centenary Hospital - 9 West,Hospital-Acute Care,Other,218
+N,,,CPE Colonization CPE Other (VIM),,2026-07-17,2026-06-17,2867 Ellesmere Rd,Scarborough Health Network - Centenary Hospital - 9 West,Hospital-Acute Care,Other,219
+N,,,Rhinovirus,,2026-06-24,2026-06-15,550 Cummer Ave,Extendicare Bayview - East Unit,LTCH,Respiratory,220
+N,,,Parainfluenza,,2026-06-28,2026-06-14,2030 McNicoll Ave,Mon Sheong Scarborough - 3 South,LTCH,Respiratory,221
+N,,,Unable to identify,,2026-06-19,2026-06-11,2245 Lawrence Ave W,The Village of Humber Heights - 1st Fl Lambton,LTCH,Respiratory,222
+N,,,Parainfluenza,,2026-06-18,2026-06-10,205 Cummer Ave,Cummer Lodge - 1st Fl - SCU,LTCH,Respiratory,223
+N,,,COVID-19,,2026-06-24,2026-06-10,1860 Lawrence Ave E,The Wexford - 5th Fl,Retirement Home,Respiratory,224
+N,,,Rhinovirus,,2026-06-22,2026-06-09,5 Resurrection Rd,Labdara Lithuanian Nursing Home - 2nd Fl,LTCH,Respiratory,225
+N,,,Enterovirus/ Rhinovirus,,2026-06-23,2026-06-09,795 Eglinton Ave E,Suomi-Koti Toronto Nursing Home - 7th Fl,LTCH,Respiratory,226
+N,,,Rhinovirus,,2026-06-14,2026-06-08,82 Buttonwood Ave,UHN - Reactivation Care Centre - Trillium Health Partners - 3E Pods A & B,Hospital-Chronic Care,Respiratory,227
+N,,,COVID-19,,2026-06-17,2026-06-06,80 Workman Way,Centre for Addiction and Mental Health - Queen Site - GAU B,Hospital-Chronic Care,Respiratory,228
+N,,,Metapneumovirus,,2026-06-16,2026-06-05,340 McCowan Rd,AgeCare Trilogy - 3rd Fl,LTCH,Respiratory,229
+N,,,Metapneumovirus,,2026-06-20,2026-06-05,2245 Lawrence Ave W,The Village of Humber Heights - 2nd Fl Egerton,Retirement Home,Respiratory,230
+N,,,Enterovirus/ Rhinovirus,,2026-06-13,2026-06-04,1400 Kennedy Rd,Kennedy Lodge - 3N,LTCH,Respiratory,231
+N,,,Metapneumovirus,,2026-06-13,2026-06-04,40 Playfair Ave,Villa Colombo Homes for the Aged - 4 Fusco West,LTCH,Respiratory,232
+N,,,Unable to identify,,2026-06-11,2026-06-03,15 Barberry Pl,Amica Bayview Village - 3rd Fl,Retirement Home,Respiratory,233
+N,,,Rhinovirus,,2026-06-11,2026-06-02,25 Centennial Park Rd,Centennial Park Place,Retirement Home,Respiratory,234
+N,,,Rhinovirus,,2026-06-09,2026-06-01,1400 Kennedy Rd,Kennedy Lodge - 1st Fl MS,LTCH,Respiratory,235
+N,,,Unable to identify,,2026-06-09,2026-05-31,1 Overland Dr,Better Living at Thompson House - 3rd Fl,LTCH,Respiratory,236
+N,,,Metapneumovirus,,2026-06-04,2026-05-26,60 Guildwood Pky,Extendicare Guildwood - West Wing Spur 3,LTCH,Respiratory,237
+N,,,Parainfluenza,,2026-06-20,2026-05-26,221 Milner Ave,Sts. Peter and Paul Residence - 3rd & 4th Fl,Retirement Home,Respiratory,238
+N,,,Parainfluenza,,2026-06-02,2026-05-22,200 Elizabeth St,UHN - Toronto General Hospital - 6ES,Hospital-Acute Care,Respiratory,239
+N,,,Unable to identify,,2026-06-03,2026-05-20,9 Neilson Rd,Seven Oaks - 1st Fl,LTCH,Respiratory,240
+N,,,Unable to identify,,2026-05-30,2026-05-19,40 Bell Estate Rd,Ina Grafton Gage Home - 3rd Fl,LTCH,Respiratory,241
+N,,,Rhinovirus,,2026-06-03,2026-05-19,1020 McNicoll Ave,Tendercare Living Centre,LTCH,Respiratory,242
+N,,,Enterovirus/ Rhinovirus,,2026-05-26,2026-05-19,140 Sherway Dr,Trillium Health Partners Centre for Continuing Care - 4th Fl,Hospital-Chronic Care,Respiratory,243
+N,,,COVID-19,,2026-06-01,2026-05-19,2311 McNicoll Ave,Yee Hong Centre - 5th Fl,LTCH,Respiratory,244
+N,,,COVID-19,,2026-05-28,2026-05-14,15 Barberry Pl,Amica Bayview Village,Retirement Home,Respiratory,245
+N,,,Respiratory syncytial virus,,2026-05-25,2026-05-14,3015 Lawrence Ave E,Rockcliffe Care Community - 2nd Fl,LTCH,Respiratory,246
+N,,,COVID-19,,2026-05-17,2026-05-11,305 Balliol St,Claremont Retirement Home - 5th Fl,Retirement Home,Respiratory,247
+N,,,Enterovirus/ Rhinovirus,,2026-05-20,2026-05-11,9 Neilson Rd,Seven Oaks - 4th Fl,LTCH,Respiratory,248
+N,,,Parainfluenza,,2026-05-20,2026-05-11,140 Sherway Dr,Trillium Health Partners - McCall Centre for Continuing Care - 2nd Fl,Hospital-Chronic Care,Respiratory,249
+N,,,Enterovirus/ Rhinovirus,,2026-05-27,2026-05-09,351 Christie St,Castleview Wychwood Towers - 3rd Fl Seaside,LTCH,Respiratory,250
+N,,,Coronavirus*,,2026-05-20,2026-05-09,740 Pape Ave,Nisbet Lodge - 4th Fl,LTCH,Respiratory,251
+N,,,Parainfluenza,,2026-05-21,2026-05-09,225 St. George St,St. George Care Community - 1st Fl,LTCH,Respiratory,252
+N,,,Metapneumovirus,,2026-05-26,2026-05-08,1860 Lawrence Ave E,The Wexford - 6th Fl,Retirement Home,Respiratory,253
+N,,,COVID-19,,2026-05-21,2026-05-08,3276 St. Clair Ave E,Unity Health Toronto - Houses of Providence - 3E Cedar & Aspen,LTCH,Respiratory,254
+N,,,Respiratory syncytial virus,,2026-05-26,2026-05-07,1000 Ellesmere Rd,Fieldstone Commons Care Community - 2A,LTCH,Respiratory,255
+N,,,Rhinovirus,,2026-05-18,2026-05-06,1955 Steeles Ave E,"Chartwell Gibson Retirement Home - 2nd, 4th & 5th Fl",Retirement Home,Respiratory,256
+N,,,COVID-19,,2026-05-24,2026-05-05,187 Wynford Dr,"Delmanor Wynford - 2nd, 3rd & 5th Fl",Retirement Home,Respiratory,257
+N,,,Unable to identify,,2026-05-21,2026-05-04,306 Finch Ave E,Carefree Lodge - 2 West,LTCH,Respiratory,258
+N,,,Enterovirus/ Rhinovirus,,2026-05-19,2026-05-04,14 Cross St,Fairview Nursing Home - 2nd Fl,LTCH,Respiratory,259
+N,,,Unable to identify,,2026-05-12,2026-05-04,1020 McNicoll Ave,McNicoll Manor - Moll Berczy Haus - 4th Fl,LTCH,Enteric,260
+N,,,Rhinovirus,,2026-05-21,2026-05-04,200 Dawes Rd,True Davidson Acres - 3rd Fl,LTCH,Respiratory,261
+N,,,COVID-19,,2026-05-16,2026-05-03,991 Millwood Rd,The Millwood Retirement Residence,Retirement Home,Respiratory,262
+N,,,Metapneumovirus,,2026-05-19,2026-05-02,9 Neilson Rd,Seven Oaks - 2nd Fl,LTCH,Respiratory,263
+N,,,Parainfluenza,,2026-05-19,2026-05-02,225 St. George St,St. George Care Community - 5th Fl,LTCH,Respiratory,264
+N,,,Norovirus,,2026-05-14,2026-05-01,148 Markham Rd,Scarborough Retirement Residence,Retirement Home,Enteric,265
+N,,,Rhinovirus,,2026-05-13,2026-05-01,225 St. George St,St. George Care Community - 3rd Fl,LTCH,Respiratory,266
+N,,,Unable to identify,,2026-05-10,2026-05-01,3276 St. Clair Ave E,Unity Health Toronto - Houses of Providence - 1E Birch & Redwood,LTCH,Respiratory,267
+N,,,Norovirus,,2026-05-19,2026-04-30,1020 McNicoll Ave,Toronto Grace Health Care - Specialized Care Unit,LTCH,Enteric,268
+N,,,Enterovirus/ Rhinovirus,,2026-05-13,2026-04-29,3760 Sheppard Ave E,Shepherd Lodge - 6th Fl North Side,LTCH,Respiratory,269
+N,,,Respiratory syncytial virus,,2026-05-06,2026-04-29,1 Bridgepoint Dr,Sinai Health System - Hennick Bridgepoint Hospital - HBH 3N,Hospital-Chronic Care,Respiratory,270
+N,,,Unable to identify,,2026-05-21,2026-04-29,3276 St. Clair Ave E,Unity Health - Houses of Providence - 3E Cedar & Aspen,Hospital-Chronic Care,Respiratory,271
+N,,,COVID-19,,2026-05-20,2026-04-27,1 Northwestern Ave,Harold and Grace Baker - C Wing,LTCH,Respiratory,272
+N,,,COVID-19,,2026-05-04,2026-04-27,500 Kingston Rd,TEHN - Atrium at Kew Beach - 2nd Fl,Hospital-Chronic Care,Respiratory,273
+N,,,Rhinovirus,,2026-05-07,2026-04-27,200 Dawes Rd,True Davidson Acres - 2E 2nd Fl,LTCH,Respiratory,274
+N,,,COVID-19,,2026-05-04,2026-04-24,70 Humberline Dr,Deerwood Creek Community - Unit 3B - Ivywoods,LTCH,Respiratory,275
+N,,,Rhinovirus,,2026-05-03,2026-04-24,439 Sherbourne St,Fudger House - 1 East,LTCH,Respiratory,276
+N,,,Respiratory syncytial virus,,2026-05-03,2026-04-24,1 Kenton Dr,One Kenton Place - 3rd Fl,Retirement Home,Respiratory,277
+N,,,Metapneumovirus,,2026-05-26,2026-04-23,130 Midland Ave,Midland Gardens - 6th Fl,LTCH,Respiratory,278
+N,,,Metapneumovirus,,2026-05-08,2026-04-23,9 Neilson Rd,Seven Oaks - 5th Fl,LTCH,Respiratory,279
+N,,,COVID-19,,2026-05-04,2026-04-22,551 Conlins Rd,Extendicare Rouge Valley - 3rd Fl Morrish,LTCH,Respiratory,280
+N,,,Enterovirus,Rhinovirus,2026-05-02,2026-04-21,205 Cummer Ave,Cummer Lodge - 3 North,LTCH,Respiratory,281
+N,,,COVID-19,,2026-05-04,2026-04-21,5351 Yonge St,"Delmanor Northtown - 2nd, 3rd, 4th & 5th Fl",Retirement Home,Respiratory,282
+N,,,Parainfluenza,,2026-05-20,2026-04-21,2233 Kipling Ave,Kipling Acres - 2nd Fl,LTCH,Respiratory,283
+N,,,Unable to identify,,2026-05-01,2026-04-20,3830 Lawrence Ave E,Extendicare Scarborough - 2nd Fl,LTCH,Respiratory,284
+N,,,Parainfluenza,,2026-04-30,2026-04-20,1000 Ellesmere Rd,Fieldstone Commons Care Community - 2B,LTCH,Respiratory,285
+N,,,Unable to identify,,2026-05-10,2026-04-20,45 Brunswick Ave,The Kensington Gardens (North Building) - 3 West,LTCH,Respiratory,286
+N,,,Metapneumovirus,,2026-05-08,2026-04-20,59 Lawson Rd,Tony Stacey Centre for Veterans' Care,LTCH,Respiratory,287
+N,,,Respiratory syncytial virus,,2026-05-16,2026-04-20,82 Buttonwood Ave,UHN - RCC - Trillium Health Partners - 3E Pod A & C,Hospital-Chronic Care,Respiratory,288
+N,,,Rhinovirus,,2026-05-01,2026-04-18,45 Brunswick Ave,The Kensington Gardens (North Building) - 1st Fl East,LTCH,Respiratory,289
+N,,,Enterovirus/ Rhinovirus,,2026-05-06,2026-04-17,3830 Lawrence Ave E,Extendicare Scarborough - 2nd Fl,LTCH,Respiratory,290
+N,,,Coronavirus*,,2026-05-12,2026-04-17,36 D'Arcy St,Mon Sheong Home for the Aged - 3rd Fl,LTCH,Respiratory,291
+N,,,Metapneumovirus,,2026-04-26,2026-04-17,60 Richview Rd,Ukrainian Canadian Care Centre - 3rd Fl,LTCH,Respiratory,292
+N,,,COVID-19,,2026-04-27,2026-04-16,3560 Bathurst St,Baycrest Hospital - 7E,Hospital-Chronic Care,Respiratory,293
+N,,,Respiratory syncytial virus,,2026-05-05,2026-04-16,1860 Lawrence Ave E,The Wexford - 7th Fl,LTCH,Respiratory,294
+N,,,Metapneumovirus,,2026-04-24,2026-04-16,3276 St. Clair Ave E,Unity Health Toronto - Houses of Providence - 4E Sumac & Juniper,LTCH,Respiratory,295
+N,,,COVID-19,,2026-04-26,2026-04-15,55 Belmont St,Belmont House - 4 Walker Wing (4WW),LTCH,Respiratory,296
+N,,,Parainfluenza,,2026-04-20,2026-04-15,520 Markham Rd,Cedarbrook Transitional Care Unit - 5th Fl,Retirement Home,Respiratory,297
+N,,,Enterovirus/ Rhinovirus,,2026-04-22,2026-04-15,140 Sherway Dr,McCall Centre for Continuing Care - 3rd Fl,Hospital-Chronic Care,Respiratory,298
+N,,,Unable to identify,,2026-04-28,2026-04-14,187 Wynford Dr,Delmanor Wynford,Retirement Home,Respiratory,299
+N,,,Rhinovirus,,2026-04-26,2026-04-13,3276 St. Clair Ave E,Unity Health - Houses of Providence - 3W Walnut & Popular,LTCH,Respiratory,300
+N,,,Rhinovirus,,2026-04-23,2026-04-13,150 Emmett Ave,West Park Long Term Care Centre - Weston & Mulholland,LTCH,Respiratory,301
+N,,,COVID-19,,2026-05-04,2026-04-12,880 Lawrence Ave E,Greenview Lodge - 3rd Fl,Retirement Home,Respiratory,302
+N,,,Unable to identify,,2026-04-18,2026-04-12,45 Brunswick Ave,The Kensington Gardens (North Building) - North 1 West,LTCH,Enteric,303
+N,,,Unable to identify,,2026-04-22,2026-04-11,2701 St. Clair Ave E,St. Clair O'Connor Community Nursing Home,LTCH,Respiratory,304
+N,,,Metapneumovirus,,2026-04-21,2026-04-09,2030 McNicoll Ave,Mon Sheong Scarborough - 2N,LTCH,Respiratory,305
+N,,,Respiratory syncytial virus,,2026-05-01,2026-04-08,285 Cummer Ave,Sunnybrook Health Sciences Centre - St. John's Rehab - A2,Hospital-Chronic Care,Respiratory,306
+N,,,Norovirus,,2026-04-13,2026-04-08,555 University Ave,The Hospital for Sick Children - 6A,Hospital-Acute Care,Enteric,307
+N,,,Respiratory syncytial virus,,2026-04-15,2026-04-07,1400 Kennedy Rd,Kennedy Lodge - 2N,LTCH,Respiratory,308
+N,,,Unable to identify,,2026-04-16,2026-04-07,2881 Eglinton Ave E,McCowan Retirement Residence,Retirement Home,Respiratory,309
+N,,,Metapneumovirus,,2026-04-16,2026-04-07,2881 Eglinton Ave E,McCowan Retirement Residence - 2nd & 4th Fl,Retirement Home,Respiratory,310
+N,,,Metapneumovirus,,2026-04-24,2026-04-07,2867 Ellesmere Rd,Scarborough Health Network - Centenary Hospital - 5E,Hospital-Acute Care,Respiratory,311
+N,,,Metapneumovirus,,2026-04-24,2026-04-07,2070 Bayview Ave,Sunnybrook Health Sciences Centre - C4,Hospital-Acute Care,Respiratory,312
+N,,,Coronavirus*,,2026-04-22,2026-04-06,40 Bell Estate Rd,Ina Grafton Gage Home - Unit 3 East,LTCH,Respiratory,313
+N,,,Respiratory syncytial virus,,2026-04-15,2026-04-06,22 Norfinch Dr,Norfinch Care Community - Unit 2A,LTCH,Respiratory,314
+N,,,Norovirus,,2026-04-18,2026-04-06,345 Sherbourne St,The Rekai Centre at Sherbourne Place - 3rd Fl,LTCH,Enteric,315
+N,,,Respiratory syncytial virus,,2026-04-25,2026-04-05,285 Cummer Ave,Sunnybrook Health Sciences Centre - St. John's Rehab - A1,Hospital-Chronic Care,Respiratory,316
+N,,,Coronavirus*,,2026-05-02,2026-04-05,40 Playfair Ave,Villa Colombo Homes for the Aged - 4th Fl Fidani,LTCH,Respiratory,317
+N,,,Coronavirus*,,2026-04-08,2026-04-02,495 The West Mall,AgeCare Westbury Long Term Care Residence - 3rd Fl,LTCH,Respiratory,318
+N,,,Unable to identify,,2026-04-14,2026-04-02,4005 Eglinton Ave W,Chartwell Scarlett Heights - 2nd Fl,Retirement Home,Respiratory,319
+N,,,COVID-19,,2026-04-19,2026-04-02,2245 Lawrence Ave W,The Village of Humber Heights - 1st Fl East,LTCH,Respiratory,320
+N,,,Respiratory syncytial virus,,2026-04-10,2026-04-02,2245 Lawrence Ave W,The Village of Humber Heights - 2nd Fl East (Emma),Retirement Home,Respiratory,321
+N,,,Metapneumovirus,,2026-04-16,2026-04-01,55 Belmont St,Belmont House - 2 Walker Wing (2WW),LTCH,Respiratory,322
+N,,,COVID-19,,2026-04-10,2026-04-01,140 Sherway Dr,McCall Centre for Continuing Care - 4th Fl,Hospital-Chronic Care,Respiratory,323
+N,,,Enterovirus/ Rhinovirus,,2026-04-16,2026-03-31,1340 York Mills Rd,Rayoak Place - 1st Fl,Retirement Home,Respiratory,324
+N,,,Respiratory syncytial virus,,2026-04-08,2026-03-30,495 The West Mall,AgeCare Westbury Long Term Care Residence - 8th Fl,LTCH,Respiratory,325
+N,,,Unable to identify,,2026-04-10,2026-03-30,866 Sheppard Ave W,Aspira Kensington Place Retirement Living - 6th Fl,Retirement Home,Respiratory,326
+N,,,Respiratory syncytial virus,,2026-04-15,2026-03-30,1 Overland Dr,Better Living at Thompson House - 3rd & 4th Fl,LTCH,Respiratory,327
+N,,,Rhinovirus,,2026-04-08,2026-03-30,1800 O'Connor Dr,Harmony Hills Care Community - 3B,LTCH,Respiratory,328
+N,,,Parainfluenza,,2026-04-20,2026-03-30,28 Halton St,Maynard Nursing Home,LTCH,Respiratory,329
+N,,,COVID-19,,2026-04-11,2026-03-29,4005 Eglinton Ave W,Chartwell Scarlett Heights - 7th Fl,Retirement Home,Respiratory,330
+N,,,Norovirus,,2026-04-07,2026-03-29,65 Livingston Rd,Venvi Guildwood Retirement Residence,Retirement Home,Enteric,331
+N,,,COVID-19,,2026-04-10,2026-03-28,77 Main St,Main Street Terrace - 2nd Fl,LTCH,Respiratory,332
+N,,,COVID-19,,2026-04-05,2026-03-27,82 Buttonwood Ave,UHN - RCC - Trillium Health Partners - 3E Pod B,Hospital-Chronic Care,Respiratory,333
+N,,,COVID-19,,2026-04-10,2026-03-26,2233 Kipling Ave,Kipling Acres - 1st Fl Beaumont Unit,LTCH,Respiratory,334
+N,,,Respiratory syncytial virus,,2026-03-29,2026-03-25,650 Church St,The Salvation Army - Toronto Grace Health Centre - CCC 5,Hospital-Chronic Care,Respiratory,335
+N,,,Coronavirus*,,2026-04-19,2026-03-25,400 The West Mall,Wesburn Manor - 3 South,LTCH,Respiratory,336
+N,,,Respiratory syncytial virus,,2026-04-01,2026-03-23,1000 Ellesmere Rd,Fieldstone Commons Care Community - 3A,LTCH,Respiratory,337
+N,,,Parainfluenza,,2026-04-08,2026-03-23,2233 Kipling Ave,Kipling Acres - 3rd Fl South,LTCH,Respiratory,338
+N,,,Coronavirus*,,2026-04-03,2026-03-23,3197 Lakeshore Blvd W,Lakeshore Lodge - 4th Fl,LTCH,Respiratory,339
+N,,,Metapneumovirus,,2026-04-08,2026-03-22,55 Belmont St,Belmont House - 5 Walker Wing (5WW),LTCH,Respiratory,340
+N,,,Unable to identify,,2026-04-05,2026-03-20,1000 Ellesmere Rd,Fieldstone Commons Care Community - 1A,LTCH,Respiratory,341
+N,,,Coronavirus*,,2026-03-23,2026-03-20,1000 Ellesmere Rd,Fieldstone Commons Care Community - 3A,LTCH,Respiratory,342
+N,,,Respiratory syncytial virus,,2026-03-26,2026-03-20,148 Markham Rd,Scarborough Retirement Residence - 7th Fl,Retirement Home,Respiratory,343
+N,,,COVID-19,,2026-04-07,2026-03-19,3760 Sheppard Ave E,Shepherd Lodge - 5N,LTCH,Respiratory,344
+N,,,COVID-19,,2026-04-10,2026-03-19,3276 St. Clair Ave E,Unity Health Toronto - Providence Healthcare - A4,Hospital-Chronic Care,Respiratory,345
+N,,,COVID-19,,2026-03-29,2026-03-17,2245 Lawrence Ave W,Village of Humber Heights - 1st Fl,LTCH,Respiratory,346
+N,,,COVID-19,,2026-03-23,2026-03-16,3197 Lakeshore Blvd W,Lakeshore Lodge - 2S,LTCH,Respiratory,347
+N,,,COVID-19,,2026-03-26,2026-03-16,3050 Lawrence Ave E,Scarborough Health Network - General Hospital - T7,Hospital-Acute Care,Respiratory,348
+N,,,Norovirus,,2026-03-29,2026-03-15,1800 O'Connor Dr,Harmony Hills Care Community - 1A & 3A,LTCH,Enteric,349
+N,,,Coronavirus*,,2026-03-26,2026-03-14,1800 O'Connor Dr,Harmony Hills Care Community - 2A,LTCH,Respiratory,350
+N,,,Enterovirus/ Rhinovirus,,2026-03-31,2026-03-13,1925 Steeles Ave E,Gibson Long Term Care Residence - 1st Fl,LTCH,Respiratory,351
+N,,,Metapneumovirus,,2026-04-02,2026-03-13,36 D'Arcy St,Mon Sheong Home for the Aged - 4th & 5th Fl,LTCH,Respiratory,352
+N,,,Unable to identify,,2026-03-24,2026-03-13,122 Tyndall Ave,Norwood Nursing Home - 2nd Fl,LTCH,Respiratory,353
+N,,,Respiratory syncytial virus,,2026-03-22,2026-03-12,767 Royal York Rd,Ivan Franko Home - 3rd Fl East & South,LTCH,Respiratory,354
+N,,,Respiratory syncytial virus,,2026-03-20,2026-03-11,5935 Bathurst St,Cheltenham Care Community - 2nd Fl South,LTCH,Respiratory,355
+N,,,Parainfluenza,,2026-03-25,2026-03-11,102 Craiglee Dr,Craiglee Nursing Home - 2E,LTCH,Respiratory,356
+N,,,Unable to identify,,2026-03-22,2026-03-11,767 Royal York Rd,Ivan Franko Home - 1st Fl,LTCH,Respiratory,357
+N,,,Respiratory syncytial virus,,2026-03-21,2026-03-10,1 Northwestern Ave,Harold and Grace Baker Centre - Wing A,LTCH,Respiratory,358
+N,,,Respiratory syncytial virus,,2026-03-16,2026-03-09,2920 Lawrence Ave E,Bendale Acres - CSU,LTCH,Respiratory,359
+N,,,Coronavirus*,,2026-03-30,2026-03-09,70 Humberline Dr,Deerwood Creek Community - 3rd Fl - 3A (Westney Heights),LTCH,Respiratory,360
+N,,,Respiratory syncytial virus,,2026-03-18,2026-03-09,1000 Ellesmere Rd,Fieldstone Commons Care Community - 3A,LTCH,Respiratory,361
+N,,,Parainfluenza,,2026-03-16,2026-03-08,3560 Bathurst St,Baycrest Apotex Centre - Jewish Home for the Aged - 6GS,LTCH,Respiratory,362
+N,,,Respiratory syncytial virus,,2026-04-07,2026-03-07,22 Norfinch Dr,Norfinch Care Community - Units 1A & 3A,LTCH,Respiratory,363
+N,,,COVID-19,,2026-03-20,2026-03-06,520 Markham Rd,Cedarbrook Transitional Care Unit,Retirement Home,Respiratory,364
+N,,,Norovirus,,2026-03-19,2026-03-06,621 Runnymede Rd,Runnymede Long Term Care - 2E & 2W,LTCH,Enteric,365
+N,,,COVID-19,,2026-03-16,2026-03-06,262 St. Clair Ave W,Russell Hill Retirement Residence - 4th Fl,Retirement Home,Respiratory,366
+N,,,COVID-19,,2026-03-27,2026-03-05,1066 Avenue Rd,Amica on the Avenue,Retirement Home,Respiratory,367
+N,,,COVID-19,,2026-03-16,2026-03-05,55 Belmont St,Belmont House - 2WW,LTCH,Respiratory,368
+N,,,Norovirus,,2026-03-21,2026-03-04,45 Foxbar Ave,Bradgate Arms,Retirement Home,Enteric,369
+N,,,Metapneumovirus,,2026-04-07,2026-03-04,36 D'Arcy St,Mon Sheong Home for the Aged - 2nd Fl,LTCH,Respiratory,370
+N,,,Metapneumovirus,,2026-03-17,2026-03-02,215 Tyrrel Ave,Hellenic Care for Seniors - 1st Fl,LTCH,Respiratory,371
+N,,,COVID-19,,2026-03-27,2026-03-02,720 Mt Pleasant Rd,"The Briton House - North Tower - 5th, 7th & 9th Fl",Retirement Home,Respiratory,372
+N,,,Respiratory syncytial virus,,2026-03-22,2026-03-02,303 Queens Dr,Weston Gardens Transitional Care Unit - 2nd Fl,Retirement Home,Respiratory,373
+N,,,Coronavirus*,,2026-03-09,2026-03-02,2311 McNicoll Ave,Yee Hong Centre Scarborough McNicoll - 1st Fl,LTCH,Respiratory,374
+N,,,Coronavirus*,,2026-03-09,2026-03-01,2075 Bayview Ave,Sunnybrook Health Sciences Centre - GG,Hospital-Acute Care,Respiratory,375
+N,,,COVID-19,,2026-03-18,2026-02-28,9 Neilson Rd,Seven Oaks - 2nd Fl,LTCH,Respiratory,376
+N,,,Norovirus,,2026-03-10,2026-02-28,60 Richview Rd,Ukrainian Canadian Care Centre,LTCH,Enteric,377
+N,,,Coronavirus*,,2026-03-17,2026-02-27,55 Lawson Rd,Tony Stacey Centre for Veterans' Care,LTCH,Respiratory,378
+N,,,Unable to identify,,2026-03-09,2026-02-26,5 Resurrection Pl,Labdara Lithuanian Nursing Home - 3rd Fl,LTCH,Respiratory,379
+N,,,Respiratory syncytial virus,,2026-03-16,2026-02-25,1 Overland Dr,Better Living at Thompson House - 2nd Fl,LTCH,Respiratory,380
+N,,,Respiratory syncytial virus,,2026-03-20,2026-02-25,2075 Bayview Ave,Sunnybrook Health Sciences Centre - Veterans Centre - LGSE,LTCH,Respiratory,381
+N,,,Influenza A (H3),,2026-03-05,2026-02-25,200 Dawes Rd,True Davidson Acres - 4th Fl,LTCH,Respiratory,382
+N,,,Metapneumovirus,,2026-03-04,2026-02-24,3830 Lawrence Ave E,Extendicare Scarborough - 1st Fl,LTCH,Respiratory,383
+N,,,Influenza A (H1),,2026-03-06,2026-02-24,2109 Finch Ave W,Humber Meadows - 5th Fl Douglas North,LTCH,Respiratory,384
+N,,,Coronavirus*,,2026-03-08,2026-02-24,22 Norfinch Dr,Norfinch Care Community - Unit 3B,LTCH,Respiratory,385
+N,,,Norovirus,,2026-03-02,2026-02-24,50 Playfair Ave,Villa Colombo Homes for the Aged - 5th Fl,LTCH,Enteric,386
+N,,,Respiratory syncytial virus,,2026-03-16,2026-02-23,340 McCowan Rd,AgeCare Trilogy - 6th Fl,LTCH,Respiratory,387
+N,,,Respiratory syncytial virus,,2026-03-05,2026-02-23,1001 Queen St W,"Centre for Addiction and Mental Health - Units 3, 4 & 5",Hospital-Psychiatric,Respiratory,388
+N,,,Respiratory syncytial virus,,2026-03-10,2026-02-23,645 Castlefield Ave,Forest Hill Place,Retirement Home,Respiratory,389
+N,,,COVID-19,,2026-03-09,2026-02-23,200 Church St,Humber River Hospital - RCC Church Site - A2N,Hospital-Chronic Care,Respiratory,390
+N,,,Respiratory syncytial virus,,2026-03-12,2026-02-23,4 Teddington Park Ave,The Teddington,Retirement Home,Respiratory,391
+N,,,COVID-19,,2026-03-07,2026-02-23,59 Lawson Rd,Tony Stacey Centre for Veterans' Care - 1st Fl,LTCH,Respiratory,392
+N,,,Metapneumovirus,,2026-03-11,2026-02-23,40 Playfair Ave,Villa Colombo Homes for the Aged - 3 Fidani,LTCH,Respiratory,393
+N,,,COVID-19,,2026-03-07,2026-02-21,1 Northwestern Ave,Harold and Grace Baker Centre - 1st Fl - A Wing,LTCH,Respiratory,394
+N,,,COVID-19,,2026-03-09,2026-02-21,740 Pape Ave,Nisbet Lodge - 9th & 11th Fl,LTCH,Respiratory,395
+N,,,Coronavirus*,,2026-02-24,2026-02-20,19 Rean Dr,Amica Bayview Gardens - 2nd & 10th Fl,Retirement Home,Respiratory,396
+N,,,Coronavirus*,,2026-03-17,2026-02-20,1925 Steeles Ave E,Gibson Long Term Care - 4th Fl,LTCH,Respiratory,397
+N,,,Respiratory syncytial virus,,2026-03-10,2026-02-20,1 Kenton Dr,One Kenton Place - 2nd Fl,Retirement Home,Respiratory,398
+N,,,COVID-19,,2026-03-05,2026-02-20,77 Dunfield Ave,The Dunfield Retirement Residence - 4th Fl,Retirement Home,Respiratory,399
+N,,,Rhinovirus,,2026-03-11,2026-02-20,303 Queens Dr,"Weston Gardens Retirement Residence - 3rd, 4th & 5th Fl",Retirement Home,Respiratory,400
+N,,,Respiratory syncytial virus,,2026-03-05,2026-02-20,2311 McNicoll Ave,Yee Hong Centre - Scarborough McNicoll - 1st Fl,LTCH,Respiratory,401
+N,,,Respiratory syncytial virus,,2026-03-02,2026-02-19,22 Norfinch Dr,Norfinch Care Community - Unit 2B & 3B,LTCH,Respiratory,402
+N,,,Respiratory syncytial virus,,2026-02-26,2026-02-19,3276 St. Clair Ave E,Unity Health Toronto - Providence Healthcare - B4,Hospital-Chronic Care,Respiratory,403
+N,,,COVID-19,,2026-02-27,2026-02-18,1 Overland Dr,Better Living at Thompson House - 3W,LTCH,Respiratory,404
+N,,,Coronavirus*,,2026-02-27,2026-02-18,551 Conlins Rd,Extendicare Rouge Valley - 1st Fl - Behavioural Support Unit,LTCH,Respiratory,405
+N,,,Metapneumovirus,,2026-03-06,2026-02-18,25 Brunswick Ave,Kensington Gardens - South Building - 1 South East,LTCH,Respiratory,406
+N,,,Coronavirus*,,2026-03-02,2026-02-17,3555 Danforth Ave,Chester Village - 2E & 2W,LTCH,Respiratory,407
+N,,,COVID-19,,2026-02-25,2026-02-16,205 Cummer Ave,Cummer Lodge - 3S,LTCH,Respiratory,408
+N,,,COVID-19,,2026-03-03,2026-02-16,541 Finch Ave W,Valleyview Residence - 4 West,LTCH,Respiratory,409
+N,,,Metapneumovirus,,2026-02-27,2026-02-16,160 Wellesley St E,Wellesley Central Place - 4 East,LTCH,Respiratory,410
+N,,,Coronavirus*,,2026-02-28,2026-02-14,1020 McNicoll Ave,The Salvation Army Toronto Grace Health Centre - Specialized Care Centre - Harbour Lights Unit,Hospital-Chronic Care,Respiratory,411
+N,,,Unable to identify,,2026-02-19,2026-02-13,66 Roncesvalles Ave,Copernicus Lodge - 6 South,LTCH,Enteric,412
+N,,,Norovirus,,2026-03-05,2026-02-13,25 Brunswick Ave,Kensington Gardens - South Building - 4 West,LTCH,Enteric,413
+N,,,Respiratory syncytial virus,,2026-03-01,2026-02-13,2111 Finch Ave W,Southlake Regional Health Centre - RCC Finch Site - 5 East,Hospital-Chronic Care,Respiratory,414
+N,,,Unable to identify,,2026-02-21,2026-02-12,55 Belmont St,Belmont House - 3W,LTCH,Enteric,415
+N,,,Rhinovirus,,2026-03-02,2026-02-12,40 Bell Estate Rd,Ina Grafton Gage Home - 3rd Fl,LTCH,Respiratory,416
+N,,,COVID-19,,2026-02-22,2026-02-12,150 Dunn Ave,Lakeside - 2nd Fl,LTCH,Respiratory,417
+N,,,Rhinovirus,,2026-02-21,2026-02-12,541 Finch Ave W,Valleyview Residence - 2W,LTCH,Respiratory,418
+N,,,Streptococcus pyogenes,,2026-03-27,2026-02-12,123 Spadina Rd,Venvi - The Annex Retirement Residence,Retirement Home,Other,419
+N,,,COVID-19,,2026-03-21,2026-02-11,550 Cummer Ave,"Extendicare Bayview - East, West & South Unit",LTCH,Respiratory,420
+N,,,Coronavirus*,,2026-02-27,2026-02-11,14 Cross St,Fairview Nursing Home - 2nd & 3rd Fl,LTCH,Respiratory,421
+N,,,Coronavirus*,,2026-02-21,2026-02-11,537 Finch Ave W,Forestview Retirement Residence,LTCH,Respiratory,422
+N,,,COVID-19,,2026-02-20,2026-02-11,2111 Finch Ave W,Markham Stouffville Hospital - RCC Finch Site - 6E,Hospital-Chronic Care,Respiratory,423
+N,,,COVID-19,,2026-02-23,2026-02-11,2311 McNicoll Ave,Yee Hong Centre for Geriatric Care Scarborough McNicoll - 3rd Fl,LTCH,Respiratory,424
+N,,,Coronavirus*,,2026-02-22,2026-02-10,340 McCowan Rd,AgeCare Trilogy - 4th Fl,LTCH,Respiratory,425
+N,,,Norovirus,,2026-02-19,2026-02-09,495 The West Mall,AgeCare Westbury Long Term Care Residence - 7th Fl,LTCH,Enteric,426
+N,,,COVID-19,,2026-02-17,2026-02-09,55 Belmont St,Belmont House Long Term Care - 2E & 5W,LTCH,Respiratory,427
+N,,,Influenza A (H1N1),,2026-02-24,2026-02-09,351 Christie St,Castleview Wychwood Towers - 3rd & 7th Fl,LTCH,Respiratory,428
+N,,,COVID-19,,2026-02-26,2026-02-09,520 Markham Rd,Cedarbrook Transitional Care Unit - 5th Fl,LTCH,Respiratory,429
+N,,,COVID-19,,2026-02-17,2026-02-09,11 Avenue Rd,Hazelton Place Retirement Residence - 2nd Fl,Retirement Home,Respiratory,430
+N,,,Metapneumovirus,,2026-03-03,2026-02-09,2109 Finch Ave W,Humber Meadows - 3rd Fl - Birch North,LTCH,Respiratory,431
+N,,,Norovirus,,2026-02-17,2026-02-09,2111 Finch Ave W,Mackenzie Health - RCC Finch Site - 4E,Hospital-Chronic Care,Enteric,432
+N,,,Respiratory syncytial virus,,2026-02-20,2026-02-09,3760 Sheppard Ave E,Shepherd Lodge - 3N,LTCH,Respiratory,433
+N,,,Respiratory syncytial virus,,2026-02-17,2026-02-09,2245 Lawrence Ave W,The Village of Humber Heights Retirement Residence - Willamsburg West,Retirement Home,Respiratory,434
+N,,,COVID-19,,2026-02-17,2026-02-09,3276 St. Clair Ave E,Unity Health Toronto - Houses of Providence - 2W Elm & Pine,LTCH,Respiratory,435
+N,,,Influenza A (Not subtyped),,2026-02-19,2026-02-09,3276 St. Clair Ave E,Unity Health Toronto - Houses of Providence - 4W,LTCH,Respiratory,436
+N,,,Respiratory syncytial virus,,2026-02-24,2026-02-08,15 Barberry Pl,"Amica Bayview Village - 2nd, 4th & 7th Fl",LTCH,Respiratory,437
+N,,,Respiratory syncytial virus,,2026-03-03,2026-02-08,40 Playfair Ave,Villa Colombo Homes for the Aged - 4 South & 5 South (Fusco Building),LTCH,Respiratory,438
+N,,,Respiratory syncytial virus,,2026-02-15,2026-02-06,1001 Queen St W,Centre for Addiction and Mental Health - 3-2 FSUA,Hospital-Psychiatric,Respiratory,439
+N,,,Influenza A (Not subtyped),,2026-02-19,2026-02-06,650 Church St,The Salvation Army - Toronto Grace Health Centre - 4th Fl,Hospital-Chronic Care,Respiratory,440
+N,,,Enterovirus/ Rhinovirus,,2026-02-19,2026-02-05,495 The West Mall,AgeCare Westbury - 6th Fl,LTCH,Respiratory,441
+N,,,Respiratory syncytial virus,,2026-02-19,2026-02-05,30 The Queensway,Unity Health Toronto - St. Joseph's Health Centre - 4M,Hospital-Acute Care,Respiratory,442
+N,,,COVID-19,,2026-02-17,2026-02-05,30 The Queensway,Unity Health Toronto - St. Joseph's Health Centre - 6M,Hospital-Acute Care,Respiratory,443
+N,,,Influenza A (Not subtyped),,2026-02-13,2026-02-04,2233 Kipling Ave,Kipling Acres - 3 North,LTCH,Respiratory,444
+N,,,Respiratory syncytial virus,,2026-02-13,2026-02-04,2867 Ellesmere Rd,Scarborough Health Network - Centenary Hospital - 3E,Hospital-Acute Care,Respiratory,445
+N,,,COVID-19,,2026-02-22,2026-02-04,9 Neilson Rd,"Seven Oaks - 1st, 4th & 5th Fl",LTCH,Respiratory,446
+N,,,Respiratory syncytial virus,,2026-02-12,2026-02-04,3760 Sheppard Ave E,Shepherd Lodge - 5S,LTCH,Respiratory,447
+N,,,COVID-19,,2026-02-26,2026-02-04,30 The Queensway,Unity Health Toronto - St. Joseph's Health Centre - 6G,Hospital-Acute Care,Respiratory,448
+N,,,Influenza A (Not subtyped),,2026-02-15,2026-02-03,19 Rean Dr,Amica Bayview Gardens - 5th Fl,Retirement Home,Respiratory,449
+N,,,COVID-19,,2026-02-12,2026-02-03,122 Tyndall Ave,Norwood Nursing Home - 2nd Fl,LTCH,Respiratory,450
+N,,,Unable to identify,,2026-02-08,2026-02-03,140 Sherway Dr,Trillium Health Partners - McCall Centre for Continuing Care - 3rd Fl,Hospital-Chronic Care,Enteric,451
+N,,,Respiratory syncytial virus,,2026-03-05,2026-02-03,2005 Lawrence Ave W,Weston Terrace Care Community - 2A & 2B,LTCH,Respiratory,452
+N,,,Coronavirus*,,2026-02-15,2026-02-02,2109 Finch Ave W,Humber Meadows Long Term Care Home - 6 South,LTCH,Respiratory,453
+N,,,Unable to identify,,2026-02-25,2026-02-01,60 Scottfield Dr,Yee Hong Centre Scarborough Finch - 5th Fl,LTCH,Respiratory,454
+N,,,Norovirus,,2026-02-11,2026-01-31,265 Queens Dr,UHN - Transitional Care Program - Queens Estate - 6th Fl,Retirement Home,Enteric,455
+N,,,COVID-19,,2026-02-06,2026-01-30,1001 Queen St W,Centre for Addiction and Mental Health - PRT 8,Hospital-Psychiatric,Respiratory,456
+N,,,Respiratory syncytial virus,,2026-02-21,2026-01-30,4251 Dundas St W,Kingsway Residence,Retirement Home,Respiratory,457
+N,,,COVID-19,,2026-02-13,2026-01-30,500 Kingston Rd,TEHN - Atrium at Kew Beach - 2nd & 3rd Fl,Hospital-Chronic Care,Respiratory,458
+N,,,COVID-19,,2026-02-11,2026-01-30,60 Scottfield Dr,Yee Hong Centre Scarborough Finch - 2nd Fl,LTCH,Respiratory,459
+N,,,Unable to identify,,2026-02-07,2026-01-29,1400 Kennedy Rd,Kennedy Lodge - Ground Fl,LTCH,Respiratory,460
+N,,,COVID-19,,2026-02-14,2026-01-29,130 Midland Ave,Midland Gardens - 3rd Fl (North & South),LTCH,Respiratory,461
+N,,,Respiratory syncytial virus,,2026-02-07,2026-01-29,3760 Sheppard Ave E,Shepherd Lodge - 6N,LTCH,Respiratory,462
+N,,,Respiratory syncytial virus,,2026-02-12,2026-01-29,2245 Lawrence Ave W,The Village of Humber Heights - Islington & Brule,LTCH,Respiratory,463
+N,,,Norovirus,,2026-02-05,2026-01-29,140 Sherway Dr,Trillium Health Partners - McCall Centre for Continuing Care - 4th Fl,Hospital-Chronic Care,Enteric,464
+N,,,COVID-19,,2026-02-19,2026-01-29,30 The Queensway,Unity Health Toronto - St. Joseph's Health Centre - 4M,Hospital-Acute Care,Respiratory,465
+N,,,Respiratory syncytial virus,,2026-02-09,2026-01-28,40 Bell Estate Rd,Ina Grafton Gage Home - 2nd Fl,LTCH,Respiratory,466
+N,,,Respiratory syncytial virus,,2026-02-09,2026-01-28,740 Pape Ave,Nisbet Lodge - 6th & 10th Fl,LTCH,Respiratory,467
+N,,,Respiratory syncytial virus,,2026-02-19,2026-01-27,3830 Lawrence Ave E,Extendicare Scarborough - 1st & 2nd Fl,LTCH,Respiratory,468
+N,,,Unable to identify,,2026-02-20,2026-01-27,65 Queens Dr,"Queens Estate Retirement Residence - 2nd, 3rd, 4th & 5th Fl",Retirement Home,Enteric,469
+N,,,Norovirus,,2026-02-02,2026-01-26,495 The West Mall,AgeCare Westbury Long Term Care Residence - 9th Fl,LTCH,Enteric,470
+N,,,Respiratory syncytial virus,,2026-02-02,2026-01-26,1 Kenton Dr,One Kenton Place - Main Fl,Retirement Home,Respiratory,471
+N,,,Influenza A (H1),,2026-02-06,2026-01-26,2075 Bayview Ave,Sunnybrook Health Sciences Centre - Sunnybrook Veterans Centre - LSSW,LTCH,Respiratory,472
+N,,,Influenza A (H1),,2026-02-09,2026-01-26,2075 Bayview Ave,Sunnybrook Health Sciences Centre - Sunnybrook Veterans Centre - LTSE,LTCH,Respiratory,473
+N,,,Unable to identify,,2026-02-02,2026-01-26,40 Playfair Ave,Villa Colombo Homes for the Aged - 3 Fusco,LTCH,Respiratory,474
+N,,,COVID-19,,2026-02-03,2026-01-25,170 Emmett Ave,UHN - West Park Healthcare Centre - 2D Pod 1,Hospital-Chronic Care,Respiratory,475
+N,,,Respiratory syncytial virus,,2026-02-09,2026-01-23,866 Sheppard Ave W,Aspira Kensington Place Retirement Living,Retirement Home,Respiratory,476
+N,,,Unable to identify,,2026-01-29,2026-01-23,25 Brunswick Ave,Kensington Gardens South - 1E,LTCH,Enteric,477
+N,,,Respiratory syncytial virus,,2026-02-24,2026-01-23,140 Sherway Dr,Trillium Health Partners - McCall Centre for Continuing Care - 3rd Fl,Hospital-Chronic Care,Respiratory,478
+N,,,Respiratory syncytial virus,,2026-01-27,2026-01-22,1 Northwestern Ave,Harold & Grace Baker Centre - C Wing,LTCH,Respiratory,479
+N,,,Respiratory syncytial virus,,2026-02-15,2026-01-22,2075 Bayview Ave,Sunnybrook Health Sciences Centre - Sunnybrook Veterans Centre - LTSW,LTCH,Respiratory,480
+N,,,Coronavirus*,,2026-02-03,2026-01-21,2 Buchan Crt,North York General Hospital - Seniors' Health Centre - 1st Fl,LTCH,Respiratory,481
+N,,,Respiratory syncytial virus,,2026-02-14,2026-01-20,70 Humberline Dr,Deerwood Creek Community - 1A,LTCH,Respiratory,482
+N,,,COVID-19,,2026-02-02,2026-01-20,2030 McNicoll Ave,Mon Sheong Scarborough - Ground Fl South Wing,LTCH,Respiratory,483
+N,,,Influenza A (H3),,2026-01-27,2026-01-20,4001 Leslie St,North York General Hospital - 6W,Hospital-Acute Care,Respiratory,484
+N,,,Enterovirus/ Rhinovirus,,2026-02-09,2026-01-20,2245 Lawrence Ave W,The Village of Humber Heights - Islington & Wadsworth,LTCH,Respiratory,485
+N,,,Norovirus,,2026-01-26,2026-01-20,150 Emmett Ave,UHN - West Park Long Term Care Centre  - Humber & York,LTCH,Enteric,486
+N,,,COVID-19,,2026-01-27,2026-01-20,101 Humber College Blvd,William Osler Health System - 8W,Hospital-Acute Care,Respiratory,487
+N,,,Unable to identify,,2026-02-15,2026-01-19,55 Belmont St,Belmont House Retirement,Retirement Home,Enteric,488
+N,,,COVID-19,,2026-01-25,2026-01-19,147 Elder St,Sage Care Retirement Home,Retirement Home,Respiratory,489
+N,,,Coronavirus*,,2026-01-29,2026-01-19,345 Sherbourne St,Sherbourne Place - 4th Fl,LTCH,Respiratory,490
+N,,,Unable to identify,,2026-01-22,2026-01-18,25 Brunswick Ave,Kensington Garden South - 3E,LTCH,Enteric,491
+N,,,Unable to identify,,2026-01-30,2026-01-18,1340 York Mills Rd,Rayoak Place - 1st Fl,Retirement Home,Respiratory,492
+N,,,COVID-19,,2026-01-27,2026-01-18,399 Bathurst St,UHN - Toronto Western Hospital - 8A,Hospital-Acute Care,Respiratory,493
+N,,,Norovirus,,2026-02-10,2026-01-17,55 Belmont St,"Belmont House - 2E, 4WW & 5WW",LTCH,Enteric,494
+N,,,COVID-19,,2026-02-19,2026-01-17,40 Playfair Ave,"Villa Colombo Homes for the Aged - 2nd Fl, 3rd Fl, 4 North, 5 North & 5 South (Fusco Building)",LTCH,Respiratory,495
+N,,,Unable to identify,,2026-01-24,2026-01-16,52 Neilson Dr,Dom Lipa Retirement Residence,Retirement Home,Respiratory,496
+N,,,Coronavirus*,,2026-01-28,2026-01-16,92 Island Rd,Glen Rouge Community - 1st Fl Wing 1,LTCH,Respiratory,497
+N,,,Respiratory syncytial virus,,2026-01-30,2026-01-16,1020 McNicoll Ave,Tendercare Living Centre - 3 West,LTCH,Respiratory,498
+N,,,Unable to identify,,2026-02-02,2026-01-15,25 Brunswick Ave,The Kensington Gardens - South - 1 East,LTCH,Respiratory,499
+N,,,Unable to identify,,2026-01-26,2026-01-14,1 Overland Dr,Better Living at Thompson House - 4N,LTCH,Respiratory,500
+N,,,Unable to identify,,2026-01-23,2026-01-14,351 Christie St,Castleview Wychwood Towers - 4th Fl,LTCH,Enteric,501
+N,,,Unable to identify,,2026-01-22,2026-01-14,520 Markham Rd,Cedarbrook Transitional Care Unit - 5th Fl,Retirement Home,Enteric,502
+N,,,Unable to identify,,2026-01-22,2026-01-14,187 Wynford Dr,Delmanor Wynford Retirement Residence - 5th & 6th Fl,Retirement Home,Respiratory,503
+N,,,Unable to identify,,2026-02-04,2026-01-14,1925 Steeles Ave E,Gibson Long Term Care Residence - 3rd Fl,LTCH,Respiratory,504
+N,,,CPE Colonization Klebsiella pneumoniae (NDM),"CPE Infection Klebsiella pneumoniae (NDM), CPE Colonization E.coli (NDM)",2026-02-02,2026-01-14,825 Coxwell Ave,TEHN - Michael Garron Hospital - H6,Hospital-Acute Care,Other,505
+N,,,COVID-19,,2026-01-26,2026-01-14,399 Bathurst St,UHN - Toronto Western Hospital - 4B,Hospital-Acute Care,Respiratory,506
+N,,,COVID-19,,2026-01-23,2026-01-13,866 Sheppard Ave W,Aspira Kensington Place Retirement Living,Retirement Home,Respiratory,507
+N,,,COVID-19,,2026-01-25,2026-01-13,2881 Eglinton Ave E,McCowan Retirement Residence,Retirement Home,Respiratory,508
+N,,,Rhinovirus,,2026-02-02,2026-01-13,36 D'Arcy St,Mon Sheong Home for the Aged - 5th Fl,LTCH,Respiratory,509
+N,,,Influenza A (H3),,2026-01-22,2026-01-13,1860 Lawrence Ave E,The Wexford - 6th Fl,LTCH,Respiratory,510
+N,,,Influenza A (Not subtyped),,2026-01-21,2026-01-13,200 Church St,Trillium Health Partners - RCC Church Site - 6B,Hospital-Chronic Care,Respiratory,511
+N,,,Respiratory syncytial virus,,2026-01-20,2026-01-12,200 Church St,Humber River Hospital - RCC Church Site - A2N,Hospital-Chronic Care,Respiratory,512
+N,,,Respiratory syncytial virus,,2026-01-19,2026-01-12,2233 Kipling Ave,Kipling Acres - 2 North - Clairville Unit,LTCH,Respiratory,513
+N,,,Respiratory syncytial virus,,2026-01-19,2026-01-12,5 Resurrection Rd,Labdara Lithuanian Nursing Home - 1st Fl,LTCH,Respiratory,514
+N,,,Respiratory syncytial virus,,2026-02-13,2026-01-12,500 Kingston Rd,TEHN - Atrium at Kew Beach - 3rd Fl East Side,Hospital-Chronic Care,Respiratory,515
+N,,,Respiratory syncytial virus,,2026-01-19,2026-01-12,33 Christie St,The O'Neil Centre - 4th Fl,LTCH,Respiratory,516
+N,,,COVID-19,,2026-01-27,2026-01-12,1860 Lawrence Ave E,The Wexford - 2nd Fl,LTCH,Respiratory,517
+N,,,COVID-19,,2026-02-02,2026-01-12,140 Sherway Dr,Trillium Health Partners - McCall Centre for Continuing Care - 4th Fl,Hospital-Chronic Care,Respiratory,518
+N,,,COVID-19,,2026-01-25,2026-01-11,60 Scottfield Dr,Yee Hong Centre - Scarborough Finch - 6th Fl,LTCH,Respiratory,519
+N,,,COVID-19,,2026-01-19,2026-01-10,2030 McNicoll Ave,Mon Sheong Scarborough - 2S,LTCH,Respiratory,520
+N,,,Influenza A (H3),,2026-01-22,2026-01-10,3760 Sheppard Ave E,Shepherd Lodge - 7 South,LTCH,Respiratory,521
+N,,,Influenza A (H3),,2026-01-18,2026-01-10,2075 Bayview Ave,Sunnybrook Health Sciences Centre - Sunnybrook Veterans Centre - LTSW,LTCH,Respiratory,522
+N,,,COVID-19,,2026-01-17,2026-01-10,3276 St. Clair Ave E,Unity Health Toronto - Houses of Providence - 3E,LTCH,Respiratory,523
+N,,,Influenza A (Not subtyped),,2026-01-19,2026-01-09,3555 Danforth Ave,Chester Village - 2W,LTCH,Respiratory,524
+N,,,Metapneumovirus,,2026-01-25,2026-01-09,52 Neilson Drive,Dom Lipa Long-Term Care - 1 West Unit,LTCH,Respiratory,525
+N,,,Respiratory syncytial virus,,2026-01-14,2026-01-09,3015 Lawrence Ave E,Rockcliffe Care Community - Ground Fl,LTCH,Respiratory,526
+N,,,COVID-19,,2026-01-17,2026-01-09,3276 St. Clair Ave E,Unity Health Toronto - Houses of Providence - 2E,LTCH,Respiratory,527
+N,,,Influenza A (Not subtyped),,2026-01-13,2026-01-08,28 Halton St,Maynard Nursing Home - 1st Fl,LTCH,Respiratory,528
+N,,,Respiratory syncytial virus,,2026-01-12,2026-01-08,33 Christie St,The O'Neil Centre - 2nd Fl,LTCH,Respiratory,529
+N,,,COVID-19,,2026-01-22,2026-01-08,400 The West Mall,Wesburn Manor - 3 North,LTCH,Respiratory,530
+N,,,COVID-19,,2026-01-16,2026-01-07,1800 O'Connor Drive,Fountain View Care Community - Terrace 1A,LTCH,Respiratory,531
+N,,,Enterovirus/ Rhinovirus,,2026-01-09,2026-01-07,795 Eglinton Ave E,Suomi Koti Nursing Home - 7th Fl,LTCH,Respiratory,532
+N,,,Norovirus,,2026-01-16,2026-01-07,555 University Ave,The Hospital for Sick Children - 4D,Hospital-Acute Care,Enteric,533
+N,,,Respiratory syncytial virus,,2026-01-16,2026-01-07,130 Dunn Ave,Toronto Rehabilitation Institute - Bickle Centre - South 5,Hospital-Chronic Care,Respiratory,534
+N,,,Respiratory syncytial virus,,2026-01-29,2026-01-06,306 Finch Ave E,"Carefree Lodge - 2 West, 2 North & 2 East",LTCH,Respiratory,535
+N,,,COVID-19,,2026-01-14,2026-01-06,66 Roncesvalles Ave,Copernicus Lodge - 4th Fl South,LTCH,Respiratory,536
+N,,,Parainfluenza,,2026-01-20,2026-01-06,2 Green Belt Dr,Don Mills Retirement Residence - 4th Fl,Retirement Home,Respiratory,537
+N,,,Influenza A (H3),,2026-01-19,2026-01-06,1000 Ellesmere Rd,Fieldstone Commons - 4A,LTCH,Respiratory,538
+N,,,COVID-19,,2026-01-25,2026-01-06,3015 Lawrence Ave E,Rockcliffe Care Community - 3rd Fl,LTCH,Respiratory,539
+N,,,Influenza A (Not subtyped),,2026-01-08,2026-01-06,25 Brunswick Ave,The Kensington Gardens - South Building - 2 East,LTCH,Respiratory,540
+N,,,Coronavirus*,,2026-01-19,2026-01-06,59 Lawson Rd,Tony Stacey Centre for Veterans' Care - 2nd Fl,LTCH,Respiratory,541
+N,,,COVID-19,,2026-01-18,2026-01-06,541 Finch Ave W,Valleyview Residence - 3E,LTCH,Respiratory,542
+N,,,COVID-19,,2026-01-13,2026-01-05,1001 Queen St W,Centre for Addiction & Mental Health - WGFU & PRT 3,Hospital-Psychiatric,Respiratory,543
+N,,,Parainfluenza,,2026-01-14,2026-01-05,2411 Lawrence Ave E,Hellenic Home - Scarborough - 3B,LTCH,Respiratory,544
+N,,,COVID-19,,2026-01-17,2026-01-05,767 Royal York Rd,Ivan Franko Home - 1W,LTCH,Respiratory,545
+N,,,Parainfluenza,,2026-01-16,2026-01-05,45 Brunswick Ave,The Kensington Gardens - North Building - 2 West,LTCH,Respiratory,546
+N,,,COVID-19,,2026-01-15,2026-01-05,160 Wellesley St E,The Rekai Centre at Wellesley Central Place - 2 East,LTCH,Respiratory,547
+N,,,Respiratory syncytial virus,,2026-02-07,2026-01-05,140 Sherway Dr,Trillium Health Partners - McCall Centre for Continuing Care - 2nd Fl,Hospital-Chronic Care,Respiratory,548
+N,,,COVID-19,,2026-01-14,2026-01-05,130 Dunn Ave,UHN - Toronto Rehabilitation Institute - Bickle Centre - South  4,Hospital-Chronic Care,Respiratory,549
+N,,,Influenza A (H3),,2026-01-14,2026-01-04,351 Christie St,Castleview Wychwood Towers - 6th Fl,LTCH,Respiratory,550
+N,,,Norovirus,,2026-01-19,2026-01-04,520 Markham Rd,"Cedarbrook Lodge Retirement Residence - 2nd, 3rd, 4th & 5th Fl",Retirement Home,Enteric,551
+N,,,COVID-19,,2026-01-17,2026-01-04,2233 Kipling Ave,Kipling Acres - Smithfield Unit,LTCH,Respiratory,552
+N,,,Influenza A (H3),,2026-01-11,2026-01-04,2075 Bayview Ave,Sunnybrook Health Sciences Centre - C6,Hospital-Acute Care,Respiratory,553
+N,,,Influenza A (H3),,2026-01-12,2026-01-03,340 McCowan Rd,Age Care Trilogy - 3rd Fl Mapleview,LTCH,Respiratory,554
+N,,,COVID-19,,2026-01-21,2026-01-03,1000 Ellesmere Rd,Fieldstone Commons Care Community - 3A & 3B,LTCH,Respiratory,555
+N,,,Influenza A (Not subtyped),,2026-01-18,2026-01-03,2045 Finch Ave W,Hawthorne Place Care Centre - 1st & 2nd Fl,LTCH,Respiratory,556
+N,,,COVID-19,,2026-01-14,2026-01-03,28 Halton St,Maynard Nursing Home,LTCH,Respiratory,557
+N,,,Influenza A (Not subtyped),,2026-01-12,2026-01-03,101 Humber College Blvd,William Osler Health System - Etobicoke General Hospital - 6 West,Hospital-Acute Care,Respiratory,558
+N,,,Influenza A (H1N1),,2026-01-19,2026-01-02,1955 Steeles Ave E,Chartwell Gibson Retirement Residences,Retirement Home,Respiratory,559
+N,,,Influenza A (Not subtyped),,2026-01-13,2026-01-02,66 Roncesvalles Ave,Copernicus Lodge - 4th Fl South,LTCH,Respiratory,560
+N,,,Influenza A (Not subtyped),,2026-01-18,2026-01-02,102 Craiglee Dr,Craiglee Nursing Home - 2E,LTCH,Respiratory,561
+N,,,COVID-19,,2026-01-17,2026-01-02,205 Cummer Ave,Cummer Lodge - 3 South,LTCH,Respiratory,562
+N,,,Influenza A (Not subtyped),,2026-01-15,2026-01-02,70 Humberline Dr,Deerwood Creek Community - 2A,LTCH,Respiratory,563
+N,,,Respiratory syncytial virus,,2026-01-12,2026-01-02,111 Avenue Rd,Hazelton Place Retirement Residence,Retirement Home,Respiratory,564
+N,,,Influenza A (H3),,2026-01-17,2026-01-02,3197 Lakeshore Blvd W,Lakeshore Lodge,LTCH,Respiratory,565
+N,,,Influenza A (Not subtyped),,2026-01-10,2026-01-02,1 Kenton Dr,One Kenton Place - 2nd & 4th Fl,Retirement Home,Respiratory,566
+N,,,Respiratory syncytial virus,,2026-01-09,2026-01-02,625 Runnymede Rd,Runnymede Healthcare Centre - 3 West,Hospital-Chronic Care,Respiratory,567
+N,,,Influenza A (H3),,2026-01-15,2026-01-02,60 Scottfield Dr,Yee Hong Centre - Scarborough Finch - 2nd Fl,LTCH,Respiratory,568
+N,,,Influenza A (Not subtyped),,2026-01-15,2026-01-01,70 Humberline Dr,Deerwood Creek Community - 2B & 3B,LTCH,Respiratory,569
+N,,,Influenza A (H3),,2026-01-08,2026-01-01,555 Finch Ave W,North York General Hospital - RCC Branson Finch Site - 2nd Fl,Hospital-Chronic Care,Respiratory,570
 N,,,Influenza A (H3),,2026-01-07,2025-12-31,4001 Leslie St,North York General Hospital - 4W,Hospital-Acute Care,Respiratory,1
 N,,,Influenza A (H3),,2026-01-19,2025-12-31,3015 Lawrence Ave E,"Rockcliffe Care Community - Ground, 1st & 2nd Fl Primrose",LTCH,Respiratory,2
 N,,,Influenza A (Not subtyped),,2026-01-09,2025-12-30,55 Belmont St,Belmont House Long Term Care - 4 West,LTCH,Respiratory,3
@@ -2326,6 +2548,39 @@ N,,,COVID-19,,2024-01-22,2024-01-05,4005 Eglinton Ave W,Chartwell Scarlett Heigh
 N,,,Unable to identify,,2024-02-07,2024-01-05,205 Cummer Ave,"Cummer Lodge - 2 South, 3 South & 4 South",LTCH,Respiratory,998
 N,,,COVID-19,,2024-01-29,2024-01-05,2109 Finch Ave W,"Humber Meadows Long Term Care Home - 4N, 5N, 6N & 6S",LTCH,Respiratory,999
 N,,,Norovirus,,2024-01-17,2024-01-05,2075 Bayview Ave,SHSC - Sunnybrook Veterans Centre - LFSW,LTCH,Enteric,1000
+N,,,COVID-19,,2024-01-27,2024-01-05,685 Finch Ave W,St. Bernard's Residence - 3rd Fl,Retirement Home,Respiratory,1001
+N,,,COVID-19,,2024-01-16,2024-01-05,30 The Queensway,Unity Health Toronto - St. Joseph's - 6G,Hospital-Acute Care,Respiratory,1002
+N,,,COVID-19,,2024-01-13,2024-01-05,40 Playfair Ave,Villa Colombo Homes for the Aged,LTCH,Respiratory,1003
+N,,,COVID-19,,2024-01-17,2024-01-05,303 Queens Dr,"Weston Gardens Retirement Residence - 3rd, 4th & 5th Fl",Retirement Home,Respiratory,1004
+N,,,COVID-19,,2024-01-30,2024-01-04,205 Cummer Ave,"Cummer Lodge - 2N, 2S & 4S",LTCH,Respiratory,1005
+N,,,Influenza A (Not subtyped),,2024-01-15,2024-01-04,1800 O'Connor Dr,Fountainview Care Community - 2nd Fl Unit 2B,LTCH,Respiratory,1006
+N,,,Respiratory syncytial virus,,2024-01-31,2024-01-04,1 Northwestern Ave,Harold & Grace Baker Centre - Unit C,LTCH,Respiratory,1007
+N,,,COVID-19,,2024-01-08,2024-01-04,1 Northwestern Ave,Harold and Grace Baker Centre - Unit A,LTCH,Respiratory,1008
+N,,,Influenza A (Not subtyped),,2024-01-18,2024-01-04,150 Dunn Ave,Lakeside - 2nd Fl & 3rd Fl Robin House,LTCH,Respiratory,1009
+N,,,COVID-19,,2024-01-16,2024-01-04,625 Runnymede Rd,Runnymede Healthcare Centre - 4W,Hospital-Chronic Care,Respiratory,1010
+N,,,COVID-19,,2024-01-13,2024-01-04,3560 Bathurst St,The Jewish Home for the Aged - 6GS,LTCH,Respiratory,1011
+N,,,COVID-19,,2024-01-13,2024-01-04,1860 Lawrence Ave E,The Wexford - 2nd Fl,LTCH,Respiratory,1012
+N,,,Unable to identify,,2024-01-13,2024-01-04,40 Playfair Ave,Villa Colombo Homes for the Aged,LTCH,Respiratory,1013
+N,,,COVID-19,,2024-01-11,2024-01-04,303 Queens Dr,Weston Gardens - Transitional Care Unit - 3rd Fl,LTCH,Respiratory,1014
+N,,,Influenza A (Not subtyped),,2024-01-10,2024-01-03,55 Belmont St,Belmont House - 2 East,LTCH,Respiratory,1015
+N,,,COVID-19,,2024-01-29,2024-01-03,420 The East Mall,"Eatonville Care Centre - 2nd, 3rd, 4th & 5th Fl",LTCH,Respiratory,1016
+N,,,COVID-19,,2024-01-16,2024-01-03,147 Elder St,Sage Care Retirement Home - 2nd Fl D Pod & 3rd Fl D Pod,Retirement Home,Respiratory,1017
+N,,,COVID-19,,2024-02-05,2024-01-03,3760 Sheppard Ave East,Shepherd Lodge - 2 North & 7 South,LTCH,Respiratory,1018
+N,,,COVID-19,,2024-01-15,2024-01-03,33 Christie St,The O'Neill Centre - 5th Fl,LTCH,Respiratory,1019
+N,,,COVID-19,,2024-01-09,2024-01-03,2005 Lawrence Ave W,Weston Terrace Care Community - Unit 4B,LTCH,Respiratory,1020
+N,,,COVID-19,,2024-02-04,2024-01-03,2311 Mcnicoll Ave,"Yee Hong Centre - Scarborough McNicoll - 2nd, 4th & 5th Fl",LTCH,Respiratory,1021
+N,,,COVID-19,,2024-01-10,2024-01-02,3560 Bathurst St,Baycrest Hospital - H5W,Hospital-Chronic Care,Respiratory,1022
+N,,,COVID-19,,2024-01-15,2024-01-02,1001 Queen St West,Centre For Addiction and Mental Health - PRT7,Hospital-Psychiatric,Respiratory,1023
+N,,,Influenza A (Not subtyped),,2024-01-04,2024-01-02,550 Cummer Ave,Extendicare Bayview - East Unit,LTCH,Respiratory,1024
+N,,,COVID-19,,2024-01-09,2024-01-02,95 Humber College Blvd,Humber Valley Terrace - 1st Fl,LTCH,Respiratory,1025
+N,,,COVID-19,,2024-01-08,2024-01-02,305 Balliol St,The Claremont - 3rd & 7th Fl,Retirement Home,Respiratory,1026
+N,,,COVID-19,,2024-01-15,2024-01-02,3560 Bathurst St,The Jewish Home for the Aged - 2GS,LTCH,Respiratory,1027
+N,,,COVID-19,,2024-01-10,2024-01-02,3560 Bathurst St,The Jewish Home for the Aged - 5EI,LTCH,Respiratory,1028
+N,,,COVID-19,,2024-01-15,2024-01-02,2245 Lawrence Ave W,The Village of Humber Heights - Alderwood,LTCH,Respiratory,1029
+N,,,COVID-19,,2024-01-13,2024-01-02,3276 St Clair Ave E,Unity Health Toronto - Houses of Providence - D3,Hospital-Chronic Care,Respiratory,1030
+N,,,COVID-19,,2024-01-10,2024-01-02,200 Church St,Unity Health Toronto - RCC Church - 4B,Hospital-Chronic Care,Respiratory,1031
+N,,,Clostridium difficile,,2024-01-31,2024-01-02,30 Bond St,Unity Health Toronto - St. Michael's Hospital - 7CCN,Hospital-Acute Care,Enteric,1032
+N,,,COVID-19,,2024-01-09,2024-01-02,82 Buttonwood Ave,West Park  Healthcare Centre - 2EC,Hospital-Chronic Care,Respiratory,1033
 N,,,COVID-19,None,2024-02-03,2023-12-31,3555 Danforth Ave,Chester Village - 1W & 4W,LTCH,Respiratory,1
 N,,,COVID-19,None,2024-01-10,2023-12-30,55 Belmont St,Belmont House - 2 East,LTCH,Respiratory,2
 N,,,COVID-19,None,2024-01-06,2023-12-30,3560 Bathurst St,The Jewish Home for the Aged -  2nd Fl (2RF),LTCH,Respiratory,3
@@ -3326,6 +3581,72 @@ N,,,COVID-19,None,2023-01-24,2023-01-12,148 Markham Rd,Scarborough Retirement Re
 N,,,Influenza A (Not subtyped),None,2023-01-18,2023-01-12,2075 Bayview Ave,Sunnybrook Health Sciences Centre - K3E,Hospital-Acute Care,Respiratory,998
 N,,,COVID-19,None,2023-01-26,2023-01-12,1860 Lawrence Ave E,The Wexford - 2nd Fl,LTCH,Respiratory,999
 N,,,COVID-19,None,2023-01-19,2023-01-12,3276 St. Clair Avenue East,Unity Health Toronto - Providence - B5,Hospital-Chronic Care,Respiratory,1000
+N,,,Unable to identify,None,2023-01-18,2023-01-12,40 Playfair Ave,Villa Colombo - 4 Fusco West,LTCH,Respiratory,1001
+N,,,Unable to identify,None,2023-01-23,2023-01-12,2245 Lawrence Ave W,Village Of Humber Heights - Wadsworth Neighbourhood,LTCH,Respiratory,1002
+N,,,COVID-19,None,2023-01-24,2023-01-11,1001 Queen Street West,Centre For Addiction and Mental Health - Queen Street Site - Unit 3-2,Hospital-Psychiatric,Respiratory,1003
+N,,,Enterovirus/Rhinovirus,Respiratory syncytial virus,2023-01-22,2023-01-11,3830 Lawrence Ave E,Extendicare Scarborough - 1 North,LTCH,Respiratory,1004
+N,,,Parainfluenza,None,2023-01-13,2023-01-11,866 Sheppard Ave,Kensington Place Retirement Residence - 2nd Fl,Retirement Home,Respiratory,1005
+N,,,Respiratory syncytial virus,None,2023-01-19,2023-01-11,1020 McNicoll Ave,Tendercare Living Centre - 2 East,LTCH,Respiratory,1006
+N,,,Unable to identify,None,2023-01-27,2023-01-11,1860 Lawrence Ave E,The Wexford - 2nd Fl,LTCH,Respiratory,1007
+N,,,Coronavirus*,None,2023-01-25,2023-01-11,200 Dawes Rd,True Davidson Acres - 5th Fl,LTCH,Respiratory,1008
+N,,,COVID-19,None,2023-01-19,2023-01-11,82 Buttonwood Avenue,West Park Healthcare Centre - 3EB,Hospital-Chronic Care,Respiratory,1009
+N,,,COVID-19,None,2023-01-31,2023-01-10,3560 Bathurst Street,Baycrest Hospital - North York - 7E,Hospital-Chronic Care,Respiratory,1010
+N,,,COVID-19,None,2023-01-27,2023-01-10,2100 Bloor Street W,"Chartwell Grenadier Retirement Residence - B4, D1 & D4",Retirement Home,Respiratory,1011
+N,,,Unable to identify,None,2023-01-27,2023-01-10,8 The Don Way E,Donway Place - 3rd Fl Independent Living,Retirement Home,Respiratory,1012
+N,,,Respiratory syncytial virus,None,2023-02-03,2023-01-10,1 Northwestern Ave,Harold And Grace Baker Centre - A-Wing,LTCH,Respiratory,1013
+N,,,COVID-19,None,2023-02-03,2023-01-10,1 Northwestern Ave,Harold and Grace Baker Centre LTCH - A Wing,LTCH,Respiratory,1014
+N,,,COVID-19,None,2023-01-19,2023-01-10,3560 Bathurst St,Jewish Home for the Aged - 3GS,LTCH,Respiratory,1015
+N,,,Enterovirus,Rhinovirus,2023-01-18,2023-01-10,150 Dunn Ave,Lakeside Long Term Care Centre - 3rd Fl,LTCH,Respiratory,1016
+N,,,Influenza A (Not subtyped),Respiratory syncytial virus,2023-01-31,2023-01-10,61 Fairfax Cres,Presentation Manor - 4th Fl (MC),Retirement Home,Respiratory,1017
+N,,,COVID-19,None,2023-02-10,2023-01-10,399 Bathurst Street,University Health Network - Toronto Western - 4B,Hospital-Acute Care,Respiratory,1018
+N,,,Respiratory syncytial virus,None,2023-01-17,2023-01-10,101 Humber College Blvd,William Osler Health System - 8E,Hospital-Acute Care,Respiratory,1019
+N,,,Coronavirus*,None,2023-01-20,2023-01-09,55 Belmont St,Belmont House Retirement Home,Retirement Home,Respiratory,1020
+N,,,COVID-19,None,2023-02-01,2023-01-09,180 Sheridan Ave,Bill McMurray Residence - 2nd & 5th Fl,Retirement Home,Respiratory,1021
+N,,,COVID-19,None,2023-01-18,2023-01-09,4005 Eglinton Avenue W,Chartwell Scarlett Heights Retirement Residence - 5th Fl,Retirement Home,Respiratory,1022
+N,,,Respiratory syncytial virus,None,2023-01-16,2023-01-09,10-14 William Morgan Dr,"Leaside Retirement Residence - Building 10, 6th Fl",Retirement Home,Respiratory,1023
+N,,,Respiratory syncytial virus,None,2023-01-19,2023-01-09,122 Tyndall Ave,Norwood Nursing Home - 1st Fl,LTCH,Respiratory,1024
+N,,,Unable to identify,None,2023-01-16,2023-01-08,148 Markham Rd,"Scarborough Retirement Residence - 2nd, 4th, 5th, 6th & 7th Fl",Retirement Home,Enteric,1025
+N,,,COVID-19,None,2023-01-20,2023-01-08,285 Cummer Avenue,Sunnybrook Health Sciences Centre - St. John's Rehab - A1,Hospital-Chronic Care,Respiratory,1026
+N,,,COVID-19,None,2023-01-19,2023-01-08,285 Cummer Avenue,Sunnybrook Health Sciences Centre - St. John's Rehab - A2,Hospital-Chronic Care,Respiratory,1027
+N,,,COVID-19,None,2023-01-20,2023-01-08,285 Cummer Avenue,Sunnybrook Health Sciences Centre - St. John's Rehab - A3,Hospital-Chronic Care,Respiratory,1028
+N,,,COVID-19,None,2023-02-12,2023-01-08,2245 Lawrence Avenue West,"The Village of Humber Heights - Williamsburg West & East, Egerton, Becker 3rd, 4th & 5th Fl",Retirement Home,Respiratory,1029
+N,,,COVID-19,None,2023-01-21,2023-01-07,200 Church St,RCC - Trillium Health Partners - Church Site - 6B,Transitional Care,Respiratory,1030
+N,,,COVID-19,None,2023-01-20,2023-01-07,4 Teddington Park Avenue,The Teddington - 3rd & 4th Fl,Retirement Home,Respiratory,1031
+N,,,Coronavirus*,None,2023-01-13,2023-01-06,70 Humberline Dr,Deerwood Creek Care Community - Unit 3A,LTCH,Respiratory,1032
+N,,,COVID-19,None,2023-01-27,2023-01-06,8 The Donway E,"Donway Place - 1st, 2nd, 3rd & 4th Fl",Retirement Home,Respiratory,1033
+N,,,COVID-19,None,2023-02-06,2023-01-06,35 Elm Grove Ave,Elm Grove Living Centre - 3rd Fl,LTCH,Respiratory,1034
+N,,,COVID-19,None,2023-01-13,2023-01-06,3276 St. Clair Avenue East,Unity Health Toronto - Providence - A3,Hospital-Chronic Care,Respiratory,1035
+N,,,COVID-19,None,2023-02-05,2023-01-06,399 Bathurst Street,University Health Network - Toronto Western - 8A,Hospital-Acute Care,Respiratory,1036
+N,,,Norovirus,None,2023-01-19,2023-01-05,880 Lawrence Ave E,Greenview Lodge,Retirement Home,Enteric,1037
+N,,,Respiratory syncytial virus,None,2023-01-15,2023-01-05,2411 Lawrence Ave E,Hellenic Home - Ground Fl,LTCH,Respiratory,1038
+N,,,COVID-19,None,2023-01-23,2023-01-05,25 Brunswick Ave,The Kensington Gardens - 1E & 1W South,LTCH,Respiratory,1039
+N,,,COVID-19,None,2023-01-19,2023-01-05,30 Bond Street,Unity Health Toronto - St. Michael's - 9CC,Hospital-Acute Care,Respiratory,1040
+N,,,Respiratory syncytial virus,Rhinovirus,2023-01-10,2023-01-04,19 Rean Dr,"Amica Bayview Gardens - 2nd, 3rd, 5th & 6th Fl",Retirement Home,Respiratory,1041
+N,,,COVID-19,None,2023-01-24,2023-01-04,2601 Bayview Ave,Cedarhurst Dementia Care Home - 1st & 2nd Fl,Retirement Home,Respiratory,1042
+N,,,Unable to identify,None,2023-01-10,2023-01-04,4005 Eglinton Ave W,Chartwell Scarlett Heights Retirement Residence - 2nd Fl,Retirement Home,Enteric,1043
+N,,,COVID-19,None,2023-01-20,2023-01-04,187 Wynford Dr,Delmanor Wynford,Retirement Home,Respiratory,1044
+N,,,COVID-19,None,2023-02-06,2023-01-04,3595 Keele St,"Downsview Long Term Care Centre - Unit 1 East, Unit 1 Centre & Unit 1 North",LTCH,Respiratory,1045
+N,,,COVID-19,None,2023-01-16,2023-01-04,30 Bond Street,Unity Health Toronto - St. Michael's - 8CS,Hospital-Acute Care,Respiratory,1046
+N,,,COVID-19,None,2023-01-17,2023-01-04,82 Buttonwood Avenue,West Park Healthcare Centre - 3EA,Hospital-Chronic Care,Respiratory,1047
+N,,,Influenza A (Not subtyped),Coronavirus*,2023-01-16,2023-01-03,55 Belmont St,Belmont House - 4WW,LTCH,Respiratory,1048
+N,,,Respiratory syncytial virus,Enterovirus/Rhinovirus,2023-02-24,2023-01-03,340 McCowan Rd,"Chartwell Trilogy Long Term Care Residence - 1st, 5th, 6th & 7th Fl",LTCH,Respiratory,1049
+N,,,Parainfluenza,None,2023-01-25,2023-01-03,102 Craiglee Dr,Craiglee Nursing Home - 2 West & 2 East,LTCH,Respiratory,1050
+N,,,COVID-19,None,2023-01-25,2023-01-03,102 Craiglee Dr,"Craiglee Nursing Home - 2 West, 3 East & 3 West",LTCH,Respiratory,1051
+N,,,COVID-19,None,2023-01-17,2023-01-03,420 The East Mall,Eatonville Care Centre - Etobicoke - 4th Fl,LTCH,Respiratory,1052
+N,,,COVID-19,None,2023-01-19,2023-01-03,2075 Bayview Ave,Sunnybrook Health Sciences Centre - Sunnybrook Veterans Centre - LSSW,LTCH,Respiratory,1053
+N,,,COVID-19,None,2023-01-18,2023-01-03,77 Dunfield Ave,The Dunfield Retirement Residence - Dining,Retirement Home,Respiratory,1054
+N,,,COVID-19,None,2023-01-13,2023-01-03,399 Bathurst Street,University Health Network - Toronto Western - 9A,Hospital-Acute Care,Respiratory,1055
+N,,,COVID-19,None,2023-01-23,2023-01-03,40 Playfair Ave,Villa Colombo Homes for the Aged - 3 Fusco West,LTCH,Respiratory,1056
+N,,,COVID-19,None,2023-01-21,2023-01-03,303 Queens Dr,Weston Gardens - Transitional Care Unit,Hospital-Chronic Care,Respiratory,1057
+N,,,COVID-19,None,2023-01-24,2023-01-02,3560 Bathurst St,Jewish Home for the Aged - 6GS,LTCH,Respiratory,1058
+N,,,Respiratory syncytial virus,None,2023-01-11,2023-01-02,140 Sherway Dr,Mccall Centre For Continuing Care - 4th Fl,Hospital-Chronic Care,Respiratory,1059
+N,,,COVID-19,None,2023-01-13,2023-01-02,30 The Queensway,Unity Health Toronto - St. Joseph's - 4E,Hospital-Acute Care,Respiratory,1060
+N,,,COVID-19,None,2023-01-20,2023-01-01,55 Belmont Street,Belmont House,Retirement Home,Respiratory,1061
+N,,,COVID-19,None,2023-02-21,2023-01-01,155 Millwood Rd,Isabel and Arthur Meighen Manor - Lawrence Unit,LTCH,Respiratory,1062
+N,,,COVID-19,None,2023-01-14,2023-01-01,555 Finch Avenue West,North York General Hospital - Branson Site - 4th Fl,Hospital-Chronic Care,Respiratory,1063
+N,,,COVID-19,None,2023-01-18,2023-01-01,2075 Bayview Ave,Sunnybrook Health Sciences Centre - Sunnybrook Veterans Centre - K2C,LTCH,Respiratory,1064
+N,,,COVID-19,None,2023-01-16,2023-01-01,2075 Bayview Ave,Sunnybrook Health Sciences Centre - Sunnybrook Veterans Centre - LSSE,LTCH,Respiratory,1065
+N,,,Influenza A (Not subtyped),Respiratory syncytial virus,2023-01-13,2023-01-01,40 Playfair Ave,"Villa Colombo Homes For The Aged - 5 Fusco South, 5 Fusco North & 5 Fusco West",LTCH,Respiratory,1066
 N,,,Influenza A (Not subtyped),,2023-01-13,2022-12-31,1925 Steeles Ave E,Chartwell Gibson Long Term Care Residence - Unit 3,LTCH,Respiratory,1
 N,,,COVID-19,,2023-01-23,2022-12-31,600 Melita Cres,Christie Gardens - Seaton,Retirement Home,Respiratory,2
 N,,,COVID-19,,2023-01-20,2022-12-31,3197 Lakeshore Blvd,Lakeshore Lodge - 2 North,LTCH,Respiratory,3
@@ -4326,6 +4647,139 @@ N,,,COVID-19,,2022-02-19,2022-02-03,82 Buttonwood Avenue,West Park Healthcare Ce
 N,,,COVID-19,,2022-02-18,2022-02-02,3560 Bathurst Street,Baycrest Hospital - North York - H6W,Hospital-Acute Care,Respiratory,998
 N,,,COVID-19,,2022-02-11,2022-02-02,160 Wellesley St E,Rekai Centre - Wellesley Central Place - Kitchen,LTCH,Respiratory,999
 N,,,COVID-19,,2022-02-14,2022-02-02,200 Elizabeth Street,University Health Network - Toronto General - ES 13,Hospital-Acute Care,Respiratory,1000
+N,,,COVID-19,,2022-02-14,2022-02-01,3030 Birchmount Rd.,Scarborough Health Network - Birchmount - 4D,Hospital-Acute Care,Respiratory,1001
+N,,,COVID-19,,2022-02-22,2022-01-31,705 - 707 Ellesmere Road,Alexis Lodge Retirement Residence - Building 705,Retirement Home,Respiratory,1002
+N,,,COVID-19,,2022-02-11,2022-01-31,187 Wynford Dr,Delmanor Wynford,Retirement Home,Respiratory,1003
+N,,,COVID-19,,2022-02-21,2022-01-30,345 Sherbourne St,Rekai Centre - Sherbourne Place - 4th Fl,LTCH,Respiratory,1004
+N,,,COVID-19,,2022-02-14,2022-01-29,767 Royal York Rd,Ivan Franko Home - 3 West,LTCH,Respiratory,1005
+N,,,COVID-19,,2022-02-09,2022-01-29,2867 Ellesmere Road,Scarborough Health Network - Centenary - 5W - Surgery,Hospital-Acute Care,Respiratory,1006
+N,,,COVID-19,,2022-02-08,2022-01-28,1235 Wilson Avenue,Humber River Hospital - Wilson - 9 West,Hospital-Acute Care,Respiratory,1007
+N,,,COVID-19,,2022-02-07,2022-01-28,1035 Eglinton Avenue W,Pine Villa Seniors Transitional Care - 2nd Fl,Hospital-Chronic Care,Respiratory,1008
+N,,,COVID-19,,2022-02-05,2022-01-27,30 Bond Street,Unity Health Toronto - St. Michael's - Palliative Care Unit,Hospital-Acute Care,Respiratory,1009
+N,,,COVID-19,,2022-02-11,2022-01-26,25 Centennial Park Rd,Centennial Park Place,Retirement Home,Respiratory,1010
+N,,,COVID-19,,2022-02-11,2022-01-26,1235 Wilson Avenue,Humber River Hospital - Wilson - 12 West,Hospital-Acute Care,Respiratory,1011
+N,,,COVID-19,,2022-02-02,2022-01-26,825 Coxwell Avenue,Michael Garron Hospital - F3,Hospital-Acute Care,Respiratory,1012
+N,,,COVID-19,,2022-02-16,2022-01-26,4001 Leslie Street,North York General Hospital - General Site - 8W,Hospital-Acute Care,Respiratory,1013
+N,,,COVID-19,,2022-02-24,2022-01-25,1800 O'Connor Dr,Fountain View Care Community - 2A & 2B,LTCH,Respiratory,1014
+N,,,COVID-19,,2022-02-18,2022-01-25,17 Maplewood Ave,Rose of Sharon Korean Long Term Care - 6th Fl,LTCH,Respiratory,1015
+N,,,COVID-19,,2022-02-04,2022-01-24,1235 Wilson Avenue,Humber River Hospital - Wilson - 9 East,Hospital-Acute Care,Respiratory,1016
+N,,,COVID-19,,2022-02-02,2022-01-24,30 Bond Street,Unity Health Toronto - St. Michael's - 16CN,Hospital-Acute Care,Respiratory,1017
+N,,,COVID-19,,2022-02-07,2022-01-23,4001 Leslie Street,North York General Hospital - General Site - 5N & 5S,Hospital-Acute Care,Respiratory,1018
+N,,,COVID-19,,2022-02-07,2022-01-23,2867 Ellesmere Road,Scarborough Health Network - Centenary - 9 West,Hospital-Acute Care,Respiratory,1019
+N,,,COVID-19,,2022-02-03,2022-01-23,399 Bathurst Street,University Health Network - Toronto Western - 6A,Hospital-Acute Care,Respiratory,1020
+N,,,COVID-19,,2022-02-05,2022-01-23,82 Buttonwood Avenue,West Park Healthcare Centre - 3WD,Hospital-Chronic Care,Respiratory,1021
+N,,,COVID-19,,2022-02-03,2022-01-22,1 Bridgepoint Dr,Sinai Health System - Hennick Bridgepoint Hospital - 7N,Hospital-Chronic Care,Respiratory,1022
+N,,,COVID-19,,2022-02-07,2022-01-20,3560 Bathurst Street,Baycrest Hospital - North York - 7 West,Hospital-Chronic Care,Respiratory,1023
+N,,,COVID-19,,2022-02-04,2022-01-20,200 Church Street,Humber River Hospital - Church Site - C2N,Hospital-Chronic Care,Respiratory,1024
+N,,,COVID-19,,2022-02-03,2022-01-20,3030 Birchmount Rd - G3C- Mental Health,Scarborough Health Network - Birchmount - Scarborough -,Hospital-Acute Care,Respiratory,1025
+N,,,COVID-19,,2022-02-06,2022-01-20,600 University Avenue,Sinai Health System - Mount Sinai - 10N,Hospital-Acute Care,Respiratory,1026
+N,,,COVID-19,,2022-02-08,2022-01-19,2867 Ellesmere Road,Scarborough Health Network - Centenary - 9E,Hospital-Acute Care,Respiratory,1027
+N,,,COVID-19,,2022-02-02,2022-01-19,3030 Lawrence Ave. E. - 2C-Nephorology,Scarborough Health Network - Scarborough General -,Hospital-Acute Care,Respiratory,1028
+N,,,COVID-19,,2022-01-30,2022-01-19,3030 Lawrence Ave. E.- T 9-Medicine,Scarborough Health Network - Scarborough General -,Hospital-Acute Care,Respiratory,1029
+N,,,COVID-19,,2022-02-03,2022-01-19,30 The Queensway,Unity Health Toronto - St. Joseph's - 3M,Hospital-Acute Care,Respiratory,1030
+N,,,COVID-19,,2022-02-01,2022-01-19,101 Humber College Boulevard,William Osler Health System - Etobicoke - 9W CCC,Hospital-Acute Care,Respiratory,1031
+N,,,COVID-19,,2022-02-05,2022-01-18,3030 Lawrence Ave. E. - 4E Medicine,Scarborough Health Network - Scarborough General -,Hospital-Acute Care,Respiratory,1032
+N,,,COVID-19,,2022-01-23,2022-01-18,140 Sherway Drive,Trillium Health Partners-McCall Continuing Care - 3rd Fl,Hospital-Chronic Care,Respiratory,1033
+N,,,COVID-19,,2022-01-27,2022-01-18,30 Bond Street,Unity Health Toronto - St. Michael's - 7CC South,Hospital-Acute Care,Respiratory,1034
+N,,,COVID-19,,2022-02-12,2022-01-17,15 Barberry Pl,Amica Bayview Village - 2nd Fl,Retirement Home,Respiratory,1035
+N,,,COVID-19,,2022-01-30,2022-01-17,1001 Queen Street West - Unit 1-3,Centre for Addiction and Mental Health - Queen Street Site -,Hospital-Chronic Care,Respiratory,1036
+N,,,COVID-19,,2022-01-25,2022-01-17,1035 Eglinton Avenue W,Pine Villa Seniors Transitional Care - 4th Fl,Hospital-Chronic Care,Respiratory,1037
+N,,,COVID-19,,2022-02-04,2022-01-17,625 Runnymede Road,Runnymede Healthcare Centre - 4W,Hospital-Chronic Care,Respiratory,1038
+N,,,COVID-19,,2022-01-28,2022-01-16,1001 Queen Street West - Unit 3-1,Centre for Addiction and Mental Health - Queen Street Site -,Hospital-Chronic Care,Respiratory,1039
+N,,,COVID-19,,2022-02-02,2022-01-16,3030 Lawrence Ave. E.,Scarborough Health Network - Scarborough General - H6T,Hospital-Acute Care,Respiratory,1040
+N,,,COVID-19,,2022-02-02,2022-01-16,82 Buttonwood Avenue,West Park Healthcare Centre - 2EC,Hospital-Chronic Care,Respiratory,1041
+N,,,COVID-19,,2022-01-27,2022-01-15,3276 St. Clair Avenue East,Unity Health Toronto - Providence - A5,Hospital-Chronic Care,Respiratory,1042
+N,,,COVID-19,,2022-01-24,2022-01-14,33 Hahn Pl,Les Centres D'accueil Heritage - Client Residence,LTCH,Respiratory,1043
+N,,,COVID-19,,2022-01-27,2022-01-14,2111 Finch Ave W,Markham Stouffville Hospital - Finch Site - 5W,Hospital-Chronic Care,Respiratory,1044
+N,,,COVID-19,,2022-02-04,2022-01-14,1 Bridgepoint Dr,Sinai Health System - Hennick Bridgepoint Hospital - 3S,Hospital-Chronic Care,Respiratory,1045
+N,,,COVID-19,,2022-01-28,2022-01-14,3276 St. Clair Avenue East,Unity Health Toronto - Providence - B4,Hospital-Chronic Care,Respiratory,1046
+N,,,COVID-19,,2022-02-04,2022-01-14,30 The Queensway - Dialysis Unit - Main & Satellite Site,Unity Health Toronto - St. Joseph's -,Hospital-Acute Care,Respiratory,1047
+N,,,COVID-19,,2022-02-08,2022-01-14,602 Brimley Rd,Villa Karuna Home for Seniors,Retirement Home,Respiratory,1048
+N,,,COVID-19,,2022-01-19,2022-01-13,3560 Bathurst Street,Baycrest Hospital - 4 West,Hospital-Chronic Care,Respiratory,1049
+N,,,COVID-19,,2022-01-19,2022-01-13,25 Centennial Park Rd,Centennial Park Place - Kitchen/Dining Room,Retirement Home,Respiratory,1050
+N,,,COVID-19,,2022-01-27,2022-01-13,3276 St. Clair Avenue East,Unity Health Toronto - Houses of Providence - HOP 2 West,LTCH,Respiratory,1051
+N,,,COVID-19,,2022-02-04,2022-01-13,30 Bond Street - In-Centre Dialysis Unit,Unity Health Toronto - St. Michael's -,Hospital-Acute Care,Respiratory,1052
+N,,,COVID-19,,2022-01-30,2022-01-12,3560 Bathurst Street,Baycrest Hospital - North York - 7 East,Hospital-Chronic Care,Respiratory,1053
+N,,,COVID-19,,2022-01-30,2022-01-12,150 Sherway Dr - CCC Unit,Trillium Health Partners - Moir Family Centre -,Hospital-Chronic Care,Respiratory,1054
+N,,,COVID-19,,2022-02-12,2022-01-12,130 Dunn Avenue,University Health Network - Bickle Centre - North 3,Hospital-Chronic Care,Respiratory,1055
+N,,,COVID-19,,2022-01-24,2022-01-12,399 Bathurst Street,University Health Network - Toronto Western - 3B,Hospital-Acute Care,Respiratory,1056
+N,,,COVID-19,,2022-02-04,2022-01-12,399 Bathurst Street,University Health Network - Toronto Western - 5A,Hospital-Acute Care,Respiratory,1057
+N,,,COVID-19,,2022-01-25,2022-01-12,101 Humber College Boulevard,William Osler Health System - 8W Surgical,Hospital-Acute Care,Respiratory,1058
+N,,,COVID-19,,2022-02-03,2022-01-11,4 Partridge Lane,Bethseda Home (Partridge),Retirement Home,Respiratory,1059
+N,,,COVID-19,,2022-01-31,2022-01-11,76 Silversted Dr,Bethseda Home (Silversted),Retirement Home,Respiratory,1060
+N,,,COVID-19,,2022-01-28,2022-01-11,4001 Leslie Street,North York General Hospital - 7N & 7W,Hospital-Acute Care,Respiratory,1061
+N,,,COVID-19,,2022-01-27,2022-01-11,4001 Leslie Street,North York General Hospital - General Site - 4W,Hospital-Acute Care,Respiratory,1062
+N,,,COVID-19,,2022-01-23,2022-01-11,285 Cummer Avenue,Sunnybrook Health Sciences Centre - St. John's Rehab - A1,Hospital-Chronic Care,Respiratory,1063
+N,,,COVID-19,,2022-02-07,2022-01-11,2075 Bayview Ave - LFSW,Sunnybrook Health Sciences Centre - Veterans Centre -,LTCH,Respiratory,1064
+N,,,COVID-19,,2022-01-22,2022-01-11,550 University Avenue,University Health Network - University Centre - 7S,Hospital-Chronic Care,Respiratory,1065
+N,,,COVID-19,,2022-01-25,2022-01-11,550 University Avenue,University Health Network - University Centre - 8S,Hospital-Chronic Care,Respiratory,1066
+N,,,COVID-19,,2022-01-21,2022-01-10,54 Foxbar Rd,Bradgate Arms - 3rd Fl & Kitchen,LTCH,Respiratory,1067
+N,,,COVID-19,,2022-02-01,2022-01-10,1001 Queen Street West - Unit 3-5,Centre for Addiction and Mental Health - Queen Street Site -,Hospital-Chronic Care,Respiratory,1068
+N,,,COVID-19,,2022-01-31,2022-01-10,650 Church St,Salvation Army Toronto Grace Health Centre - 4th Fl,Hospital-Chronic Care,Respiratory,1069
+N,,,COVID-19,,2022-01-29,2022-01-10,3030 Birchmount Rd.,Scarborough Health Network - Birchmount - 4B-Stroke Unit,Hospital-Acute Care,Respiratory,1070
+N,,,COVID-19,,2022-02-10,2022-01-10,3276 St. Clair Avenue East,Unity Health Toronto - Houses of Providence - HOP 4 West,LTCH,Respiratory,1071
+N,,,COVID-19,,2022-01-21,2022-01-10,3276 St. Clair Avenue East,Unity Health Toronto - Providence - A4,Hospital-Chronic Care,Respiratory,1072
+N,,,COVID-19,,2022-01-26,2022-01-10,200 Elizabeth Street,University Health Network - Toronto General - ES 9,Hospital-Acute Care,Respiratory,1073
+N,,,COVID-19,,2022-02-04,2022-01-09,2867 Ellesmere Road,Scarborough Health Network - Centenary - 3E Rehab,Hospital-Acute Care,Respiratory,1074
+N,,,COVID-19,,2022-02-04,2022-01-09,1 Bridgepoint Dr,Sinai Health System - Hennick Bridgepoint Hospital - 3N,Hospital-Chronic Care,Respiratory,1075
+N,,,COVID-19,,2022-01-18,2022-01-09,600 University Avenue,Sinai Health System - Mount Sinai - 9S,Hospital-Acute Care,Respiratory,1076
+N,,,COVID-19,,2022-01-18,2022-01-09,399 Bathurst Street,University Health Network - Toronto Western - 9A Ortho,Hospital-Acute Care,Respiratory,1077
+N,,,COVID-19,,2022-02-01,2022-01-08,3030 Lawrence Ave. E. - CP3 Surgery,Scarborough Health Network - Scarborough General -,Hospital-Acute Care,Respiratory,1078
+N,,,COVID-19,,2022-01-26,2022-01-08,3030 Lawrence Ave. E. - T7 Medicine,Scarborough Health Network - Scarborough General -,Hospital-Acute Care,Respiratory,1079
+N,,,COVID-19,,2022-01-22,2022-01-08,30 The Queensway,Unity Health Toronto - St. Joseph's - 2M,Hospital-Acute Care,Respiratory,1080
+N,,,COVID-19,,2022-01-23,2022-01-08,101 Humber College Boulevard,William Osler Health System - 9E,Hospital-Acute Care,Respiratory,1081
+N,,,COVID-19,,2022-02-15,2022-01-07,67 Belgreen Ave,Bethseda Home (Belgreen),Retirement Home,Respiratory,1082
+N,,,COVID-19,,2022-01-25,2022-01-07,187 Wynford Dr,Delmanor Wynford,Retirement Home,Respiratory,1083
+N,,,COVID-19,,2022-02-01,2022-01-07,36 D'Arcy St,Mon Sheong Home for the Aged - 2nd Fl & Kitchen,LTCH,Respiratory,1084
+N,,,COVID-19,,2022-02-08,2022-01-07,1-3 Kenton Dr,One Kenton Place,Retirement Home,Respiratory,1085
+N,,,COVID-19,,2022-01-24,2022-01-07,2867 Ellesmere Road,Scarborough Health Network - Centenary - 5E,Hospital-Acute Care,Respiratory,1086
+N,,,COVID-19,,2022-01-17,2022-01-07,600 University Avenue,Sinai Health System - Mount Sinai - 12S,Hospital-Acute Care,Respiratory,1087
+N,,,COVID-19,,2022-02-10,2022-01-07,30 The Queensway,Unity Health Toronto - St. Joseph's - 4M,Hospital-Acute Care,Respiratory,1088
+N,,,COVID-19,,2022-01-21,2022-01-07,30 Bond Street,Unity Health Toronto - St. Michael's - 14CC,Hospital-Acute Care,Respiratory,1089
+N,,,COVID-19,,2022-01-23,2022-01-07,520 Sutherland Drive,University Health Network - Lyndhurst - 1B,Hospital-Chronic Care,Respiratory,1090
+N,,,COVID-19,,2022-01-22,2022-01-07,82 Buttonwood Avenue,West Park Healthcare Centre - 2EA-MSCCC,Hospital-Chronic Care,Respiratory,1091
+N,,,COVID-19,,2022-02-16,2022-01-06,40 Bell Estate Rd,Ina Grafton Gage Home,LTCH,Respiratory,1092
+N,,,COVID-19,,2022-01-23,2022-01-06,2867 Ellesmere Road,Scarborough Health Network - 3W Margaret Birch Wing (MBW),Hospital-Acute Care,Respiratory,1093
+N,,,COVID-19,,2022-01-15,2022-01-06,285 Cummer Avenue,Sunnybrook Health Sciences Centre - St. John's Rehab - A2,Hospital-Chronic Care,Respiratory,1094
+N,,,COVID-19,,2022-01-19,2022-01-06,2075 Bayview Ave - LGSE,Sunnybrook Health Sciences Centre - Veterans Centre -,LTCH,Respiratory,1095
+N,,,COVID-19,,2022-01-18,2022-01-06,30 The Queensway,Unity Health Toronto - St. Joseph's - 2LM,Hospital-Acute Care,Respiratory,1096
+N,,,COVID-19,,2022-01-21,2022-01-06,520 Sutherland Drive,University Health Network - Lyndhurst - 2B,Hospital-Chronic Care,Respiratory,1097
+N,,,COVID-19,,2022-01-23,2022-01-06,101 Humber College Boulevard,William Osler Health System - 7E Cardiology,Hospital-Acute Care,Respiratory,1098
+N,,,COVID-19,,2022-02-09,2022-01-05,500 Kingston Rd.,Atrium at Kew Beach Retirement Residence - 2nd Fl,Hospital-Chronic Care,Respiratory,1099
+N,,,COVID-19,,2022-01-26,2022-01-05,645 Castlefield Ave,Forest Hill Place,LTCH,Respiratory,1100
+N,,,COVID-19,,2022-01-24,2022-01-05,2111 Finch Avenue West,Humber River Hospital - York Finch - 3rd Fl,Hospital-Chronic Care,Respiratory,1101
+N,,,COVID-19,,2022-02-12,2022-01-05,147 Elder Street,Sage Care Retirement Home,Retirement Home,Respiratory,1102
+N,,,COVID-19,,2022-01-28,2022-01-05,2075 Bayview Avenue,Sunnybrook Health Sciences Centre - Bayview Campus - D3,Hospital-Acute Care,Respiratory,1103
+N,,,COVID-19,,2022-01-17,2022-01-05,200 Church St,Sunnybrook Health Sciences Centre - Church Site - A3S,Hospital-Chronic Care,Respiratory,1104
+N,,,COVID-19,,2022-01-22,2022-01-05,3276 St. Clair Avenue East,Unity Health Toronto - Houses of Providence - HOP 1 West,LTCH,Respiratory,1105
+N,,,COVID-19,,2022-01-20,2022-01-05,3276 St. Clair Avenue East,Unity Health Toronto - Houses of Providence - HOP 2 East,LTCH,Respiratory,1106
+N,,,COVID-19,,2022-01-16,2022-01-05,200 Elizabeth Street,University Health Network - Toronto General - 7 A & B,Hospital-Acute Care,Respiratory,1107
+N,,,COVID-19,,2022-01-27,2022-01-05,399 Bathurst Street,University Health Network - Toronto Western - 5B,Hospital-Acute Care,Respiratory,1108
+N,,,COVID-19,,2022-01-14,2022-01-04,3560 Bathurst Street,Baycrest Hospital - 5 West,Hospital-Chronic Care,Respiratory,1109
+N,,,COVID-19,,2022-01-31,2022-01-04,55 Belmont Street,Belmont House - Dietary,Retirement Home,Respiratory,1110
+N,,,COVID-19,,2022-01-26,2022-01-04,1001 Queen Street West - Unit 3-2,Centre for Addiction and Mental Health - Queen Street Site -,Hospital-Chronic Care,Respiratory,1111
+N,,,COVID-19,,2022-01-13,2022-01-04,825 Coxwell Avenue,Michael Garron Hospital - B5 Medicine,Hospital-Acute Care,Respiratory,1112
+N,,,COVID-19,,2022-01-16,2022-01-04,3030 Lawrence Ave. E. - 4E Medicine,Scarborough Health Network - General Hospital -,Hospital-Acute Care,Respiratory,1113
+N,,,COVID-19,,2022-01-18,2022-01-04,3030 Lawrence Ave. E. - T2 Nephrology,Scarborough Health Network - General Hospital -,Hospital-Acute Care,Respiratory,1114
+N,,,COVID-19,,2022-01-24,2022-01-04,2339 Dufferin St,St. Hilda's Towers,Retirement Home,Respiratory,1115
+N,,,COVID-19,,2022-01-18,2022-01-04,399 Bathurst Street,University Health Network - Toronto Western - 6A,Hospital-Acute Care,Respiratory,1116
+N,,,COVID-19,,2022-02-10,2022-01-04,399 Bathurst Street,University Health Network - Toronto Western - 8A,Hospital-Acute Care,Respiratory,1117
+N,,,COVID-19,,2022-01-19,2022-01-04,82 Buttonwood Ave,West Park Long Term Care Centre - Glenwyld & Raymore Unit,LTCH,Respiratory,1118
+N,,,COVID-19,,2022-02-21,2022-01-03,550 Cummer Ave,Extendicare Bayview - South West & East,LTCH,Respiratory,1119
+N,,,COVID-19,,2022-01-18,2022-01-03,200 Church Street,Humber River Hospital - Church (Memorial) - HB,Hospital-Chronic Care,Respiratory,1120
+N,,,COVID-19,,2022-01-30,2022-01-03,140 Sherway Drive,Trillium Health Partners - McCall Continuing Care - 4th Fl,Hospital-Chronic Care,Respiratory,1121
+N,,,COVID-19,,2022-02-12,2022-01-02,3197 Lakeshore Blvd,Lakeshore Lodge,LTCH,Respiratory,1122
+N,,,COVID-19,,2022-01-22,2022-01-02,2111 Finch Ave W,North York General Hospital - Finch Site - 6 West,Hospital-Chronic Care,Respiratory,1123
+N,,,COVID-19,,2022-01-14,2022-01-02,285 Cummer Avenue,Sunnybrook Health Sciences Centre - St. John's Rehab - A4,Hospital-Chronic Care,Respiratory,1124
+N,,,COVID-19,,2022-01-19,2022-01-02,2075 Bayview Ave - LGSW,Sunnybrook Health Sciences Centre - Veterans Centre -,LTCH,Respiratory,1125
+N,,,COVID-19,,2022-01-27,2022-01-02,200 Church St,Trillium Health Partners - Church Site - 6B,Hospital-Chronic Care,Respiratory,1126
+N,,,COVID-19,,2022-01-15,2022-01-02,30 The Queensway,Unity Health Toronto - St. Joseph's - 4L,Hospital-Acute Care,Respiratory,1127
+N,,,COVID-19,,2022-01-18,2022-01-02,30 The Queensway,Unity Health Toronto - St. Joseph's - 6M,Hospital-Acute Care,Respiratory,1128
+N,,,COVID-19,,2022-02-03,2022-01-02,130 Dunn Avenue,University Health Network - Bickle Centre - South 4,Hospital-Chronic Care,Respiratory,1129
+N,,,COVID-19,,2022-01-19,2022-01-01,300 Silver Star Blvd,Carefirst Transitional Care Centre,Retirement Home,Respiratory,1130
+N,,,COVID-19,,2022-01-25,2022-01-01,2111 Finch Avenue West,Humber River Hospital - York Finch - 6E,Hospital-Chronic Care,Respiratory,1131
+N,,,COVID-19,,2022-01-31,2022-01-01,3030 Lawrence Ave. E - 3C - General Surgery,Scarborough Health Network - Scarborough General -,Hospital-Acute Care,Respiratory,1132
+N,,,COVID-19,,2022-02-08,2022-01-01,4 Teddington Park Avenue,The Teddington,Retirement Home,Respiratory,1133
 N,,,COVID-19,,2022-01-19,2021-12-31,767 Royal York Rd,Ivan Franko Home,LTCH,Respiratory,1
 N,,,COVID-19,,2022-01-31,2021-12-31,305 Balliol St,The Claremont,Retirement Home,Respiratory,2
 N,,,COVID-19,,2022-01-20,2021-12-31,130 Dunn Avenue,University Health Network - Bickle Centre - South 5,Hospital-Chronic Care,Respiratory,3

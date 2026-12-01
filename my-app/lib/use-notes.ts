@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useCallback } from "react";
+import type { RecordScope } from "@/lib/use-documents";
 
 export interface OutbreakNote {
   id: string;
@@ -11,19 +12,25 @@ export interface OutbreakNote {
   lastEditedAt: string;
 }
 
-const KEY = (id: string) => `trace-notes-${id}`;
+export const NOTES_KEY = (id: string, scope: RecordScope = "docs") =>
+  scope === "labs" ? `trace-lab-notes-${id}` : `trace-notes-${id}`;
 
-export function useNotes(outbreakId: string) {
+/**
+ * Notes attached to an outbreak.
+ * `scope` picks the bucket: "docs" (general documentation) or "labs" (lab-result notes).
+ */
+export function useNotes(outbreakId: string, scope: RecordScope = "docs") {
   const [notes, setNotes] = useState<OutbreakNote[]>([]);
   const [loaded, setLoaded] = useState(false);
+  const key = NOTES_KEY(outbreakId, scope);
 
   useEffect(() => {
     try {
-      const stored = localStorage.getItem(KEY(outbreakId));
-      if (stored) setNotes(JSON.parse(stored));
+      const stored = localStorage.getItem(key);
+      setNotes(stored ? JSON.parse(stored) : []);
     } catch {}
     setLoaded(true);
-  }, [outbreakId]);
+  }, [key]);
 
   const addNote = useCallback(
     (data: Pick<OutbreakNote, "body" | "contactDate" | "contactTime">) => {
@@ -33,11 +40,11 @@ export function useNotes(outbreakId: string) {
           { ...data, id: crypto.randomUUID(), createdAt: now, lastEditedAt: now },
           ...prev,
         ];
-        try { localStorage.setItem(KEY(outbreakId), JSON.stringify(next)); } catch {}
+        try { localStorage.setItem(key, JSON.stringify(next)); } catch {}
         return next;
       });
     },
-    [outbreakId],
+    [key],
   );
 
   const updateNote = useCallback(
@@ -46,22 +53,22 @@ export function useNotes(outbreakId: string) {
         const next = prev.map((n) =>
           n.id === id ? { ...n, ...data, lastEditedAt: new Date().toISOString() } : n,
         );
-        try { localStorage.setItem(KEY(outbreakId), JSON.stringify(next)); } catch {}
+        try { localStorage.setItem(key, JSON.stringify(next)); } catch {}
         return next;
       });
     },
-    [outbreakId],
+    [key],
   );
 
   const removeNote = useCallback(
     (id: string) => {
       setNotes((prev) => {
         const next = prev.filter((n) => n.id !== id);
-        try { localStorage.setItem(KEY(outbreakId), JSON.stringify(next)); } catch {}
+        try { localStorage.setItem(key, JSON.stringify(next)); } catch {}
         return next;
       });
     },
-    [outbreakId],
+    [key],
   );
 
   return { notes, loaded, addNote, updateNote, removeNote };

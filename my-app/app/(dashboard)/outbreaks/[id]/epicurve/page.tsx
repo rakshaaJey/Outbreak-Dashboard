@@ -27,7 +27,7 @@ function findCol(cols: string[], ...pats: RegExp[]): string | null {
 }
 
 const DNM_RE = /does not meet|dnm|d\.n\.m/i;
-const BAR_COLORS = ["#ef4444", "#f97316", "#3b82f6", "#8b5cf6", "#22c55e", "#94a3b8"];
+const BAR_COLORS = ["#ef4444", "#f97316", "#274490", "#8b5cf6", "#22c55e", "#94a3b8"];
 
 // ─── page ───────────────────────────────────────────────────────────────────
 
@@ -233,10 +233,10 @@ export default function EpiCurvePage() {
             {record.agentIdentifiedDate && (
               <ReferenceLine
                 x={record.agentIdentifiedDate}
-                stroke="#3b82f6"
+                stroke="#274490"
                 strokeDasharray="5 3"
                 strokeWidth={1.5}
-                label={{ value: "Agent ID'd", position: "insideTopLeft", fontSize: 10, fill: "#3b82f6", dy: -4 }}
+                label={{ value: "Agent ID'd", position: "insideTopLeft", fontSize: 10, fill: "#274490", dy: -4 }}
               />
             )}
 

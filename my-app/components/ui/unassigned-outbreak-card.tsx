@@ -1,4 +1,4 @@
-import { MapPin, Calendar, Microscope, ClipboardList, UserPlus, Trash2 } from "lucide-react";
+import { MapPin, Calendar, Microscope, ClipboardList, UserPlus, Trash2, Thermometer } from "lucide-react";
 import type { ManagedOutbreak } from "@/lib/managed-outbreaks";
 
 interface UnassignedOutbreakCardProps {
@@ -55,6 +55,14 @@ export function UnassignedOutbreakCard({
             <Calendar className="h-3.5 w-3.5 shrink-0" />
             <span>{outbreak.startDate}</span>
           </div>
+          {(!!outbreak.symptoms?.length || !!outbreak.symptomsNote) && (
+            <div className="flex items-start gap-1.5" title={outbreak.symptomsNote || undefined}>
+              <Thermometer className="h-3.5 w-3.5 mt-0.5 shrink-0" />
+              <span className="line-clamp-2 leading-snug">
+                {outbreak.symptoms?.length ? outbreak.symptoms.join(", ") : outbreak.symptomsNote}
+              </span>
+            </div>
+          )}
           {hasLinelist && (
             <div className="flex items-center gap-1.5 text-green-600 dark:text-green-400">
               <ClipboardList className="h-3.5 w-3.5 shrink-0" />

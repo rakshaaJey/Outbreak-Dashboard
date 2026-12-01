@@ -41,8 +41,8 @@ const TABS = [
   { label: "Overview",      slug: ""              },
   { label: "Epi Curve",     slug: "epicurve"      },
   { label: "Line List",     slug: "linelist"      },
-  { label: "Notes",         slug: "notes"         },
   { label: "Documentation", slug: "documentation" },
+  { label: "Labs",          slug: "labs"          },
 ] as const;
 
 export default function OutbreakLayout({ children }: { children: React.ReactNode }) {
@@ -54,7 +54,11 @@ export default function OutbreakLayout({ children }: { children: React.ReactNode
   const [exporting, setExporting] = useState(false);
 
   const record = useMemo(
-    () => outbreaks.find((o) => o.outbreakNumber === id || o.id === id) ?? null,
+    // slug is the canonical URL; id / outbreak # keep older links working
+    () =>
+      outbreaks.find((o) => o.slug === id) ??
+      outbreaks.find((o) => o.id === id || (!!o.outbreakNumber && o.outbreakNumber === id)) ??
+      null,
     [outbreaks, id],
   );
 
@@ -77,6 +81,8 @@ export default function OutbreakLayout({ children }: { children: React.ReactNode
         `Setting:           ${record.setting}`,
         `Type:              ${record.type}`,
         `Causative Agent:   ${record.causativeAgent  || "Unknown / Pending"}`,
+        `Symptoms:          ${record.symptoms?.join(", ") || "N/A"}`,
+        `Symptoms Note:     ${record.symptomsNote    || "N/A"}`,
         "",
         "TIMELINE",
         `Declared Date:     ${record.startDate}`,
@@ -112,10 +118,15 @@ export default function OutbreakLayout({ children }: { children: React.ReactNode
         }
       } catch {}
 
-      // ── 3. Notes ─────────────────────────────────────────────────────────
-      try {
-        const notesRaw = localStorage.getItem(`trace-notes-${record.id}`);
-        if (notesRaw) {
+      // ── 3. Notes (documentation + labs) ────────────────────────────────
+      const noteBuckets = [
+        { key: `trace-notes-${record.id}`,     file: "notes.txt",     title: "OUTBREAK NOTES" },
+        { key: `trace-lab-notes-${record.id}`, file: "lab-notes.txt", title: "LAB NOTES" },
+      ];
+      for (const bucket of noteBuckets) {
+        try {
+          const notesRaw = localStorage.getItem(bucket.key);
+          if (!notesRaw) continue;
           const notes: Array<{
             body: string;
             contactDate: string;
@@ -123,28 +134,27 @@ export default function OutbreakLayout({ children }: { children: React.ReactNode
             createdAt: string;
             lastEditedAt: string;
           }> = JSON.parse(notesRaw);
-          if (notes.length > 0) {
-            const divider = "─".repeat(60);
-            const header = [
-              "OUTBREAK NOTES",
-              `Generated: ${new Date().toLocaleString("en-CA")}`,
-              `Outbreak #: ${record.outbreakNumber || record.id}`,
-              "",
-            ].join("\n");
-            const entries = notes.map((n, i) => [
-              divider,
-              `[${i + 1}] Contact: ${n.contactDate} · ${n.contactTime}`,
-              `    Added:   ${new Date(n.createdAt).toLocaleString("en-CA")}`,
-              n.lastEditedAt !== n.createdAt
-                ? `    Edited:  ${new Date(n.lastEditedAt).toLocaleString("en-CA")}`
-                : null,
-              "",
-              n.body,
-            ].filter(Boolean).join("\n"));
-            zip.file("notes.txt", header + entries.join("\n\n") + "\n");
-          }
-        }
-      } catch {}
+          if (notes.length === 0) continue;
+          const divider = "─".repeat(60);
+          const header = [
+            bucket.title,
+            `Generated: ${new Date().toLocaleString("en-CA")}`,
+            `Outbreak #: ${record.outbreakNumber || record.id}`,
+            "",
+          ].join("\n");
+          const entries = notes.map((n, i) => [
+            divider,
+            `[${i + 1}] Date: ${n.contactDate} · ${n.contactTime}`,
+            `    Added:   ${new Date(n.createdAt).toLocaleString("en-CA")}`,
+            n.lastEditedAt !== n.createdAt
+              ? `    Edited:  ${new Date(n.lastEditedAt).toLocaleString("en-CA")}`
+              : null,
+            "",
+            n.body,
+          ].filter(Boolean).join("\n"));
+          zip.file(bucket.file, header + entries.join("\n\n") + "\n");
+        } catch {}
+      }
 
       // ── 4. Line list CSV ────────────────────────────────────────────────
       try {
@@ -158,28 +168,36 @@ export default function OutbreakLayout({ children }: { children: React.ReactNode
         }
       } catch {}
 
-      // ── 5. Documents folder ──────────────────────────────────────────────
-      try {
-        const docsRaw = localStorage.getItem(`trace-docs-${record.id}`);
-        if (docsRaw) {
+      // ── 5. Documents + lab result folders ───────────────────────────────
+      const docBuckets = [
+        { key: `trace-docs-${record.id}`,     folder: "documents" },
+        { key: `trace-lab-docs-${record.id}`, folder: "labs" },
+      ];
+      for (const bucket of docBuckets) {
+        try {
+          const docsRaw = localStorage.getItem(bucket.key);
+          if (!docsRaw) continue;
           const docs: Array<{
             fileName: string;
             dataUrl: string;
             interactionDate: string;
             interactionTime: string;
-            interactionType: string;
+            interactionType?: string;
+            testName?: string;
+            labResult?: string;
             isLabResult?: boolean;
           }> = JSON.parse(docsRaw);
-          const folder = zip.folder("documents")!;
+          if (docs.length === 0) continue;
+          const folder = zip.folder(bucket.folder)!;
           for (const doc of docs) {
             const base64 = doc.dataUrl.split(",")[1] ?? "";
             const timeSlug = doc.interactionTime.replace(":", "-");
-            const labTag = doc.isLabResult ? "LAB_" : "";
-            const prefix = `${doc.interactionDate}_${timeSlug}_${doc.interactionType}_${labTag}`;
+            const tag = doc.labResult ?? doc.interactionType ?? (doc.isLabResult ? "LAB" : "file");
+            const prefix = `${doc.interactionDate}_${timeSlug}_${tag}_`;
             folder.file(prefix + doc.fileName, base64, { base64: true });
           }
-        }
-      } catch {}
+        } catch {}
+      }
 
       // ── Download ─────────────────────────────────────────────────────────
       const blob = await zip.generateAsync({ type: "blob", compression: "DEFLATE" });
@@ -273,6 +291,26 @@ export default function OutbreakLayout({ children }: { children: React.ReactNode
             <DetailRow icon={<Activity   className="h-4 w-4" />} label="Type of Outbreak" value={record.type} />
             <DetailRow icon={<Microscope className="h-4 w-4" />} label="Causative Agent"  value={record.causativeAgent || "Unknown / Pending"} />
           </div>
+
+          {(!!record.symptoms?.length || !!record.symptomsNote) && (
+            <div className="rounded-xl border bg-card p-4">
+              <h2 className="text-xs font-semibold text-muted-foreground uppercase tracking-wide mb-2">Reported Symptoms</h2>
+              {!!record.symptoms?.length && (
+                <div className="flex flex-wrap gap-1.5">
+                  {record.symptoms.map((s) => (
+                    <span key={s} className="text-[11px] font-medium px-2 py-0.5 rounded-full bg-muted text-foreground">
+                      {s}
+                    </span>
+                  ))}
+                </div>
+              )}
+              {record.symptomsNote && (
+                <p className={`text-sm whitespace-pre-wrap ${record.symptoms?.length ? "mt-3" : ""}`}>
+                  {record.symptomsNote}
+                </p>
+              )}
+            </div>
+          )}
 
           <div className="rounded-xl border bg-card p-4">
             <h2 className="text-xs font-semibold text-muted-foreground uppercase tracking-wide mb-1">Timeline</h2>

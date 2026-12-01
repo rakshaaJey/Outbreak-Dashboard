@@ -12,6 +12,8 @@ import {
 import dynamic from "next/dynamic";
 import { StatsView } from "@/components/stats-view";
 import { DateRangePicker } from "@/components/date-range-picker";
+import { HomePicker } from "@/components/home-picker";
+import { useOutbreakData } from "@/lib/outbreak-data";
 
 const MapView = dynamic(
   () => import("@/components/map-view").then((m) => m.MapView),
@@ -27,15 +29,18 @@ export default function Home() {
   const [setting, setSetting] = useState("");
   const [outbreakType, setOutbreakType] = useState("");
   const [agent, setAgent] = useState("");
+  const [homes, setHomes] = useState<string[]>([]);
+  const { homes: allHomes } = useOutbreakData();
 
   const filtersActive =
-    status !== "All" || setting !== "" || outbreakType !== "" || agent !== "";
+    status !== "All" || setting !== "" || outbreakType !== "" || agent !== "" || homes.length > 0;
 
   function resetFilters() {
     setStatus("All");
     setSetting("");
     setOutbreakType("");
     setAgent("");
+    setHomes([]);
   }
 
   return (
@@ -70,6 +75,7 @@ export default function Home() {
                 setting={setting}
                 outbreakType={outbreakType}
                 agent={agent}
+                homes={homes}
               />
             </TabsContent>
             <TabsContent value="map" className="mt-0 h-full overflow-hidden">
@@ -80,6 +86,7 @@ export default function Home() {
                 setting={setting}
                 outbreakType={outbreakType}
                 agent={agent}
+                homes={homes}
               />
             </TabsContent>
           </div>
@@ -129,6 +136,9 @@ export default function Home() {
                 </div>
               </div>
 
+              {/* Homes (multi-select) */}
+              <HomePicker homes={allHomes} selected={homes} onChange={setHomes} />
+
               {/* Outbreak Setting */}
               <div>
                 <label className="text-sm font-medium text-muted-foreground block mb-1.5">
@@ -143,8 +153,10 @@ export default function Home() {
                   <option>LTCH</option>
                   <option>Hospital-Acute Care</option>
                   <option>Hospital-Chronic Care</option>
+                  <option>Hospital-Psychiatric</option>
                   <option>Retirement Home</option>
                   <option>Transitional Care</option>
+                  <option>Shelter</option>
                 </select>
               </div>
 
@@ -160,7 +172,8 @@ export default function Home() {
                 >
                   <option value="">All Types</option>
                   <option>Respiratory</option>
-                  <option>Gastroenteric</option>
+                  {/* the dataset labels gastroenteric outbreaks "Enteric" */}
+                  <option value="Enteric">Gastroenteric</option>
                 </select>
               </div>
 

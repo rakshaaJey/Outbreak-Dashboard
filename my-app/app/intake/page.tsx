@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { CheckCircle2, Upload, X, Download } from "lucide-react";
 import { useManagedOutbreaks } from "@/lib/managed-outbreaks";
+import { SymptomPicker } from "@/components/ui/symptom-picker";
 import Papa from "papaparse";
 
 const SETTINGS = [
@@ -30,6 +31,8 @@ const EMPTY = {
   affectedFloors: "",
   facilityContact: "",
   outbreakNumber: "",
+  symptoms: [] as string[],
+  symptomsNote: "",
 };
 
 type FormState = typeof EMPTY;
@@ -71,7 +74,7 @@ export default function IntakePage() {
     URL.revokeObjectURL(url);
   }
 
-  function setField<K extends keyof FormState>(key: K, value: string) {
+  function setField<K extends keyof FormState>(key: K, value: FormState[K]) {
     setForm((f) => ({ ...f, [key]: value }));
     setErrors((e) => ({ ...e, [key]: undefined }));
   }
@@ -85,7 +88,6 @@ export default function IntakePage() {
     if (!form.startDate)              errs.startDate       = "Required";
     if (!form.affectedFloors.trim())  errs.affectedFloors  = "Required";
     if (!form.facilityContact.trim()) errs.facilityContact = "Required";
-    if (!form.outbreakNumber.trim())  errs.outbreakNumber  = "Required";
     return errs;
   }
 
@@ -110,6 +112,8 @@ export default function IntakePage() {
         facilityContact: form.facilityContact.trim(),
         affectedFloors: form.affectedFloors.trim(),
         assigned: false,
+        symptoms: form.symptoms,
+        symptomsNote: form.symptomsNote.trim(),
       });
 
       if (csvFile && outbreak) {
@@ -244,6 +248,23 @@ export default function IntakePage() {
             {errors.affectedFloors && <p className={errorClass}>{errors.affectedFloors}</p>}
           </div>
 
+          {/* Symptoms */}
+          <div>
+            <label className={labelClass}>Symptoms Observed</label>
+            <SymptomPicker value={form.symptoms} onChange={(next) => setField("symptoms", next)} />
+          </div>
+
+          <div>
+            <label className={labelClass}>Symptoms Note</label>
+            <textarea
+              className={`${fieldClass} resize-none`}
+              rows={3}
+              value={form.symptomsNote}
+              onChange={(e) => setField("symptomsNote", e.target.value)}
+              placeholder="Other symptoms, severity, how many people are affected, how symptoms are progressing…"
+            />
+          </div>
+
           <div className="grid grid-cols-2 gap-4">
             <div>
               <label className={labelClass}>Facility Contact (name &amp; phone) *</label>
@@ -257,14 +278,14 @@ export default function IntakePage() {
               {errors.facilityContact && <p className={errorClass}>{errors.facilityContact}</p>}
             </div>
             <div>
-              <label className={labelClass}>Outbreak Number *</label>
+              <label className={labelClass}>Outbreak Number (if assigned)</label>
               <input
                 className={fieldClass}
                 value={form.outbreakNumber}
                 onChange={(e) => setField("outbreakNumber", e.target.value)}
                 placeholder="e.g. 2024-0042"
               />
-              {errors.outbreakNumber && <p className={errorClass}>{errors.outbreakNumber}</p>}
+              <p className="text-xs text-muted-foreground mt-1">Leave blank if public health hasn&apos;t issued one yet.</p>
             </div>
           </div>
 

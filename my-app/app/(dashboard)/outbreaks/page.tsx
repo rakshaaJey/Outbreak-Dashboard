@@ -5,7 +5,7 @@ import { Plus, Search, X, Trash2 } from "lucide-react";
 import { OutbreakCard } from "@/components/ui/outbreak-card";
 import { UnassignedOutbreakCard } from "@/components/ui/unassigned-outbreak-card";
 import { AddOutbreakSheet } from "@/components/ui/add-outbreak-sheet";
-import { useManagedOutbreaks, type ManagedOutbreak } from "@/lib/managed-outbreaks";
+import { useManagedOutbreaks, type ManagedOutbreak, type OutbreakInput } from "@/lib/managed-outbreaks";
 import { Button } from "@/components/ui/button";
 
 const SETTINGS = ["Hospital-Acute", "Hospital-Psych", "LTCH", "Retirement Home", "Transitional Care", "Other"];
@@ -81,7 +81,7 @@ export default function OutbreaksPage() {
     setType("");
   }
 
-  function handleClaim(data: Omit<ManagedOutbreak, "id" | "createdAt">) {
+  function handleClaim(data: OutbreakInput) {
     if (!claimTarget) return;
     updateOutbreak(claimTarget.id, { ...data, assigned: true });
     setClaimTarget(null);
@@ -243,8 +243,7 @@ export default function OutbreaksPage() {
                   {filteredCurrent.map((o) => (
                     <OutbreakCard
                       key={o.id}
-                      id={o.id}
-                      outbreakNumber={o.outbreakNumber}
+                      slug={o.slug}
                       institutionName={o.institutionName}
                       address={o.address}
                       agent={o.causativeAgent}

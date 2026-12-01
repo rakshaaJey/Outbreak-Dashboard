@@ -33,13 +33,19 @@ for idx, resource in enumerate(package["result"]["resources"]):
  
            # To selectively pull records and attribute-level metadata:
            url = base_url + "/api/3/action/datastore_search"
-           p = { "id": resource["id"], "limit": 1000 }
-           resource_search_data = requests.get(url, params = p).json()["result"]
-           
-           # Extract records
-           if "records" in resource_search_data:
-               records = resource_search_data["records"]
+           # The API returns at most `limit` rows per request, so page through
+           # with `offset` until every record has been fetched.
+           page_size = 1000
+           offset = 0
+           while True:
+               p = { "id": resource["id"], "limit": page_size, "offset": offset }
+               response = requests.get(url, params = p, timeout = 60)
+               response.raise_for_status()
+               records = response.json()["result"].get("records", [])
                all_records.extend(records)
+               if len(records) < page_size:
+                   break
+               offset += page_size
 
 if all_records:
     # Use the union of all field names across records to avoid missing columns.

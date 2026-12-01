@@ -2,8 +2,8 @@ import Link from "next/link";
 import { MapPin, Calendar, Microscope, Trash2 } from "lucide-react";
 
 export interface OutbreakCardProps {
-  id: string;
-  outbreakNumber?: string;
+  /** Randomly generated URL extension for the outbreak */
+  slug: string;
   institutionName: string;
   address: string;
   agent: string;
@@ -16,8 +16,7 @@ export interface OutbreakCardProps {
 }
 
 export function OutbreakCard({
-  id,
-  outbreakNumber,
+  slug,
   institutionName,
   address,
   agent,
@@ -28,8 +27,6 @@ export function OutbreakCard({
   deleteMode = false,
   onRemove,
 }: OutbreakCardProps) {
-  const slug = outbreakNumber ? encodeURIComponent(outbreakNumber) : id;
-
   const content = (
     <>
       {/* Top row: active badge + setting chip */}

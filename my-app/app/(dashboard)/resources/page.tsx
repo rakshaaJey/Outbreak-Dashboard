@@ -7,7 +7,12 @@ const BASE = "https://www.publichealthontario.ca";
 
 interface Resource {
   name: string;
+  /** Path relative to Public Health Ontario, or a full URL for other sources */
   path: string;
+}
+
+function resourceHref(path: string): string {
+  return /^https?:\/\//i.test(path) ? path : BASE + path;
 }
 
 const INVESTIGATION_TOOLS: Resource[] = [
@@ -63,6 +68,17 @@ const ADDITIONAL_RESOURCES: Resource[] = [
   { name: "Salmonella Appendix 2 — Source Attribution of Common Salmonella Serovars",          path: "/-/media/Documents/I/2015/investigation-tool-salmonella-source-attribution-appendix2.pdf" },
 ];
 
+const MINISTRY_GUIDANCE: Resource[] = [
+  {
+    name: "Respiratory Infection Outbreaks in Institutions and Public Hospitals — Infectious Diseases Protocol, Appendix 1 (Ministry of Health, Sept 2025)",
+    path: "https://www.ontario.ca/files/2025-09/moh-ophs-respiratory-infection-outbreaks-en-2025-09-17.pdf",
+  },
+  {
+    name: "Recommendations for Outbreak Prevention and Control in Institutions and Congregate Living Settings (Ministry of Health, Feb 2025)",
+    path: "https://www.ontario.ca/files/2025-02/moh-recommendations-for-outbreak-prevention-and-control-in-institutions-and-cls-en-2025-02-28.pdf",
+  },
+];
+
 function fileType(path: string): string {
   return path.split(".").pop()?.toUpperCase().replace("DOCX", "DOCX") ?? "FILE";
 }
@@ -89,7 +105,7 @@ function ResourceRow({ resource }: { resource: Resource }) {
   const ext = fileType(resource.path);
   return (
     <a
-      href={BASE + resource.path}
+      href={resourceHref(resource.path)}
       target="_blank"
       rel="noopener noreferrer"
       className="flex items-center justify-between gap-3 px-3 py-2.5 rounded-lg hover:bg-muted/60 transition-colors group"
@@ -137,7 +153,12 @@ export default function ResourcesPage() {
     [q],
   );
 
-  const totalShown = filteredTools.length + filteredAdditional.length;
+  const filteredGuidance = useMemo(
+    () => (q ? MINISTRY_GUIDANCE.filter((r) => r.name.toLowerCase().includes(q)) : MINISTRY_GUIDANCE),
+    [q],
+  );
+
+  const totalShown = filteredGuidance.length + filteredTools.length + filteredAdditional.length;
 
   return (
     <div className="flex flex-col h-full min-h-0">
@@ -145,7 +166,16 @@ export default function ResourcesPage() {
       <div className="shrink-0 px-6 pt-6 pb-4 border-b">
         <h1 className="text-xl font-bold">Resources</h1>
         <p className="text-sm text-muted-foreground mt-0.5">
-          Ontario Investigation Tools — sourced from{" "}
+          Outbreak guidance from the{" "}
+          <a
+            href="https://www.ontario.ca/page/ontario-public-health-standards-requirements-programs-services-and-accountability"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline underline-offset-2 hover:text-foreground transition-colors"
+          >
+            Ontario Ministry of Health
+          </a>{" "}
+          and investigation tools from{" "}
           <a
             href="https://www.publichealthontario.ca/en/Diseases-and-Conditions/Infectious-Diseases/CCM/OIT"
             target="_blank"
@@ -163,7 +193,7 @@ export default function ResourcesPage() {
           <Search className="absolute left-2.5 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground pointer-events-none" />
           <input
             type="search"
-            placeholder="Search tools…"
+            placeholder="Search resources…"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             className="w-full pl-8 pr-3 py-1.5 text-sm rounded-lg border border-border bg-background focus:outline-none focus:ring-2 focus:ring-ring"
@@ -180,10 +210,11 @@ export default function ResourcesPage() {
       <div className="flex-1 min-h-0 overflow-y-auto px-6 py-5 space-y-4">
         {totalShown === 0 ? (
           <div className="flex h-32 items-center justify-center text-sm text-muted-foreground rounded-xl border">
-            No tools match &ldquo;{query}&rdquo;
+            No resources match &ldquo;{query}&rdquo;
           </div>
         ) : (
           <>
+            <Section title="Ministry of Health Guidance" resources={filteredGuidance} />
             <Section title="Investigation Tools" resources={filteredTools} />
             <Section title="Additional Resources" resources={filteredAdditional} />
           </>

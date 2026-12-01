@@ -10,7 +10,8 @@ import {
   SheetDescription,
   SheetFooter,
 } from "@/components/ui/sheet";
-import type { ManagedOutbreak } from "@/lib/managed-outbreaks";
+import { SymptomPicker } from "@/components/ui/symptom-picker";
+import type { ManagedOutbreak, OutbreakInput } from "@/lib/managed-outbreaks";
 
 const SETTINGS = [
   "Hospital-Acute",
@@ -26,7 +27,7 @@ const OUTBREAK_TYPES = ["Respiratory", "Gastroenteric", "Other"];
 interface AddOutbreakSheetProps {
   open: boolean;
   onOpenChange: (open: boolean) => void;
-  onAdd: (data: Omit<ManagedOutbreak, "id" | "createdAt">) => void;
+  onAdd: (data: OutbreakInput) => void;
   /** When provided the sheet operates in edit mode, pre-filling all fields. */
   initial?: ManagedOutbreak;
 }
@@ -45,6 +46,8 @@ const EMPTY_FORM = {
   investigator: "",
   facilityContact: "",
   affectedFloors: "",
+  symptoms: [] as string[],
+  symptomsNote: "",
 };
 
 type FormState = typeof EMPTY_FORM;
@@ -69,6 +72,8 @@ function formFromOutbreak(o: ManagedOutbreak): FormState {
     investigator: o.investigator ?? "",
     facilityContact: o.facilityContact ?? "",
     affectedFloors: o.affectedFloors ?? "",
+    symptoms: o.symptoms ?? [],
+    symptomsNote: o.symptomsNote ?? "",
   };
 }
 
@@ -119,6 +124,8 @@ export function AddOutbreakSheet({ open, onOpenChange, onAdd, initial }: AddOutb
       facilityContact: form.facilityContact.trim(),
       affectedFloors: form.affectedFloors.trim(),
       assigned: true,
+      symptoms: form.symptoms,
+      symptomsNote: form.symptomsNote.trim(),
     });
     setForm(EMPTY_FORM);
     setErrors({});
@@ -212,6 +219,22 @@ export function AddOutbreakSheet({ open, onOpenChange, onAdd, initial }: AddOutb
           </div>
 
           <div>
+            <label className={labelClass}>Symptoms</label>
+            <SymptomPicker value={form.symptoms} onChange={(next) => setField("symptoms", next)} />
+          </div>
+
+          <div>
+            <label className={labelClass}>Symptoms Note</label>
+            <textarea
+              className={`${fieldClass} resize-none`}
+              rows={3}
+              value={form.symptomsNote}
+              onChange={(e) => setField("symptomsNote", e.target.value)}
+              placeholder="Other symptoms, severity, progression…"
+            />
+          </div>
+
+          <div>
             <label className={labelClass}>Outbreak Declared Date *</label>
             <input
               type="date"
@@ -260,7 +283,7 @@ export function AddOutbreakSheet({ open, onOpenChange, onAdd, initial }: AddOutb
           </p>
 
           <div>
-            <label className={labelClass}>Outbreak #</label>
+            <label className={labelClass}>Outbreak # (optional)</label>
             <input
               className={fieldClass}
               value={form.outbreakNumber}

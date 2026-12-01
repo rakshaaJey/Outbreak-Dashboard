@@ -2,7 +2,11 @@
 
 import { useState, useEffect, useCallback } from "react";
 
+/** Which bucket a record belongs to: general documentation or lab results. */
+export type RecordScope = "docs" | "labs";
+
 export type InteractionType = "telephone" | "written" | "in-person";
+export type LabResult = "positive" | "negative" | "pending" | "inconclusive";
 
 export interface OutbreakDocument {
   id: string;
@@ -10,26 +14,63 @@ export interface OutbreakDocument {
   fileSize: number;
   mimeType: string;
   dataUrl: string;
+  /** Date/time of the interaction (documentation) or of the result (labs) */
   interactionDate: string;
   interactionTime: string;
-  interactionType: InteractionType;
+  /** Documentation scope only */
+  interactionType?: InteractionType;
+  /** Labs scope only */
+  testName?: string;
+  labResult?: LabResult;
+  /** Legacy flag from before the Labs tab existed — flagged records are moved to the labs scope on load */
   isLabResult?: boolean;
   uploadedAt: string;
 }
 
-const DOCS_KEY = (id: string) => `trace-docs-${id}`;
+export const DOCS_KEY = (id: string, scope: RecordScope = "docs") =>
+  scope === "labs" ? `trace-lab-docs-${id}` : `trace-docs-${id}`;
 
-export function useDocuments(outbreakId: string) {
+function readDocs(key: string): OutbreakDocument[] {
+  try {
+    const stored = localStorage.getItem(key);
+    return stored ? JSON.parse(stored) : [];
+  } catch {
+    return [];
+  }
+}
+
+function writeDocs(key: string, list: OutbreakDocument[]) {
+  try { localStorage.setItem(key, JSON.stringify(list)); } catch {}
+}
+
+/** One-time migration: documents flagged "Lab Result" before the Labs tab existed move to the labs bucket. */
+function migrateLegacyLabDocs(outbreakId: string) {
+  const general = readDocs(DOCS_KEY(outbreakId, "docs"));
+  const flagged = general.filter((d) => d.isLabResult);
+  if (flagged.length === 0) return;
+  const labs = readDocs(DOCS_KEY(outbreakId, "labs"));
+  const known = new Set(labs.map((d) => d.id));
+  const moved = flagged
+    .filter((d) => !known.has(d.id))
+    .map((d) => ({ ...d, labResult: d.labResult ?? ("pending" as LabResult) }));
+  writeDocs(DOCS_KEY(outbreakId, "labs"), [...moved, ...labs]);
+  writeDocs(DOCS_KEY(outbreakId, "docs"), general.filter((d) => !d.isLabResult));
+}
+
+/**
+ * Files attached to an outbreak.
+ * `scope` picks the bucket: "docs" (general documentation) or "labs" (lab results).
+ */
+export function useDocuments(outbreakId: string, scope: RecordScope = "docs") {
   const [documents, setDocuments] = useState<OutbreakDocument[]>([]);
   const [loaded, setLoaded] = useState(false);
+  const key = DOCS_KEY(outbreakId, scope);
 
   useEffect(() => {
-    try {
-      const stored = localStorage.getItem(DOCS_KEY(outbreakId));
-      if (stored) setDocuments(JSON.parse(stored));
-    } catch {}
+    migrateLegacyLabDocs(outbreakId);
+    setDocuments(readDocs(key));
     setLoaded(true);
-  }, [outbreakId]);
+  }, [outbreakId, key]);
 
   const addDocument = useCallback((doc: Omit<OutbreakDocument, "id" | "uploadedAt">) => {
     const entry: OutbreakDocument = {
@@ -39,18 +80,18 @@ export function useDocuments(outbreakId: string) {
     };
     setDocuments((prev) => {
       const next = [entry, ...prev];
-      try { localStorage.setItem(DOCS_KEY(outbreakId), JSON.stringify(next)); } catch {}
+      writeDocs(key, next);
       return next;
     });
-  }, [outbreakId]);
+  }, [key]);
 
   const removeDocument = useCallback((id: string) => {
     setDocuments((prev) => {
       const next = prev.filter((d) => d.id !== id);
-      try { localStorage.setItem(DOCS_KEY(outbreakId), JSON.stringify(next)); } catch {}
+      writeDocs(key, next);
       return next;
     });
-  }, [outbreakId]);
+  }, [key]);
 
   return { documents, loaded, addDocument, removeDocument };
 }

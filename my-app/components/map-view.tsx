@@ -1,9 +1,9 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo } from "react";
 import { MapContainer, TileLayer, useMap } from "react-leaflet";
 import L from "leaflet";
-import Papa from "papaparse";
+import { recordMatchesFilter, useOutbreakData, type OutbreakRecord } from "@/lib/outbreak-data";
 
 interface MapViewProps {
   startDate: Date | null;
@@ -12,19 +12,8 @@ interface MapViewProps {
   setting: string;
   outbreakType: string;
   agent: string;
-}
-
-interface OutbreakRecord {
-  _id: string;
-  "Institution Name": string;
-  "Institution Address": string;
-  "Outbreak Setting": string;
-  "Type of Outbreak": string;
-  "Causative Agent-1": string;
-  "Causative Agent-2": string;
-  "Date Outbreak Began": string;
-  "Date Declared Over": string;
-  Active: string;
+  /** Keys of the selected homes — empty means all homes */
+  homes: string[];
 }
 
 const TORONTO_CENTER: [number, number] = [43.7, -79.4];
@@ -91,33 +80,6 @@ function getMarkerPosition(name: string): [number, number] {
   return [lat, lng];
 }
 
-function parseDate(s: string): Date | null {
-  if (!s) return null;
-  const d = new Date(`${s}T00:00:00`);
-  return Number.isNaN(d.getTime()) ? null : d;
-}
-
-function recordMatchesFilter(
-  record: OutbreakRecord,
-  startDate: Date | null,
-  endDate: Date | null,
-  status: string,
-  setting: string,
-  outbreakType: string,
-  agent: string,
-): boolean {
-  const began = parseDate(record["Date Outbreak Began"]);
-  if (!began) return false;
-  if (startDate && began < startDate) return false;
-  if (endDate && began > endDate) return false;
-  if (status === "Active" && record.Active !== "Y") return false;
-  if (status === "Inactive" && record.Active !== "N") return false;
-  if (setting && record["Outbreak Setting"] !== setting) return false;
-  if (outbreakType && record["Type of Outbreak"] !== outbreakType) return false;
-  if (agent && record["Causative Agent-1"] !== agent && record["Causative Agent-2"] !== agent) return false;
-  return true;
-}
-
 // Imperative layer: owns add/remove of all L.Markers so filter changes are
 // always reflected immediately, bypassing react-leaflet's reconciliation.
 function MarkerLayer({
@@ -150,36 +112,15 @@ function MarkerLayer({
   return null;
 }
 
-export function MapView({ startDate, endDate, status, setting, outbreakType, agent }: MapViewProps) {
-  const [records, setRecords] = useState<OutbreakRecord[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+export function MapView({ startDate, endDate, status, setting, outbreakType, agent, homes }: MapViewProps) {
+  const { records, loading, error } = useOutbreakData();
 
   const activeIcon = useMemo(() => createPinIcon(true), []);
   const inactiveIcon = useMemo(() => createPinIcon(false), []);
 
-  useEffect(() => {
-    async function loadRecords() {
-      try {
-        const response = await fetch("/outbreaks.csv");
-        if (!response.ok) throw new Error(`Failed to load outbreaks.csv (${response.status})`);
-        const { data } = Papa.parse<OutbreakRecord>(await response.text(), {
-          header: true,
-          skipEmptyLines: true,
-        });
-        setRecords(data);
-      } catch (err) {
-        setError(err instanceof Error ? err.message : "Failed to load outbreak data");
-      } finally {
-        setLoading(false);
-      }
-    }
-    loadRecords();
-  }, []);
-
   const filteredRecords = useMemo(
-    () => records.filter((r) => recordMatchesFilter(r, startDate, endDate, status, setting, outbreakType, agent)),
-    [records, startDate, endDate, status, setting, outbreakType, agent]
+    () => records.filter((r) => recordMatchesFilter(r, startDate, endDate, status, setting, outbreakType, agent, homes)),
+    [records, startDate, endDate, status, setting, outbreakType, agent, homes]
   );
 
   const activeCount = useMemo(
